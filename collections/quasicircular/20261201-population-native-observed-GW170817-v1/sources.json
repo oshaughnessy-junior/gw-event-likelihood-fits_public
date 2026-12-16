@@ -1,0 +1,127 @@
+{
+  "schema": "nal-sources-v1",
+  "analyses": [
+    {
+      "analysis_id": "GW170817__20261201-population-native-observed-GW170817-v1",
+      "event": "GW170817",
+      "authority": "Wouters et al.",
+      "release": {
+        "id": "Wouters et al. IMRPhenomXP_NRTidalv3 author release",
+        "version": "4e5d8eea6151612619280d85bf52abb7e8350ea4",
+        "review_status": "Public author reanalysis",
+        "evidence": "https://api.github.com/repos/ThibeauWouters/neural_priors/contents/final_results/GW170817/bns/default/samples.npz?ref=4e5d8eea6151612619280d85bf52abb7e8350ea4"
+      },
+      "analysis_label": "final_results/GW170817/bns/default/samples.npz",
+      "waveform": {
+        "name": "IMRPhenomXP_NRTidalv3",
+        "version": null
+      },
+      "files": [
+        {
+          "host": "raw.githubusercontent.com",
+          "path": "https://raw.githubusercontent.com/ThibeauWouters/neural_priors/4e5d8eea6151612619280d85bf52abb7e8350ea4/final_results/GW170817/bns/default/samples.npz",
+          "sha256": "54dae83ede989ecb9352caa88b6875cff7bcf7fa2724a8446fd49ebee27a2e1f",
+          "role": "native_joint_posterior"
+        }
+      ],
+      "priors": {
+        "description": "Native PE conditional calibration, sky, orientation, time, phase and tides; full redshift and all six reference-frequency spins retained",
+        "measure": "dMc_source dEta d3Chi_1 d3Chi_2 dz",
+        "metadata_source": "Wouters et al. IMRPhenomXP_NRTidalv3 author release final_results/GW170817/bns/default/samples.npz",
+        "native_bounds": {
+          "distance": {
+            "coordinate_cosmology": "FlatLambdaCDM(H0=67.9 km / (Mpc s), Om0=0.3065, Tcmb0=0.0 K, Neff=3.04, m_nu=None, Ob0=0.0)",
+            "dl_max": 75.0,
+            "dl_min": 1.0,
+            "kind": "comoving_volume",
+            "proof": "UniformComovingVolume, Planck15, 1 through 75 Mpc"
+          },
+          "mc_det_max": 1.21,
+          "mc_det_min": 1.18,
+          "q_max": 1.0,
+          "q_min": 0.125,
+          "spin_caps": [
+            0.05,
+            0.05
+          ]
+        },
+        "native_bound_proof": {
+          "distance_closure_mpc": 4.660357646457669e-07,
+          "event": "GW170817",
+          "git_commit": "4e5d8eea6151612619280d85bf52abb7e8350ea4",
+          "groups": 23120,
+          "native_distance_prior": "UniformComovingVolume, Planck15, 1 through 75 Mpc",
+          "native_mass_prior": "Uniform in detector-frame component masses with chirp-mass and q constraints",
+          "native_spin_prior": "Independent isotropic directions and uniform magnitudes through 0.05",
+          "nuisance_prior": "Native BNS extrinsics and independent Uniform(0,5000) tidal deformabilities",
+          "original_redshift_cosmology": "Astropy Planck15",
+          "prior_closure_span_log_units": 1.4210854715202004e-14,
+          "release": "Wouters et al. IMRPhenomXP_NRTidalv3 author release",
+          "retained_coordinate_cosmology": "Planck15_LAL H0=67.9, Om0=0.3065, Tcmb0=0",
+          "rows": 23138,
+          "settings_sha256": {
+            "Wouters-generate_bilby_pipe_configs.py": "06acdfa1444826e6e6093ad1b4954bf219ed1c9bc3fac10bdff95aa391b371f0",
+            "Wouters-template_config.ini": "9d67bdf71ea6cd24e6a34cd8b028cd25593fc1bc057f1fed52737169b86b0ac8",
+            "Wouters-template_default_prior.prior": "84a8a65725011c4697d989ac06ce3d40207b98168952381f20419a26b1a04c93"
+          },
+          "source_group": "final_results/GW170817/bns/default/samples.npz",
+          "source_sha256": "54dae83ede989ecb9352caa88b6875cff7bcf7fa2724a8446fd49ebee27a2e1f",
+          "source_url": "https://raw.githubusercontent.com/ThibeauWouters/neural_priors/4e5d8eea6151612619280d85bf52abb7e8350ea4/final_results/GW170817/bns/default/samples.npz",
+          "spin_reference_frequency_hz": 23.1
+        }
+      },
+      "settings": {
+        "spin_frequency_hz": 23.1,
+        "spin_frame": "orbital L frame at reference frequency",
+        "coordinate_cosmology": "FlatLambdaCDM H0=67.9 km/s/Mpc, Om0=0.3065, Tcmb0=0",
+        "released_configuration": {
+          "Wouters-generate_bilby_pipe_configs.py": "06acdfa1444826e6e6093ad1b4954bf219ed1c9bc3fac10bdff95aa391b371f0",
+          "Wouters-template_config.ini": "9d67bdf71ea6cd24e6a34cd8b028cd25593fc1bc057f1fed52737169b86b0ac8",
+          "Wouters-template_default_prior.prior": "84a8a65725011c4697d989ac06ce3d40207b98168952381f20419a26b1a04c93"
+        },
+        "prior_record": {
+          "native_mass_prior": "Uniform in detector-frame component masses with chirp-mass and q constraints",
+          "native_spin_prior": "Independent isotropic directions and uniform magnitudes through 0.05",
+          "native_distance_prior": "UniformComovingVolume, Planck15, 1 through 75 Mpc",
+          "nuisance_prior": "Native BNS extrinsics and independent Uniform(0,5000) tidal deformabilities",
+          "prior_closure_span_log_units": 1.4210854715202004e-14,
+          "original_redshift_cosmology": "Astropy Planck15",
+          "retained_coordinate_cosmology": "Planck15_LAL H0=67.9, Om0=0.3065, Tcmb0=0"
+        },
+        "window_correction": null,
+        "generation": {
+          "fit_event.py": "df332cf26acf4cc45dc93209130551efca8b6ae0ab7152fe100067426bab2a42",
+          "conditional.py": "95b3c53f4a62bf0cde377fffe06b6c9de6a11758d7c2d8a9ed53da56cfe5e4a5",
+          "code-sha256.json": "0fe59767c02e11a418019c6b1022629f1407289c97928df7d09cfc34bc2148e7",
+          "fit-plan.json": "feda8c2376ffc1c1aa3923bde2aa97d3d547cb84f71a799b45763292d5ac450c",
+          "verify_pairwise.py": "e5aba6f2dbb3d36c4047020dcd74667eb6e9dbd58faae9cdf246235b690effce",
+          "completed.json": "1346475ad19065b6745d762b55fb5d3f40910901ab7b5fc382b262c35588eb0f",
+          "pairwise-fit-plan.json": "76c1cb9a0bf0aff4640d03ab9416e4ae0b3f98bd0ab1b7a5ad093b48d9e83110",
+          "producer_sha256": {
+            "fit_geometric_v4.py": "c3d93b9bd8c0be20a20b39e46b8ec28c9c876d10dd45527929ba346fa15102b9",
+            "launch.py": "54415b76a120c31207243925f6c3d867a9cd98e591a478c28972a1a11ac1e047",
+            "rf_density.py": "788c5adf6195858a8261f973c0ae3f38809bfa5389536b4989926d93f4059624",
+            "precessing_recovery.py": "caccfc62c616c2380234af39eba633822befb1d5938b6f554aad772ad2513814",
+            "reuse9.py": "e50f7a6999bfe027c1b24dd821e50190c9545c91bc365e97f2175ff10924f99a",
+            "geometric_density.py": "6aeb230f6ca9817de5fd0834caa62cca3ae70ea6285fbd3efed07b578cf12de6",
+            "geometric_density_v4.py": "656cf95c91b0214c9544411ab0928b1bd1dc0983ba7058f45f16cbe08d8a7430",
+            "stage_population.py": "ab6d0e0e78a5b418b9b437d26e4f038f636ddb77ae8c5c43e613aac0e83218b0",
+            "native.py": "3dbce4e8ea7e34e33f43df0a6cc3e6f2a03ece41c3887e010d3d3ecb9ffc62bf",
+            "rf_transverse_spin.py": "65f2f15f0130cdc8c16608f38e12048ccd9da78f2d21148582f3313426fa53f8"
+          },
+          "public_observation_sha256": "da10d0c5a4c3a2030aea8f056411d7a655c9e3e7a1fd1266706583bb2bce1137"
+        }
+      },
+      "known_issues": [
+        {
+          "issue_id": "reference_PE_robustness",
+          "status": "review_required",
+          "evidence": "Fit checks recover the recorded waveform posterior under its native prior."
+        }
+      ],
+      "provenance_gaps": [
+        "Historical waveform executable and container digest are unavailable in the fit receipt."
+      ]
+    }
+  ]
+}

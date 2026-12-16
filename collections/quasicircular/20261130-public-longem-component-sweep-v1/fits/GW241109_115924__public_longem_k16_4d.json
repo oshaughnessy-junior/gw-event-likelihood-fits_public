@@ -1,0 +1,1087 @@
+{
+  "schema": "public-native-redshift-artifact-v1",
+  "event": "GW241109_115924",
+  "analysis_id": "GW241109_115924__public_longem_k16_4d",
+  "coordinates": [
+    "mc_source",
+    "eta",
+    "chi_eff",
+    "z"
+  ],
+  "upstream_model_sha256": "2f039ccf7ebe5c2a3b87c0af86af43c3492c01f0724c96f994f47fe140e61e99",
+  "model_canonical_sha256": "72ef952a251b7ecbeae9fa0a1692108c49a82f3befb8d3379538e2d6cab80e0b",
+  "fit": {
+    "schema": "aligned-redshift-native-spin-base-posterior-v1",
+    "event": "GW241109_115924",
+    "coordinates": [
+      "mc_source",
+      "eta",
+      "chi_eff",
+      "z"
+    ],
+    "density_chart": [
+      "mc_detector",
+      "delta",
+      "chi_eff",
+      "logz"
+    ],
+    "density_target": "Native posterior = pi_native(chi_eff|q) * fitted mixture; scalar likelihood is the mixture over the remaining native prior factors",
+    "analysis_support": {
+      "a1max": 0.99,
+      "a2max": 0.99,
+      "amax": 0.99,
+      "mc_det_min": 5.876563088217615,
+      "mc_det_max": 6.082548110089473,
+      "q_min": 0.06,
+      "q_max": 1.0,
+      "m1_det_min": 1.0,
+      "m1_det_max": 1000.0,
+      "m2_det_min": 1.0,
+      "m2_det_max": 1000.0,
+      "z_min": 0.0022609665563964507,
+      "z_max": 0.6499590573969853,
+      "mc_min": 3.5616417643045164,
+      "mc_max": 6.068826695893492
+    },
+    "prior_contract": {
+      "schema": "aligned-redshift-native-prior-v1",
+      "event": "GW241109_115924",
+      "coordinate_order": [
+        "mc_source",
+        "eta",
+        "chi_eff",
+        "z"
+      ],
+      "analysis_support": {
+        "a1max": 0.99,
+        "a2max": 0.99,
+        "amax": 0.99,
+        "mc_det_min": 5.876563088217615,
+        "mc_det_max": 6.082548110089473,
+        "q_min": 0.06,
+        "q_max": 1.0,
+        "m1_det_min": 1.0,
+        "m1_det_max": 1000.0,
+        "m2_det_min": 1.0,
+        "m2_det_max": 1000.0,
+        "z_min": 0.0022609665563964507,
+        "z_max": 0.6499590573969853,
+        "mc_min": 3.5616417643045164,
+        "mc_max": 6.068826695893492
+      },
+      "spin_caps": [
+        0.99,
+        0.99
+      ],
+      "spin_quadrature_order": 128,
+      "distance_prior": {
+        "kind": "common_source_time",
+        "analytic": "Audited public native distance prior: source_time",
+        "status": "corrected_public_9d_source_prior",
+        "evidence": "bilby.gw.prior.UniformSourceFrame(minimum=10.0, maximum=4000.0, cosmology='Planck15_LAL', name='luminosity_distance', latex_label='$d_L$', unit='Mpc', boundary=None)",
+        "audited_distance": {
+          "dl_min": 10.0,
+          "dl_max": 4000.0,
+          "kind": "source_time",
+          "proof": "bilby.gw.prior.UniformSourceFrame(minimum=10.0, maximum=4000.0, cosmology='Planck15_LAL', name='luminosity_distance', latex_label='$d_L$', unit='Mpc', boundary=None)",
+          "coordinate_cosmology": "FlatLambdaCDM67.9/.3065/Tcmb0"
+        }
+      },
+      "common_cosmology": {
+        "H0": 67.9,
+        "Om0": 0.3065,
+        "Tcmb0": 0.0
+      },
+      "native_settings": {
+        "priors/analytic/H1_time": [
+          "Uniform(minimum=1415188782.7994142, maximum=1415188782.999414, name='H1_time', latex_label='$t_H$', unit='$s$', boundary=None)"
+        ],
+        "priors/analytic/a_1": [
+          "Uniform(minimum=0, maximum=0.99, name='a_1', latex_label='$a_1$', unit=None, boundary=None)"
+        ],
+        "priors/analytic/a_2": [
+          "Uniform(minimum=0, maximum=0.99, name='a_2', latex_label='$a_2$', unit=None, boundary=None)"
+        ],
+        "priors/analytic/azimuth": [
+          "Uniform(minimum=0, maximum=6.283185307179586, name=None, latex_label='$\\\\epsilon$', unit=None, boundary='periodic')"
+        ],
+        "priors/analytic/chirp_mass": [
+          "bilby.gw.prior.UniformInComponentsChirpMass(minimum=5.876563088217615, maximum=6.082548110089473, name='chirp_mass', latex_label='$\\\\mathcal{M}$', unit='$M_\\\\{\\\\{\\\\odot\\\\}\\\\}$', boundary=None)"
+        ],
+        "priors/analytic/luminosity_distance": [
+          "bilby.gw.prior.UniformSourceFrame(minimum=10.0, maximum=4000.0, cosmology='Planck15_LAL', name='luminosity_distance', latex_label='$d_L$', unit='Mpc', boundary=None)"
+        ],
+        "priors/analytic/mass_1": [
+          "Constraint(minimum=1, maximum=1000, name='mass_1', latex_label='$m_1$', unit=None)"
+        ],
+        "priors/analytic/mass_2": [
+          "Constraint(minimum=1, maximum=1000, name='mass_2', latex_label='$m_2$', unit=None)"
+        ],
+        "priors/analytic/mass_ratio": [
+          "bilby.gw.prior.UniformInComponentsMassRatio(minimum=0.06, maximum=1.0, name='mass_ratio', latex_label='$q$', unit=None, boundary=None, equal_mass=False)"
+        ],
+        "priors/analytic/phase": [
+          "Uniform(minimum=0, maximum=6.283185307179586, name='phase', latex_label='$\\\\phi$', unit=None, boundary='periodic')"
+        ],
+        "priors/analytic/phi_12": [
+          "Uniform(minimum=0, maximum=6.283185307179586, name='phi_12', latex_label='$\\\\Delta\\\\phi$', unit=None, boundary='periodic')"
+        ],
+        "priors/analytic/phi_jl": [
+          "Uniform(minimum=0, maximum=6.283185307179586, name='phi_jl', latex_label='$\\\\phi_{JL}$', unit=None, boundary='periodic')"
+        ],
+        "priors/analytic/psi": [
+          "Uniform(minimum=0, maximum=3.141592653589793, name='psi', latex_label='$\\\\psi$', unit=None, boundary='periodic')"
+        ],
+        "priors/analytic/recalib_H1_amplitude_0": [
+          "Gaussian(mu=-0.006615776253761538, sigma=0.014961205214763523, name='recalib_H1_amplitude_0', latex_label='$A^H1_0$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_H1_amplitude_1": [
+          "Gaussian(mu=-0.017956480037517007, sigma=0.023552258865039286, name='recalib_H1_amplitude_1', latex_label='$A^H1_1$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_H1_amplitude_2": [
+          "Gaussian(mu=0.0010451473048644214, sigma=0.016994256902116513, name='recalib_H1_amplitude_2', latex_label='$A^H1_2$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_H1_amplitude_3": [
+          "Gaussian(mu=-0.01252574132581847, sigma=0.014292782207394831, name='recalib_H1_amplitude_3', latex_label='$A^H1_3$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_H1_amplitude_4": [
+          "Gaussian(mu=0.00512406643287697, sigma=0.010013924726864824, name='recalib_H1_amplitude_4', latex_label='$A^H1_4$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_H1_amplitude_5": [
+          "Gaussian(mu=-0.00032121823552234876, sigma=0.004872451310649767, name='recalib_H1_amplitude_5', latex_label='$A^H1_5$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_H1_amplitude_6": [
+          "Gaussian(mu=-0.0003090133210172921, sigma=0.005214485030967181, name='recalib_H1_amplitude_6', latex_label='$A^H1_6$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_H1_amplitude_7": [
+          "Gaussian(mu=-0.0022891828415926153, sigma=0.00852311285525745, name='recalib_H1_amplitude_7', latex_label='$A^H1_7$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_H1_amplitude_8": [
+          "Gaussian(mu=0.0049877487047193855, sigma=0.0154642107401894, name='recalib_H1_amplitude_8', latex_label='$A^H1_8$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_H1_amplitude_9": [
+          "Gaussian(mu=0.013590656864271782, sigma=0.03583888343021005, name='recalib_H1_amplitude_9', latex_label='$A^H1_9$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_H1_frequency_0": [
+          "DeltaFunction(peak=19.999999999999996, name='recalib_H1_frequency_0', latex_label='$f^H1_0$', unit=None)"
+        ],
+        "priors/analytic/recalib_H1_frequency_1": [
+          "DeltaFunction(peak=35.595974349433575, name='recalib_H1_frequency_1', latex_label='$f^H1_1$', unit=None)"
+        ],
+        "priors/analytic/recalib_H1_frequency_2": [
+          "DeltaFunction(peak=63.35366949427668, name='recalib_H1_frequency_2', latex_label='$f^H1_2$', unit=None)"
+        ],
+        "priors/analytic/recalib_H1_frequency_3": [
+          "DeltaFunction(peak=112.7567797130382, name='recalib_H1_frequency_3', latex_label='$f^H1_3$', unit=None)"
+        ],
+        "priors/analytic/recalib_H1_frequency_4": [
+          "DeltaFunction(peak=200.68437191950207, name='recalib_H1_frequency_4', latex_label='$f^H1_4$', unit=None)"
+        ],
+        "priors/analytic/recalib_H1_frequency_5": [
+          "DeltaFunction(peak=357.17778775893936, name='recalib_H1_frequency_5', latex_label='$f^H1_5$', unit=None)"
+        ],
+        "priors/analytic/recalib_H1_frequency_6": [
+          "DeltaFunction(peak=635.7045685627314, name='recalib_H1_frequency_6', latex_label='$f^H1_6$', unit=None)"
+        ],
+        "priors/analytic/recalib_H1_frequency_7": [
+          "DeltaFunction(peak=1131.4261758188359, name='recalib_H1_frequency_7', latex_label='$f^H1_7$', unit=None)"
+        ],
+        "priors/analytic/recalib_H1_frequency_8": [
+          "DeltaFunction(peak=2013.710856636253, name='recalib_H1_frequency_8', latex_label='$f^H1_8$', unit=None)"
+        ],
+        "priors/analytic/recalib_H1_frequency_9": [
+          "DeltaFunction(peak=3583.999999999997, name='recalib_H1_frequency_9', latex_label='$f^H1_9$', unit=None)"
+        ],
+        "priors/analytic/recalib_H1_phase_0": [
+          "Gaussian(mu=-0.025266340313226415, sigma=0.022246674681316695, name='recalib_H1_phase_0', latex_label='$\\\\phi^H1_0$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_H1_phase_1": [
+          "Gaussian(mu=0.01620217705725967, sigma=0.02063658502522034, name='recalib_H1_phase_1', latex_label='$\\\\phi^H1_1$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_H1_phase_2": [
+          "Gaussian(mu=-0.0024393266653641127, sigma=0.01759546568933902, name='recalib_H1_phase_2', latex_label='$\\\\phi^H1_2$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_H1_phase_3": [
+          "Gaussian(mu=0.011073944427002, sigma=0.015187793976184031, name='recalib_H1_phase_3', latex_label='$\\\\phi^H1_3$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_H1_phase_4": [
+          "Gaussian(mu=0.010070381163272465, sigma=0.005358426672127893, name='recalib_H1_phase_4', latex_label='$\\\\phi^H1_4$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_H1_phase_5": [
+          "Gaussian(mu=-5.0828810297886076e-05, sigma=0.004190260723793212, name='recalib_H1_phase_5', latex_label='$\\\\phi^H1_5$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_H1_phase_6": [
+          "Gaussian(mu=0.008212794421964329, sigma=0.005315478896266001, name='recalib_H1_phase_6', latex_label='$\\\\phi^H1_6$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_H1_phase_7": [
+          "Gaussian(mu=0.008413297125457506, sigma=0.007656569352103865, name='recalib_H1_phase_7', latex_label='$\\\\phi^H1_7$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_H1_phase_8": [
+          "Gaussian(mu=0.01217766221854972, sigma=0.01652862101704339, name='recalib_H1_phase_8', latex_label='$\\\\phi^H1_8$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_H1_phase_9": [
+          "Gaussian(mu=0.01932846169061333, sigma=0.03232818668651902, name='recalib_H1_phase_9', latex_label='$\\\\phi^H1_9$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_amplitude_0": [
+          "Gaussian(mu=0.0030310000000000055, sigma=0.023508999999999995, name='recalib_V1_amplitude_0', latex_label='$A^V1_0$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_amplitude_1": [
+          "Gaussian(mu=0.006591633212017935, sigma=0.0227424068117398, name='recalib_V1_amplitude_1', latex_label='$A^V1_1$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_amplitude_2": [
+          "Gaussian(mu=0.0048256230661849935, sigma=0.023002790966199116, name='recalib_V1_amplitude_2', latex_label='$A^V1_2$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_amplitude_3": [
+          "Gaussian(mu=0.001279159922844298, sigma=0.02347280686596254, name='recalib_V1_amplitude_3', latex_label='$A^V1_3$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_amplitude_4": [
+          "Gaussian(mu=-0.007420469064510604, sigma=0.022322525024643918, name='recalib_V1_amplitude_4', latex_label='$A^V1_4$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_amplitude_5": [
+          "Gaussian(mu=0.0013560895016516369, sigma=0.02332654910030145, name='recalib_V1_amplitude_5', latex_label='$A^V1_5$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_amplitude_6": [
+          "Gaussian(mu=0.0020937038834521102, sigma=0.023401660292057657, name='recalib_V1_amplitude_6', latex_label='$A^V1_6$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_amplitude_7": [
+          "Gaussian(mu=0.0016320078234412984, sigma=0.02452213027097145, name='recalib_V1_amplitude_7', latex_label='$A^V1_7$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_amplitude_8": [
+          "Gaussian(mu=0.0006339999999999753, sigma=0.027009094145166782, name='recalib_V1_amplitude_8', latex_label='$A^V1_8$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_amplitude_9": [
+          "Gaussian(mu=0.0005500000000000504, sigma=0.03143500000000005, name='recalib_V1_amplitude_9', latex_label='$A^V1_9$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_frequency_0": [
+          "DeltaFunction(peak=19.999999999999996, name='recalib_V1_frequency_0', latex_label='$f^V1_0$', unit=None)"
+        ],
+        "priors/analytic/recalib_V1_frequency_1": [
+          "DeltaFunction(peak=35.595974349433575, name='recalib_V1_frequency_1', latex_label='$f^V1_1$', unit=None)"
+        ],
+        "priors/analytic/recalib_V1_frequency_2": [
+          "DeltaFunction(peak=63.35366949427668, name='recalib_V1_frequency_2', latex_label='$f^V1_2$', unit=None)"
+        ],
+        "priors/analytic/recalib_V1_frequency_3": [
+          "DeltaFunction(peak=112.7567797130382, name='recalib_V1_frequency_3', latex_label='$f^V1_3$', unit=None)"
+        ],
+        "priors/analytic/recalib_V1_frequency_4": [
+          "DeltaFunction(peak=200.68437191950207, name='recalib_V1_frequency_4', latex_label='$f^V1_4$', unit=None)"
+        ],
+        "priors/analytic/recalib_V1_frequency_5": [
+          "DeltaFunction(peak=357.17778775893936, name='recalib_V1_frequency_5', latex_label='$f^V1_5$', unit=None)"
+        ],
+        "priors/analytic/recalib_V1_frequency_6": [
+          "DeltaFunction(peak=635.7045685627314, name='recalib_V1_frequency_6', latex_label='$f^V1_6$', unit=None)"
+        ],
+        "priors/analytic/recalib_V1_frequency_7": [
+          "DeltaFunction(peak=1131.4261758188359, name='recalib_V1_frequency_7', latex_label='$f^V1_7$', unit=None)"
+        ],
+        "priors/analytic/recalib_V1_frequency_8": [
+          "DeltaFunction(peak=2013.710856636253, name='recalib_V1_frequency_8', latex_label='$f^V1_8$', unit=None)"
+        ],
+        "priors/analytic/recalib_V1_frequency_9": [
+          "DeltaFunction(peak=3583.999999999997, name='recalib_V1_frequency_9', latex_label='$f^V1_9$', unit=None)"
+        ],
+        "priors/analytic/recalib_V1_phase_0": [
+          "Gaussian(mu=-0.000331, sigma=0.026050000000000004, name='recalib_V1_phase_0', latex_label='$\\\\phi^V1_0$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_phase_1": [
+          "Gaussian(mu=0.0005033054651290527, sigma=0.03902085158819942, name='recalib_V1_phase_1', latex_label='$\\\\phi^V1_1$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_phase_2": [
+          "Gaussian(mu=-0.0031546807623411438, sigma=0.035779064203378716, name='recalib_V1_phase_2', latex_label='$\\\\phi^V1_2$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_phase_3": [
+          "Gaussian(mu=-0.0005407747629109065, sigma=0.02875857289342486, name='recalib_V1_phase_3', latex_label='$\\\\phi^V1_3$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_phase_4": [
+          "Gaussian(mu=9.960555509307747e-05, sigma=0.040428790231627786, name='recalib_V1_phase_4', latex_label='$\\\\phi^V1_4$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_phase_5": [
+          "Gaussian(mu=0.0007784223020715154, sigma=0.04365242230472573, name='recalib_V1_phase_5', latex_label='$\\\\phi^V1_5$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_phase_6": [
+          "Gaussian(mu=-0.00029009804573118373, sigma=0.0633198865924921, name='recalib_V1_phase_6', latex_label='$\\\\phi^V1_6$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_phase_7": [
+          "Gaussian(mu=-0.0002006908505610987, sigma=0.09688421883856617, name='recalib_V1_phase_7', latex_label='$\\\\phi^V1_7$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_phase_8": [
+          "Gaussian(mu=-0.001194, sigma=0.1169973442861342, name='recalib_V1_phase_8', latex_label='$\\\\phi^V1_8$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/recalib_V1_phase_9": [
+          "Gaussian(mu=-0.001121, sigma=0.15279499999999993, name='recalib_V1_phase_9', latex_label='$\\\\phi^V1_9$', unit=None, boundary='reflective')"
+        ],
+        "priors/analytic/theta_jn": [
+          "Sine(minimum=0, maximum=3.141592653589793, name='theta_jn', latex_label='$\\\\theta_{JN}$', unit=None, boundary=None)"
+        ],
+        "priors/analytic/tilt_1": [
+          "Sine(minimum=0, maximum=3.141592653589793, name='tilt_1', latex_label='$\\\\theta_1$', unit=None, boundary=None)"
+        ],
+        "priors/analytic/tilt_2": [
+          "Sine(minimum=0, maximum=3.141592653589793, name='tilt_2', latex_label='$\\\\theta_2$', unit=None, boundary=None)"
+        ],
+        "priors/analytic/zenith": [
+          "Sine(minimum=0, maximum=3.141592653589793, name=None, latex_label='$\\\\kappa$', unit=None, boundary=None)"
+        ]
+      },
+      "conditional_nuisance": "Original waveform-specific PE conditional nuisance prior; six spins marginalized at fixed chi_eff",
+      "metadata_provenance": {
+        "kind": "certified_public_9d_source_projected_to_4d",
+        "source_certificate_sha256": "d94c26d2e46882b9212a5bab1d69ba9bfbbd6f53d8cd092ef8f33ccc86d7309f",
+        "parent_fit_sha256": "1161fb0455635539bff0a277fa86da5f30c4d4f7e157cd07908a0c8d39ca7b89"
+      }
+    },
+    "spin_caps": [
+      0.99,
+      0.99
+    ],
+    "rho_embedded_in_scalar_likelihood": false,
+    "validation_status": "candidate_unvalidated",
+    "center": [
+      0.2074227883502334,
+      0.03624115184269022
+    ],
+    "scale": [
+      0.13988767439590719,
+      0.07353974458101017
+    ],
+    "components": [
+      {
+        "theta": [
+          2.8869340979869786,
+          -7.4564693297995355,
+          -6.2238204606015834,
+          14.722162915119728,
+          -13.34921636724962
+        ],
+        "logZ": -3.2513123348300335,
+        "coef": [
+          [
+            5.9588389436324,
+            -1.9753934055206033
+          ],
+          [
+            -0.02118332149856759,
+            -0.054557019014171135
+          ],
+          [
+            0.04566422718203569,
+            0.022150667507399913
+          ]
+        ],
+        "cov": [
+          [
+            1.2508537823605166e-05,
+            -3.2526190048057485e-05
+          ],
+          [
+            -3.252619004805748e-05,
+            0.017668079908496344
+          ]
+        ]
+      },
+      {
+        "theta": [
+          4.282872946770431,
+          -3.27095384597351,
+          -5.96411691955954,
+          9.798059925813824,
+          -4.914795870047327
+        ],
+        "logZ": -2.9403280718641467,
+        "coef": [
+          [
+            5.9551566591729115,
+            -1.935643727322117
+          ],
+          [
+            -0.02235606360178864,
+            0.005502626147977915
+          ],
+          [
+            0.027794655466093235,
+            0.007655025755610445
+          ]
+        ],
+        "cov": [
+          [
+            4.5815691966152774e-05,
+            -9.104822569178155e-07
+          ],
+          [
+            -9.104822569178254e-07,
+            0.01083043946119365
+          ]
+        ]
+      },
+      {
+        "theta": [
+          4.7256668412542835,
+          -1.3223853191225718,
+          -4.122667266973772,
+          4.780014626985119,
+          -1.733172073416308
+        ],
+        "logZ": -0.7198746854046023,
+        "coef": [
+          [
+            5.966129607390028,
+            -3.0193682692520074
+          ],
+          [
+            -0.033446935724901566,
+            0.27316280690365846
+          ],
+          [
+            0.03512049493074174,
+            0.01870232267434259
+          ]
+        ],
+        "cov": [
+          [
+            0.00015892308540517303,
+            0.001136954094876909
+          ],
+          [
+            0.001136954094876909,
+            0.0938745058204264
+          ]
+        ]
+      },
+      {
+        "theta": [
+          1.314398246734166,
+          -5.424687836899991,
+          -3.852846151732286,
+          8.993656503362674,
+          -8.497143872294902
+        ],
+        "logZ": -2.823621459093318,
+        "coef": [
+          [
+            5.9593549751433486,
+            -2.3790502342594535
+          ],
+          [
+            -0.020135548698473258,
+            -0.019580363356177327
+          ],
+          [
+            0.04236103759772458,
+            -0.07693726377888663
+          ]
+        ],
+        "cov": [
+          [
+            1.7703099919463887e-05,
+            0.0001958264089111515
+          ],
+          [
+            0.0001958264089111515,
+            0.05907147894318531
+          ]
+        ]
+      },
+      {
+        "theta": [
+          15.071326774311425,
+          -6.000224527757713,
+          -8.962504475848041,
+          9.327624508061577,
+          -3.0241154395739
+        ],
+        "logZ": 3.7071484461841724,
+        "coef": [
+          [
+            5.952933550919773,
+            -1.914063754707131
+          ],
+          [
+            -0.015188103487193377,
+            -0.13617113117653734
+          ],
+          [
+            0.017494689326646034,
+            0.06868577494347121
+          ]
+        ],
+        "cov": [
+          [
+            3.604081398054306e-05,
+            -5.854354835846814e-06
+          ],
+          [
+            -5.854354835846816e-06,
+            0.02731856391905977
+          ]
+        ]
+      },
+      {
+        "theta": [
+          -2.927118616537411,
+          4.464781507786878,
+          -1.6261846183366613,
+          2.577633887785831,
+          -3.244245332354386
+        ],
+        "logZ": -1.8168131838359862,
+        "coef": [
+          [
+            5.969508195289429,
+            -1.8804247863598138
+          ],
+          [
+            -0.01305944114945928,
+            0.019205394421284886
+          ],
+          [
+            0.03640310405203421,
+            -0.06402653319413029
+          ]
+        ],
+        "cov": [
+          [
+            3.6941942505514394e-05,
+            -0.00018058614845679273
+          ],
+          [
+            -0.00018058614845679273,
+            0.01518809482733905
+          ]
+        ]
+      },
+      {
+        "theta": [
+          -0.2705680364666984,
+          1.2250317397274801,
+          -2.7039765859471308,
+          3.178019534604575,
+          -1.6767114370580904
+        ],
+        "logZ": -2.9516619262308845,
+        "coef": [
+          [
+            5.9640334918316,
+            -2.262486991121087
+          ],
+          [
+            -0.029387253871479366,
+            -0.08026143808357508
+          ],
+          [
+            0.037575787985532155,
+            0.11393874604207724
+          ]
+        ],
+        "cov": [
+          [
+            8.006316240098914e-05,
+            0.0003165375045133468
+          ],
+          [
+            0.0003165375045133469,
+            0.06762518072275031
+          ]
+        ]
+      },
+      {
+        "theta": [
+          -2.664999156530613,
+          -18.85816359457174,
+          -1.106226971996017,
+          0.9936596070673417,
+          -10.913101836259713
+        ],
+        "logZ": 6.092445346979689,
+        "coef": [
+          [
+            5.966927197785538,
+            -1.9808622964185183
+          ],
+          [
+            -0.003060899407377653,
+            -0.035766536473441794
+          ],
+          [
+            0.033480146005827084,
+            0.021694822264623263
+          ]
+        ],
+        "cov": [
+          [
+            1.8570480560365203e-05,
+            6.817259048009595e-06
+          ],
+          [
+            6.81725904800959e-06,
+            0.014759587629105153
+          ]
+        ]
+      },
+      {
+        "theta": [
+          -1.871677637597245,
+          0.7577980254441751,
+          -0.795642634811509,
+          1.6774633574629048,
+          -1.9862320559104862
+        ],
+        "logZ": -2.2510511003552205,
+        "coef": [
+          [
+            5.966046826003273,
+            -2.2864205736338086
+          ],
+          [
+            -0.011860104197537542,
+            0.0372339898146896
+          ],
+          [
+            0.041700876214692095,
+            -0.06771838446315666
+          ]
+        ],
+        "cov": [
+          [
+            3.406096163889325e-05,
+            -0.0003218344240645149
+          ],
+          [
+            -0.00032183442406451496,
+            0.06638920733441195
+          ]
+        ]
+      },
+      {
+        "theta": [
+          4.419832900223653,
+          -0.5814191051029484,
+          -3.393624617146637,
+          3.8957179569252482,
+          -1.4874179742130282
+        ],
+        "logZ": 0.39173822016854043,
+        "coef": [
+          [
+            5.991041130367331,
+            -1.9478127357030257
+          ],
+          [
+            -0.036689950135441435,
+            0.012393096753644757
+          ],
+          [
+            0.03012793830514553,
+            -0.014683063770952166
+          ]
+        ],
+        "cov": [
+          [
+            0.0001111963792092355,
+            2.194902771519126e-05
+          ],
+          [
+            2.194902771519127e-05,
+            0.018497545795755785
+          ]
+        ]
+      },
+      {
+        "theta": [
+          -1.50385247599426,
+          -16.210670534421016,
+          -1.79186390225115,
+          4.099889888099854,
+          -12.920997031220688
+        ],
+        "logZ": 3.085733350406814,
+        "coef": [
+          [
+            5.966861918601916,
+            -2.1561618001409433
+          ],
+          [
+            -0.008999390355454148,
+            0.009619431972138125
+          ],
+          [
+            0.04406063462698759,
+            0.07519592021447297
+          ]
+        ],
+        "cov": [
+          [
+            9.831835999349871e-06,
+            -4.767488479200956e-05
+          ],
+          [
+            -4.767488479200956e-05,
+            0.060869847617773004
+          ]
+        ]
+      },
+      {
+        "theta": [
+          -1.8754319800710706,
+          -7.1467961054170095,
+          -1.113834254102334,
+          0.0759942996677138,
+          -7.860170154327871
+        ],
+        "logZ": -1.6002523921725196,
+        "coef": [
+          [
+            5.966759763877676,
+            -1.9654885051811242
+          ],
+          [
+            -0.009839346276472987,
+            -0.004005425788383238
+          ],
+          [
+            0.040727767436437114,
+            -0.0203261424911209
+          ]
+        ],
+        "cov": [
+          [
+            4.039759856996447e-05,
+            6.371423786019746e-05
+          ],
+          [
+            6.371423786019746e-05,
+            0.021949868469615302
+          ]
+        ]
+      },
+      {
+        "theta": [
+          165.5413661615326,
+          -66.79993629122411,
+          -70.44669897788806,
+          62.37802385254242,
+          -14.403085651666562
+        ],
+        "logZ": 108.75428934112279,
+        "coef": [
+          [
+            6.047635462528909,
+            -0.48530292643335554
+          ],
+          [
+            -0.025046005679435584,
+            -0.8981902552769676
+          ],
+          [
+            0.01597671427986731,
+            0.2869365824826885
+          ]
+        ],
+        "cov": [
+          [
+            1.8768165956035688e-05,
+            -0.0003031142028045824
+          ],
+          [
+            -0.0003031142028045824,
+            0.0195479482158063
+          ]
+        ]
+      },
+      {
+        "theta": [
+          -1.0391630372021892,
+          -6.39503310712142,
+          -1.2084165675353689,
+          1.340450306339195,
+          -3.956216002810063
+        ],
+        "logZ": -0.19192846563157495,
+        "coef": [
+          [
+            5.96088123165959,
+            -2.946516893030474
+          ],
+          [
+            -0.006206152309856315,
+            0.17070728060304075
+          ],
+          [
+            0.02606428455163703,
+            -0.5241259089446437
+          ]
+        ],
+        "cov": [
+          [
+            3.587198106186976e-05,
+            0.0009606744115731256
+          ],
+          [
+            0.0009606744115731254,
+            0.10722861775881538
+          ]
+        ]
+      },
+      {
+        "theta": [
+          8.269513433398002,
+          -7.606935956853837,
+          -11.011505187379539,
+          19.987977103775325,
+          -11.649912003688376
+        ],
+        "logZ": -2.952635308403508,
+        "coef": [
+          [
+            5.955075997772217,
+            -2.2647695208865595
+          ],
+          [
+            -0.02738948114125082,
+            0.043434236045844996
+          ],
+          [
+            0.03645531843091301,
+            -0.12687854402877777
+          ]
+        ],
+        "cov": [
+          [
+            1.5400161451301267e-05,
+            1.7022660717683314e-05
+          ],
+          [
+            1.7022660717683318e-05,
+            0.06746659248165028
+          ]
+        ]
+      },
+      {
+        "theta": [
+          24.766749035861935,
+          -8.247335293014656,
+          -19.362777862327995,
+          17.387932175004995,
+          -5.408698157574177
+        ],
+        "logZ": 4.560426939479669,
+        "coef": [
+          [
+            5.9564551889529005,
+            -1.9333381839328887
+          ],
+          [
+            -0.02718626034719505,
+            -0.2680843903986861
+          ],
+          [
+            0.02788360383914199,
+            0.04871859230448898
+          ]
+        ],
+        "cov": [
+          [
+            3.789443139068738e-05,
+            0.00017763662019294025
+          ],
+          [
+            0.00017763662019294033,
+            0.04532764648474151
+          ]
+        ]
+      }
+    ],
+    "component_weights": [
+      0.11108426642942942,
+      0.1111780159928647,
+      0.02534540027393599,
+      0.1045591150745312,
+      0.07789124466235198,
+      0.028075972285255005,
+      0.06363847638869777,
+      0.07654338391094995,
+      0.05201499514779697,
+      0.031059778572203565,
+      0.09754888730814892,
+      0.060190081448425366,
+      0.0017067357593070155,
+      0.028514171097503926,
+      0.08754812153737543,
+      0.04310135411122286
+    ],
+    "em_iterations": 136,
+    "em_objective_history": [
+      5.646796050647469,
+      5.702034230225427,
+      5.72689088019758,
+      5.744882680836145,
+      5.7576590895411615,
+      5.766245431665533,
+      5.772288527255995,
+      5.776947327365075,
+      5.780807109993632,
+      5.7840671215314385,
+      5.7867563703016565,
+      5.788927448505849,
+      5.790669048791869,
+      5.792095482459464,
+      5.7932992190903745,
+      5.794348241972449,
+      5.7952921483621775,
+      5.7961666881745995,
+      5.7969971627872665,
+      5.797800858878529,
+      5.798588698333918,
+      5.799366395055446,
+      5.80013583420962,
+      5.800897666146268,
+      5.801653072480568,
+      5.802391446989603,
+      5.803079140009867,
+      5.803708489211639,
+      5.804292144613726,
+      5.804834382937479,
+      5.805336245349031,
+      5.805798943461932,
+      5.806223813801326,
+      5.806612275875942,
+      5.806966044002144,
+      5.807287222493523,
+      5.80757824904258,
+      5.807841751217896,
+      5.808080387943456,
+      5.808296724501377,
+      5.808493156316278,
+      5.8086718743821395,
+      5.808834857935686,
+      5.808983881757446,
+      5.8091205299236135,
+      5.809246211669112,
+      5.809362177422441,
+      5.809469534282971,
+      5.809569260703634,
+      5.8096622202946175,
+      5.809749174693788,
+      5.809830795453925,
+      5.809907674909961,
+      5.809980336011838,
+      5.81004924113599,
+      5.810114799913078,
+      5.810177376129854,
+      5.810237293775525,
+      5.810294842310274,
+      5.810350281235129,
+      5.810403844040571,
+      5.810455741606993,
+      5.8105061651247185,
+      5.810555288594477,
+      5.810603270964167,
+      5.8106502579507655,
+      5.810696383592002,
+      5.810741771567603,
+      5.81078653632645,
+      5.810830784053001,
+      5.8108746135046125,
+      5.810918116749431,
+      5.810961379833506,
+      5.811004483404104,
+      5.811047503314895,
+      5.8110905112343065,
+      5.811133575273207,
+      5.81117676063741,
+      5.811220130294867,
+      5.8112637456227025,
+      5.811307666964074,
+      5.8113519539766365,
+      5.811396665591924,
+      5.811441859333174,
+      5.811487589668426,
+      5.811533905036205,
+      5.811580843224757,
+      5.811628424989067,
+      5.811676646238849,
+      5.811725469844186,
+      5.811774818941062,
+      5.811824574175878,
+      5.81187457705109,
+      5.811924640094713,
+      5.81197456234561,
+      5.812024146720676,
+      5.812073215308368,
+      5.812121619737786,
+      5.812169245710853,
+      5.812216012484585,
+      5.812261868953357,
+      5.812306788045077,
+      5.812350760761682,
+      5.812393790700229,
+      5.812435889470141,
+      5.8124770731307525,
+      5.812517359599978,
+      5.8125567668961455,
+      5.8125953120443965,
+      5.81263301047961,
+      5.812669875799297,
+      5.812705919748023,
+      5.8127411523450085,
+      5.812775582095118,
+      5.812809216246316,
+      5.812842061074688,
+      5.812874122191887,
+      5.8129054048791575,
+      5.812935914462042,
+      5.812965656749913,
+      5.81299463858545,
+      5.81302286858848,
+      5.81305035826349,
+      5.813077123831924,
+      5.813103189603538,
+      5.813128594856545,
+      5.813153409379371,
+      5.813177772365128,
+      5.813202000026797,
+      5.81322690530473,
+      5.813254666714304,
+      5.81328932636273,
+      5.8133270322829365,
+      5.813353508706543,
+      5.813374424412963,
+      5.81339412920876
+    ],
+    "em_iteration_limit_reached": false,
+    "component_row_ess": [
+      3271.377981226646,
+      3341.877816583685,
+      622.26108786638,
+      3515.9290839256482,
+      1672.2085068272033,
+      625.3267461452086,
+      1816.391889248992,
+      2141.768520424771,
+      1672.6837816683958,
+      632.8038707373004,
+      2697.2528102957126,
+      2330.954710267835,
+      23.334399861923686,
+      745.298631843626,
+      2666.9181597864563,
+      1356.5969217719799
+    ],
+    "grid_pi_mass_error": 4.89101473929443e-05,
+    "source": {
+      "reference_sha256": "78f64164dcef2e35eb3c221f754ef37da46243ba366a9b264cb466c996a24a82",
+      "metadata_sha256": "a25f9319447d9cf2ab0c4b35a38c8b58b6f4ac78018f0894dcee7fe12cc77f3a",
+      "fitter_sha256": "b24a0cbf492afdf3bd9c5be7b404d144699f3e339e1dc0abfb6bb7f2a33d8c3e",
+      "leaf_sha256": "bea8929dc0cd1cef0947a49c15b90faa6376d9b03a1b261db9c6fb558bf496b7"
+    },
+    "training": {
+      "split": "intrinsic-group split",
+      "split_seed": 73,
+      "n_train": 13090,
+      "n_heldout": 3274,
+      "native_posterior_row_ess": 13089.999999999995,
+      "component_attempt_failures": []
+    }
+  }
+}

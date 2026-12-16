@@ -1,0 +1,65 @@
+{
+  "schema": "nal-collection-v1",
+  "collection_id": "quasicircular/20261201-population-native-fixed-published-o3-22685054-v1",
+  "family": "quasicircular",
+  "coordinates": [
+    "mc_source",
+    "eta",
+    "s1x",
+    "s1y",
+    "s1z",
+    "s2x",
+    "s2y",
+    "s2z",
+    "redshift"
+  ],
+  "likelihood_backend": "native_geometric4_archive",
+  "source_revision": "80c6600f1e8b6b0af8aff3ee6a5d031fb9df1c67",
+  "selection_policy": "Published population FAR below 1 per year, exact accepted GWTC-3 v3 fixed source-chart fits",
+  "requested_events": [
+    "GW191103_012549"
+  ],
+  "entries": [
+    {
+      "event": "GW191103_012549",
+      "analysis_id": "GW191103_012549__20261201-population-native-fixed-published-o3-22685054-v1",
+      "source_id": "GW191103_012549__20261201-population-native-fixed-published-o3-22685054-v1",
+      "fit": {
+        "path": "fits/GW191103_012549.json",
+        "sha256": "b5d5f1dde93ed46c9a401cdf4c4b63f908e88b266a7deae3d6073395b1f80674"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW191103_012549.json",
+        "sha256": "9ebd3f186946cb8216b491047ed9bb09d5e937a9925ffb4941113238cb6abf3d"
+      }
+    }
+  ],
+  "unresolved": [],
+  "source_manifest": {
+    "path": "sources.json",
+    "sha256": "d3d05650d731f6d370b2e7cec1c4b180f1ed6930fa789b2daff9d2d151efb960"
+  },
+  "runtime": {
+    "modules": {
+      "geometric_density": "6aeb230f6ca9817de5fd0834caa62cca3ae70ea6285fbd3efed07b578cf12de6",
+      "geometric_density_v4": "656cf95c91b0214c9544411ab0928b1bd1dc0983ba7058f45f16cbe08d8a7430",
+      "native": "3dbce4e8ea7e34e33f43df0a6cc3e6f2a03ece41c3887e010d3d3ecb9ffc62bf",
+      "precessing_recovery": "caccfc62c616c2380234af39eba633822befb1d5938b6f554aad772ad2513814",
+      "rf_density": "788c5adf6195858a8261f973c0ae3f38809bfa5389536b4989926d93f4059624",
+      "rf_transverse_spin": "65f2f15f0130cdc8c16608f38e12048ccd9da78f2d21148582f3313426fa53f8",
+      "conditional": "78fb569a42cbd9dbc68ced035faa3a7af097981f061906ab6b3c7a005c67460e",
+      "conditional_tilt": "6512196be8b4a4b79453c7c807bdec0947d4b46a36f1f1bd3119d312e0dd75f7"
+    },
+    "dependencies": [
+      "numpy",
+      "scipy",
+      "astropy",
+      "scikit-learn"
+    ],
+    "correction": "conditional_histogram"
+  }
+}

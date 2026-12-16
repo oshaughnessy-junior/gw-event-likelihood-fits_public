@@ -1,0 +1,103 @@
+{
+  "schema": "nal-collection-v1",
+  "collection_id": "quasicircular/20261201-o4b-detector-spline-v1",
+  "family": "quasicircular",
+  "coordinates": [
+    "mc_source",
+    "eta",
+    "s1x",
+    "s1y",
+    "s1z",
+    "s2x",
+    "s2y",
+    "s2z",
+    "redshift"
+  ],
+  "likelihood_backend": "native_geometric4_archive",
+  "source_revision": "RIFT_roboto_paper@aee3eb20f646f30e13d8155b21ac14d4601cdf41 with exact archived CIT execution checksums",
+  "selection_policy": "Three frozen-source O4b detector-chart spline refits passing native, conditional, and physical-pair checks on two original-group partitions.",
+  "requested_events": [
+    "GW240514_121713",
+    "GW240621_214041",
+    "GW240615_113620"
+  ],
+  "entries": [
+    {
+      "event": "GW240514_121713",
+      "analysis_id": "GW240514_121713__20261201-o4b-detector-spline-v1",
+      "source_id": "GW240514_121713__20261201-o4b-detector-spline-v1",
+      "fit": {
+        "path": "fits/GW240514_121713.json",
+        "sha256": "34aecdf2f332b3ee146ca70cc92cacc41ae2eb10d6c0a361a24860fa2b6dfd52"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW240514_121713.json",
+        "sha256": "dc63cb7e0de3e2fbfbb95e0021888ca7edd32a49cd937c78ad3d027aa3e753ab"
+      }
+    },
+    {
+      "event": "GW240621_214041",
+      "analysis_id": "GW240621_214041__20261201-o4b-detector-spline-v1",
+      "source_id": "GW240621_214041__20261201-o4b-detector-spline-v1",
+      "fit": {
+        "path": "fits/GW240621_214041.json",
+        "sha256": "553b71ea04fb34d071c667ea177b77f760655a41db8ed02a08e1414fb84c7527"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW240621_214041.json",
+        "sha256": "4f3f2a9b32a7299465ad56cd2c25bcf3930f9f4d89e403388d33e849238ebd0f"
+      }
+    },
+    {
+      "event": "GW240615_113620",
+      "analysis_id": "GW240615_113620__20261201-o4b-detector-spline-v1",
+      "source_id": "GW240615_113620__20261201-o4b-detector-spline-v1",
+      "fit": {
+        "path": "fits/GW240615_113620.json",
+        "sha256": "2c157219249c1a98f2fb5d830ca04f17ced8b01eadd5ef5b165f540268a09808"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW240615_113620.json",
+        "sha256": "1a7adce2077e2d494bc3a4e44de1b05db59300b5cf3959fcfb5089e4705680f3"
+      }
+    }
+  ],
+  "unresolved": [],
+  "source_manifest": {
+    "path": "sources.json",
+    "sha256": "b24b9459b92845c9ead61a5bfaf4109b8be89e0a0fb8e00e1ff065732426e86d"
+  },
+  "runtime": {
+    "modules": {
+      "geometric_density": "6aeb230f6ca9817de5fd0834caa62cca3ae70ea6285fbd3efed07b578cf12de6",
+      "geometric_density_v4": "656cf95c91b0214c9544411ab0928b1bd1dc0983ba7058f45f16cbe08d8a7430",
+      "native": "3dbce4e8ea7e34e33f43df0a6cc3e6f2a03ece41c3887e010d3d3ecb9ffc62bf",
+      "precessing_recovery": "caccfc62c616c2380234af39eba633822befb1d5938b6f554aad772ad2513814",
+      "rf_density": "788c5adf6195858a8261f973c0ae3f38809bfa5389536b4989926d93f4059624",
+      "rf_transverse_spin": "65f2f15f0130cdc8c16608f38e12048ccd9da78f2d21148582f3313426fa53f8",
+      "conditional": "78fb569a42cbd9dbc68ced035faa3a7af097981f061906ab6b3c7a005c67460e",
+      "inspiral_chart": "999dffa4f21fd1738224f27a35b6598e62087b819a6ce65ba1f58a4e5f10c64f",
+      "spline_tilt": "ba11c0b977e4ccc5c9938f4887e4ba74bcdbd21160fb253ef014edc07b84b182"
+    },
+    "dependencies": [
+      "numpy",
+      "scipy",
+      "astropy",
+      "scikit-learn"
+    ],
+    "chart": "detector",
+    "correction": "conditional_spline"
+  }
+}

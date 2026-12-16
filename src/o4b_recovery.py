@@ -118,11 +118,21 @@ class O4bRecoveryArchive:
         return artifact
     def restore_model(self,event,grid_directory,**options):
         if options.get('allow_diagnostic'):raise ValueError('Diagnostic acknowledgment cannot enable likelihood restoration')
-        artifact=self.artifact(event,**options);asset=artifact['external_distance_grid'];p=_inside(Path(grid_directory),asset['filename']);raw=p.read_bytes()
-        if hashlib.sha256(raw).hexdigest()!=asset['sha256']:raise ValueError('External distance-grid checksum mismatch')
-        grid=json.loads(raw)
-        if canonical_sha(grid)!=asset['canonical_sha256'] or set(grid)!={'dl','log_pdf_dl'}:raise ValueError('External distance-grid content mismatch')
-        model=json.loads(json.dumps(artifact['fit']));model['bounds']['distance'].update(grid)
-        digest=canonical_sha(model)
-        if digest!=artifact['upstream_model_canonical_sha256'] or digest!=artifact['relocation_witness']['restored_model_canonical_sha256']:raise ValueError('Model restoration differs from validated upstream model')
-        return model
+        return restore_external_distance_grid(self.artifact(event,**options), grid_directory)
+
+
+def restore_external_distance_grid(artifact, grid_directory):
+    asset = artifact['external_distance_grid']
+    raw = _inside(Path(grid_directory), asset['filename']).read_bytes()
+    if hashlib.sha256(raw).hexdigest() != asset['sha256']:
+        raise ValueError('External distance-grid checksum mismatch')
+    grid = json.loads(raw)
+    if canonical_sha(grid) != asset['canonical_sha256'] or set(grid) != {'dl', 'log_pdf_dl'}:
+        raise ValueError('External distance-grid content mismatch')
+    model = json.loads(json.dumps(artifact['fit']))
+    model['bounds']['distance'].update(grid)
+    digest = canonical_sha(model)
+    if (digest != artifact['upstream_model_canonical_sha256']
+            or digest != artifact['relocation_witness']['restored_model_canonical_sha256']):
+        raise ValueError('Model restoration differs from validated upstream model')
+    return model

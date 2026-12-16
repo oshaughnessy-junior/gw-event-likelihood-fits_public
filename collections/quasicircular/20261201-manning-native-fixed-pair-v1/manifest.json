@@ -1,0 +1,119 @@
+{
+  "schema": "nal-collection-v1",
+  "collection_id": "quasicircular/20261201-manning-native-fixed-pair-v1",
+  "family": "quasicircular",
+  "coordinates": [
+    "mc_source",
+    "eta",
+    "s1x",
+    "s1y",
+    "s1z",
+    "s2x",
+    "s2y",
+    "s2z",
+    "redshift"
+  ],
+  "likelihood_backend": "native_geometric4_archive",
+  "source_revision": "RIFT_roboto_paper@bd680e72772a8fda8dc0b6e68e1f3f15919464e9 model producer with exact CIT fit and fixed-validation execution file checksums",
+  "selection_policy": "Four exact Manning SEOBNRv5PHM public refits with complete native conditional holdouts and fixed-coefficient physical-pair validation.",
+  "requested_events": [
+    "GW190408_181802",
+    "GW190512_180714",
+    "GW190728_064510",
+    "GW191129_134029"
+  ],
+  "entries": [
+    {
+      "event": "GW190408_181802",
+      "analysis_id": "GW190408_181802__20261201-manning-native-fixed-pair-v1",
+      "source_id": "GW190408_181802__20261201-manning-native-fixed-pair-v1",
+      "fit": {
+        "path": "fits/GW190408_181802.json",
+        "sha256": "c4db74f4d74dd1126f478652456769f99fccab61177a39b0521866526dc4e872"
+      },
+      "validation": {
+        "path": "validation/GW190408_181802.json",
+        "sha256": "e3dd35acadff1fe7810acc4245dfa4273de7046c36fbe55f69d2b9f9e88d7722"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      }
+    },
+    {
+      "event": "GW190512_180714",
+      "analysis_id": "GW190512_180714__20261201-manning-native-fixed-pair-v1",
+      "source_id": "GW190512_180714__20261201-manning-native-fixed-pair-v1",
+      "fit": {
+        "path": "fits/GW190512_180714.json",
+        "sha256": "a4fffbaf2f91d36efa7de2a47b18f744add84e59086c856ebd5ae8716100f30b"
+      },
+      "validation": {
+        "path": "validation/GW190512_180714.json",
+        "sha256": "7620a086fd79078fe205b1e31f63feb64fc2140591ea6ab5a747245f22f1b071"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      }
+    },
+    {
+      "event": "GW190728_064510",
+      "analysis_id": "GW190728_064510__20261201-manning-native-fixed-pair-v1",
+      "source_id": "GW190728_064510__20261201-manning-native-fixed-pair-v1",
+      "fit": {
+        "path": "fits/GW190728_064510.json",
+        "sha256": "c3456ea4bd9b0dc8aaf4ee156c4b1a910d00bebe216851e4ff051aaa13ada77f"
+      },
+      "validation": {
+        "path": "validation/GW190728_064510.json",
+        "sha256": "234aa261a418916f041a824829a1c82178d0aba61a1162b0bd59638298712591"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      }
+    },
+    {
+      "event": "GW191129_134029",
+      "analysis_id": "GW191129_134029__20261201-manning-native-fixed-pair-v1",
+      "source_id": "GW191129_134029__20261201-manning-native-fixed-pair-v1",
+      "fit": {
+        "path": "fits/GW191129_134029.json",
+        "sha256": "ee67de18a1f911332073faf0d76bdfa380c3c5833e2af4d1ea44b51bfcdf1afc"
+      },
+      "validation": {
+        "path": "validation/GW191129_134029.json",
+        "sha256": "5c0fe0f5a16d63a3583ab3911027236b69e48dfac2968d4612aa4b485d2fd7fd"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      }
+    }
+  ],
+  "unresolved": [],
+  "source_manifest": {
+    "path": "sources.json",
+    "sha256": "64383e4d0d2e0218560577db513ba4b208564a9fa80f5ed25703a1bd0172c6ec"
+  },
+  "runtime": {
+    "modules": {
+      "geometric_density": "6aeb230f6ca9817de5fd0834caa62cca3ae70ea6285fbd3efed07b578cf12de6",
+      "geometric_density_v4": "656cf95c91b0214c9544411ab0928b1bd1dc0983ba7058f45f16cbe08d8a7430",
+      "native": "3dbce4e8ea7e34e33f43df0a6cc3e6f2a03ece41c3887e010d3d3ecb9ffc62bf",
+      "precessing_recovery": "caccfc62c616c2380234af39eba633822befb1d5938b6f554aad772ad2513814",
+      "rf_density": "788c5adf6195858a8261f973c0ae3f38809bfa5389536b4989926d93f4059624",
+      "rf_transverse_spin": "65f2f15f0130cdc8c16608f38e12048ccd9da78f2d21148582f3313426fa53f8",
+      "conditional": "78fb569a42cbd9dbc68ced035faa3a7af097981f061906ab6b3c7a005c67460e",
+      "conditional_tilt": "6512196be8b4a4b79453c7c807bdec0947d4b46a36f1f1bd3119d312e0dd75f7"
+    },
+    "dependencies": [
+      "numpy",
+      "scipy",
+      "astropy",
+      "scikit-learn"
+    ],
+    "correction": "conditional_histogram"
+  }
+}

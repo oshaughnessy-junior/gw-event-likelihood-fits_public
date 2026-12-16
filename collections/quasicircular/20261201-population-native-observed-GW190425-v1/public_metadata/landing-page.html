@@ -1,0 +1,175 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
+          "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html>
+   <head>
+<script>var serverStatusUrl = '/cgi-bin/DocDB/serverstatus.sh'</script>
+<script>var HOME_MAX_DOCS = 500</script>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-MML-AM_CHTML' async></script><meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+<title>LIGO-P2000026-v2: Parameter estimation sample release for GW190425</title>
+<!-- 
+	file_root: /usr1/www/html/public/
+	document_root: /usr1/www/html/public/
+	 -->
+<link rel="stylesheet" href="/public/Static/css/DocDB.css" type="text/css" />
+<!--[if IE]>
+<link rel="stylesheet" href="/public/Static/css/DocDB_IE.css" type="text/css" />
+<![endif]-->
+<link rel="stylesheet" href="/public/Static/css/DocDB.css" type="text/css" />
+<!--[if IE]>
+<link rel="stylesheet" href="/public/Static/css/DocDB_IE.css" type="text/css" />
+<![endif]-->
+<link rel="stylesheet" href="/public/Static/css/LIGODocDB.css" type="text/css" />
+<link rel="stylesheet" href="/public/Static/css/LIGODocDB.css" type="text/css" />
+<link rel="stylesheet" href="/public/Static/css/DocDBShowDocument.css" type="text/css" />
+<link rel="stylesheet" href="/public/Static/css/DocDBShowDocument.css" type="text/css" />
+<script type="text/javascript" src="/public/Static/js/prototype.js?DocDBVersion=3.6.1"></script>
+<script type="text/javascript" src="/public/Static/js/ValidateForm.js?DocDBVersion=3.6.1"></script>
+<script type="text/javascript" src="/public/Static/js/Signatures.js?DocDBVersion=3.6.1"></script>
+<script type="text/javascript" src="/public/Static/js/serverstatus.js?DocDBVersion=3.6.1"></script>
+<script type="text/javascript" src="/public/Static/js/ICSLink.js?DocDBVersion=3.6.1"></script>
+<script type="text/javascript" src="/public/Static/js/PopUps.js?DocDBVersion=3.6.1"></script>
+<script type="text/javascript" src="/public/Static/js/MathJaxToggle.js?DocDBVersion=3.6.1"></script>
+</head>
+<body class="Normal" onLoad="
+         if (typeof(addAuthorBlurEvent) !== 'undefined') {
+            addAuthorBlurEvent();
+            AUTHORLIST_STATE = 'dontpaste';
+         }
+
+         if (typeof(window.Prototype) !== 'undefined') {
+            if (typeof(observeSigDivs) !== 'undefined') {
+               getRemoteUser();
+               if ($('signatures')) {
+                  $('signatures').insert(SIG);
+                  observeSigDivs();
+                  getSignerList();
+               }
+               if ($('signoffs')) {
+                  stuffGetSigs(DOCREVID);
+               }
+            }
+
+            if ($('documentadd')) {
+               DOCUMENTADD_LOADSTATE = $('documentadd').serialize();
+            }
+   }
+         startServerStatus(900000);
+      ">
+<h1 id=title>LIGO&nbsp;Document&nbsp;P2000026-v2</h1>
+<div class="DocDBNavBar">
+<div id=serverstatus class=serverstatus></div>
+<ul class=topnav>
+<li><a href="https://dcc.ligo.org/cgi-bin/DocDB/DocumentDatabase">Home</a>
+<li><a href="https://dcc.ligo.org/cgi-bin/DocDB/ListBy?days=2&maxdocs=500">Recent Changes</a>
+<li><a href="https://dcc.ligo.org/cgi-bin/DocDB/ListTopics">Topics</a>
+<li><a href="https://dcc.ligo.org/cgi-bin/private/DocDB/DocumentDatabase">Login</a>
+</ul>
+</div>
+<div id="RevisionInfo">
+<div id="Header3Col">
+<div id="DocTitle">
+<h1>Parameter estimation sample release for GW190425</h1>
+</div>
+</div>
+<div id="LeftColumn3Col">
+<div id="BasicDocInfo">
+<dl>
+<dt>Document #:</dt><dd><a href="/LIGO-P2000026/public" title="LIGO-P2000026-v2">LIGO-P2000026-v2</a></dd>
+<dt>Document type:</dt><dd>P - Publications</dd>
+</dl>
+</div>
+<div id="UpdateButtons">
+<form method="post" action="https://dcc.ligo.org/cgi-bin/private/DocDB/ShowDocument?docid=165721" enctype="multipart/form-data"><div>
+<input type="hidden" name="docid" value="165721"  /><input type="hidden" name="version" value="2"  /><input type="submit" name=".submit" value="Login to modify" />
+</div>
+</form>
+</div>
+</div>
+<div id="MainColumn3Col">
+<div id="RightColumn3Col">
+<div id="OtherVersions">
+<b>Other Versions:</b>
+<table id="OtherVersionTable" class="Alternating LowPaddedTable">
+<tr class="alt"><td><a href="/LIGO-P2000026-v1/public" title="LIGO-P2000026-v1">LIGO-P2000026-v1</a>
+<br/>23 Jan 2020, 21:02
+</td></tr>
+</table>
+</div>
+</div>
+<div id="Abstract">
+<dl>
+<dt class="InfoHeader"><span class="InfoHeader">Abstract:</span></dt>
+<dd>As an accompaniment to "<a href="https://dcc.ligo.org/LIGO-P190425/public">GW190425: Observation of a Compact Binary Coalescence with Total Mass ~3.4 Msun</a>", this page contains the associated data release of:
+<ul>
+<li> An hdf5 file containing:
+<ul>
+<li> posterior (and prior) samples detailing the inference on the compact binary coalescence observations presented in the above publication (which includes three parameterized waveform families, each with low-spin and high-spin priors);
+<li> power spectral densities (PSDs) of the L1 and V1 detector noise around this event;
+<li> calibration uncertainty envelopes around this event;
+<li> the configuration file associated with the LALInference parameter estimation runs.
+</ul>
+<li> A python notebook 'GW190425_posterior_samples.ipynb' and associated html file which documents the content of the sample release, together with examples of how to access and create plots of the sample release content.
+<li> Strain data around this event are available at the <a href="https://www.gw-openscience.org/eventapi/html/O3_Discovery_Papers/GW190425/v1/">GW Open Science Center (GWOSC), at gw-openscience.org</a>.
+<li> Skymaps are available at <a href="https://gracedb.ligo.org/superevents/S190425z/view/">GraceDB.ligo.org</a>.
+</ul>
+</dd>
+</dl>
+<small id='MathJaxInsert' class='MathJaxInsert'></small>
+</div>
+<div id="Files">
+<dl>
+<dt class="InfoHeader"><span class="InfoHeader">Files in Document:</span></dt>
+<dd class="FileList">
+<ul>
+<li><a href="https://dcc.ligo.org/public/0165/P2000026/002/GW190425_posterior_samples.html" title="GW190425_posterior_samples.html">GW190425_posterior_samples.html</a> (9.7 MB)</li>
+</ul>
+</dd>
+<dd class="FileList"><em>Other Files:</em>
+<ul>
+<li><a href="https://dcc.ligo.org/public/0165/P2000026/002/GW190425_posterior_samples.ipynb" title="GW190425_posterior_samples.ipynb">GW190425_posterior_samples.ipynb</a> (9.4 MB)</li>
+<li><a href="https://dcc.ligo.org/public/0165/P2000026/002/posterior_samples.h5" title="posterior_samples.h5">posterior_samples.h5</a> (661.1 MB)</li>
+</ul>
+</dd>
+</dl>
+</div>
+<div id="Topics">
+<dl>
+<dt class="InfoHeader"><span class="InfoHeader">Topics:</span></dt>
+<ul>
+<li><a href="https://dcc.ligo.org/cgi-bin/DocDB/ListBy?topicid=50" title="Compact Binaries">Compact Binaries</a></li>
+<li><a href="https://dcc.ligo.org/cgi-bin/DocDB/ListBy?topicid=4" title="Data Analysis">Data Analysis</a></li>
+</ul>
+</dl>
+</div>
+<div id="AuthorGroups"><dl><dt class="InfoHeader"><span class="InfoHeader">Author Groups:</span></dt></span></dt><ul><li><a href="https://dcc.ligo.org/cgi-bin/DocDB/ListBy?authorgroupid=3" >LVC</a></li></ul></dl></div><div id="XRefs">
+<dl>
+<dt class="InfoHeader"><span class="InfoHeader">Related Documents:</span></dt>
+<ul>
+<li>LIGO-P190425: <a href="/LIGO-P190425/public" title="LIGO-P190425-v10">GW190425: Observation of a Compact Binary Coalescence with Total Mass ~3.4 Msun</a></li>
+</ul>
+</dl></div>
+</div>
+<div id="Footer3Col">
+</div>
+</div>
+<div class="DocDBNavBar">
+<div id=serverstatus class=serverstatus></div>
+<ul class=topnav>
+<li><a href="https://dcc.ligo.org/cgi-bin/DocDB/DocumentDatabase">Home</a>
+<li><a href="https://dcc.ligo.org/cgi-bin/DocDB/ListBy?days=2&maxdocs=500">Recent Changes</a>
+<li><a href="https://dcc.ligo.org/cgi-bin/DocDB/ListTopics">Topics</a>
+<li><a href="https://dcc.ligo.org/cgi-bin/private/DocDB/DocumentDatabase">Login</a>
+</ul>
+</div>
+<br><p style="clear:left"><small>
+<a href="https://dcc.ligo.org//wiki/index.php/Main_Page">DCC</a> <a href="/login/news.shtml">Version 3.6.1</a>, contact 
+<i>
+<a href="mailto:dcc-help@ligo.org">DCC Help</a>
+</i>
+</small><br/>
+
+<footer class="NSFFooter">
+
+The LIGO Laboratory is supported by the National Science Foundation and operated jointly by Caltech and MIT. Any opinions, findings and conclusions or recommendations expressed in this material do not necessarily reflect the views of the National Science Foundation.
+</footer>
+</body></html>

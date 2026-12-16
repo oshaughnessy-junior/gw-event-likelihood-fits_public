@@ -1,0 +1,62 @@
+{
+  "schema": "nal-collection-v1",
+  "collection_id": "quasicircular/20261201-population-native-legacy-GW231223_202619-v1",
+  "family": "quasicircular",
+  "coordinates": [
+    "mc_source",
+    "eta",
+    "s1x",
+    "s1y",
+    "s1z",
+    "s2x",
+    "s2y",
+    "s2z",
+    "redshift"
+  ],
+  "likelihood_backend": "native_geometric4_archive",
+  "source_revision": "c678488d61359dda82ceb2e25c325c1fe4492da4",
+  "selection_policy": "Exact selected fit in the GWTC-5.0 population paper FAR below 1 per year roster",
+  "requested_events": [
+    "GW231223_202619"
+  ],
+  "entries": [
+    {
+      "event": "GW231223_202619",
+      "analysis_id": "GW231223_202619__20261201-population-native-legacy-GW231223_202619-v1",
+      "source_id": "GW231223_202619__20261201-population-native-legacy-GW231223_202619-v1",
+      "fit": {
+        "path": "fits/GW231223_202619.json",
+        "sha256": "96bf0c374b3cf4c840ab611a33cba6ce99248ac61dec95f80be94ca5f1d763bb"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW231223_202619.json",
+        "sha256": "d875cbe6f251abf3dfef8c878bcd1a85cec15325a831c56a09693a2add34c0c1"
+      }
+    }
+  ],
+  "unresolved": [],
+  "source_manifest": {
+    "path": "sources.json",
+    "sha256": "dc21ea02fe31dc0b32ac6191876c06d7a0ae9bee281d6eb450f1fc1babba575c"
+  },
+  "runtime": {
+    "modules": {
+      "geometric_density": "6aeb230f6ca9817de5fd0834caa62cca3ae70ea6285fbd3efed07b578cf12de6",
+      "native": "3dbce4e8ea7e34e33f43df0a6cc3e6f2a03ece41c3887e010d3d3ecb9ffc62bf",
+      "precessing_recovery": "caccfc62c616c2380234af39eba633822befb1d5938b6f554aad772ad2513814",
+      "rf_density": "788c5adf6195858a8261f973c0ae3f38809bfa5389536b4989926d93f4059624",
+      "rf_transverse_spin": "65f2f15f0130cdc8c16608f38e12048ccd9da78f2d21148582f3313426fa53f8"
+    },
+    "dependencies": [
+      "numpy",
+      "scipy",
+      "astropy",
+      "scikit-learn"
+    ],
+    "producer_family": "geometric-v3"
+  }
+}

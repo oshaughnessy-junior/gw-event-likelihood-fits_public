@@ -1,0 +1,421 @@
+{
+  "schema": "nal-sources-v1",
+  "analyses": [
+    {
+      "analysis_id": "GW191204_171526__20261201-population-native-fixed-published-o3-24094073-v1",
+      "event": "GW191204_171526",
+      "authority": "NoahManning",
+      "release": {
+        "id": "Manning SEOBNRv5PHM",
+        "version": "1.0.0",
+        "review_status": "Manning public reanalysis",
+        "evidence": "https://zenodo.org/records/24094073"
+      },
+      "analysis_label": "rift-v5PHM-true",
+      "waveform": {
+        "name": "SEOBNRv5PHM",
+        "version": null
+      },
+      "files": [
+        {
+          "host": "zenodo.org",
+          "path": "https://zenodo.org/api/records/24094073/files/GW191204_171526_SEOBNRv5PHM.h5/content",
+          "sha256": "06fc0d53e68a7fc21622ef30ab583396e63e24c283546e36ce4a4262433bce71",
+          "role": "native_joint_posterior"
+        }
+      ],
+      "priors": {
+        "description": "Native PE conditional calibration, sky, orientation, time, phase and tides; full redshift and all six reference-frequency spins retained",
+        "measure": "dMc_source dEta d3Chi_1 d3Chi_2 dz",
+        "metadata_source": "Manning SEOBNRv5PHM HDF5 rift-v5PHM-true",
+        "native_bounds": {
+          "a1max": 0.99,
+          "a2max": 0.99,
+          "amax": 0.99,
+          "m1_det_min": 0,
+          "m2_det_min": 1.0,
+          "m1_det_max": null,
+          "m2_det_max": 1000.0,
+          "q_min": 0.049999999999999996,
+          "q_max": 0.9996000799841085,
+          "mc_det_min": 7.656978520505544,
+          "mc_det_max": 11.847330429169128,
+          "z_min": 0.00022645047581897542,
+          "z_max": 1.3689933730127648,
+          "mc_min": 3.232165445346008,
+          "mc_max": 11.844648202947663,
+          "spin_caps": [
+            0.99,
+            0.99
+          ],
+          "distance": {
+            "dl_min": 1.0,
+            "dl_max": 10000.0,
+            "kind": "source_time",
+            "proof": "Noah generating native cosmo_sourceframe plus engine distance bounds",
+            "coordinate_cosmology": "FlatLambdaCDM67.9/.3065/Tcmb0"
+          }
+        },
+        "native_bound_proof": {
+          "defaulted_engine_fields": [
+            "distance-min",
+            "mass1-max",
+            "mass1-min",
+            "mass2-max",
+            "mass2-min",
+            "mtotal-max",
+            "mtotal-min"
+          ],
+          "projected_support_rows_inside": 79776,
+          "rows": 79776,
+          "status": "consistent_recorded_support"
+        }
+      },
+      "settings": {
+        "spin_frequency_hz": 20.0,
+        "spin_frame": "orbital L frame at reference frequency",
+        "coordinate_cosmology": "FlatLambdaCDM H0=67.9 km/s/Mpc, Om0=0.3065, Tcmb0=0",
+        "released_configuration": {
+          "config_file/analysis/engine": [
+            ""
+          ],
+          "config_file/analysis/ifos": [
+            "['H1', 'L1']"
+          ],
+          "config_file/analysis/nparallel": [
+            "4"
+          ],
+          "config_file/analysis/osg": [
+            "True"
+          ],
+          "config_file/analysis/singularity": [
+            "True"
+          ],
+          "config_file/analysis/upload-to-gracedb": [
+            "False"
+          ],
+          "config_file/datafind/types": [
+            "{ \"H1\":\"H1_HOFT_CLEAN_SUB60HZ_C01\",\"L1\":\"L1_HOFT_CLEAN_SUB60HZ_C01\", }"
+          ],
+          "config_file/datafind/url-type": [
+            "file"
+          ],
+          "config_file/engine/H1-psd": [
+            "\"<host-path>/H1-psd.xml.gz\""
+          ],
+          "config_file/engine/H1-spcal-envelope": [
+            "\"<host-path>/2020-06-12_O3_LHO_GPSTime_1259514900_C01_RelativeResponseUncertainty_FinalResults.txt\""
+          ],
+          "config_file/engine/L1-psd": [
+            "\"<host-path>/L1-psd.xml.gz\""
+          ],
+          "config_file/engine/L1-spcal-envelope": [
+            "\"<host-path>/2020-06-12_O3_LLO_GPSTime_1259514900_C01_RelativeResponseUncertainty_FinalResults.txt\""
+          ],
+          "config_file/engine/a_spin1-max": [
+            "0.99"
+          ],
+          "config_file/engine/a_spin2-max": [
+            "0.99"
+          ],
+          "config_file/engine/amporder": [
+            "1"
+          ],
+          "config_file/engine/approx": [
+            "SEOBNRv5PHM"
+          ],
+          "config_file/engine/chirpmass-max": [
+            "11.847330429169128"
+          ],
+          "config_file/engine/chirpmass-min": [
+            "7.656978520505544"
+          ],
+          "config_file/engine/comp-max": [
+            "1000"
+          ],
+          "config_file/engine/comp-min": [
+            "1"
+          ],
+          "config_file/engine/distance-max": [
+            "10000"
+          ],
+          "config_file/engine/enable-spline-calibration": [
+            ""
+          ],
+          "config_file/engine/fmin-template": [
+            "5"
+          ],
+          "config_file/engine/fref": [
+            "20"
+          ],
+          "config_file/engine/q-max": [
+            "1.0"
+          ],
+          "config_file/engine/q-min": [
+            "0.05"
+          ],
+          "config_file/engine/seglen": [
+            "8"
+          ],
+          "config_file/engine/spcal-nodes": [
+            "10"
+          ],
+          "config_file/engine/srate": [
+            "4096"
+          ],
+          "config_file/input/analyse-all-time": [
+            "False"
+          ],
+          "config_file/input/events": [
+            "all"
+          ],
+          "config_file/input/gps-time-file": [
+            ""
+          ],
+          "config_file/input/ignore-gracedb-psd": [
+            "True"
+          ],
+          "config_file/input/ignore-state-vector": [
+            "True"
+          ],
+          "config_file/input/max-psd-length": [
+            "10000"
+          ],
+          "config_file/input/minimum_realizations_number": [
+            "8"
+          ],
+          "config_file/input/padding": [
+            "16"
+          ],
+          "config_file/input/threshold-snr": [
+            "3"
+          ],
+          "config_file/input/timeslides": [
+            "False"
+          ],
+          "config_file/lalinference/fhigh": [
+            "{ \"H1\":1792,\"L1\":1792, }"
+          ],
+          "config_file/lalinference/flow": [
+            "{ \"H1\":20,\"L1\":20, }"
+          ],
+          "config_file/ligo-skymap-from-samples/enable-multiresolution": [
+            ""
+          ],
+          "config_file/ligo-skymap-plot/annotate": [
+            ""
+          ],
+          "config_file/ligo-skymap-plot/contour": [
+            "50 90"
+          ],
+          "config_file/resultspage/deltaLogP": [
+            "7.5"
+          ],
+          "config_file/resultspage/skyres": [
+            "0.5"
+          ],
+          "config_file/rift-pseudo-pipe/add-extrinsic": [
+            "True"
+          ],
+          "config_file/rift-pseudo-pipe/add-extrinsic-time-resampling": [
+            "True"
+          ],
+          "config_file/rift-pseudo-pipe/approx": [
+            "\"SEOBNRv5PHM\""
+          ],
+          "config_file/rift-pseudo-pipe/batch-extrinsic": [
+            "True"
+          ],
+          "config_file/rift-pseudo-pipe/cip-explode-jobs": [
+            "3"
+          ],
+          "config_file/rift-pseudo-pipe/cip-explode-jobs-auto": [
+            "True"
+          ],
+          "config_file/rift-pseudo-pipe/cip-fit-method": [
+            "\"rf\""
+          ],
+          "config_file/rift-pseudo-pipe/cip-sampler-method": [
+            "'AV'"
+          ],
+          "config_file/rift-pseudo-pipe/event_time": [
+            "1259514944.091841"
+          ],
+          "config_file/rift-pseudo-pipe/fmax": [
+            "1792"
+          ],
+          "config_file/rift-pseudo-pipe/fmin-template": [
+            "5"
+          ],
+          "config_file/rift-pseudo-pipe/force-chi-max": [
+            "0.99"
+          ],
+          "config_file/rift-pseudo-pipe/force-chi-small-max": [
+            "0.99"
+          ],
+          "config_file/rift-pseudo-pipe/force-mc-range": [
+            "\"[7.656978520505544, 11.847330429169128]\""
+          ],
+          "config_file/rift-pseudo-pipe/ile-copies": [
+            "1"
+          ],
+          "config_file/rift-pseudo-pipe/ile-distance-prior": [
+            "'cosmo_sourceframe'"
+          ],
+          "config_file/rift-pseudo-pipe/ile-jobs-per-worker": [
+            "50"
+          ],
+          "config_file/rift-pseudo-pipe/ile-n-eff": [
+            "10"
+          ],
+          "config_file/rift-pseudo-pipe/ile-runtime-max-minutes": [
+            "700"
+          ],
+          "config_file/rift-pseudo-pipe/ile-sampler-method": [
+            "'AV'"
+          ],
+          "config_file/rift-pseudo-pipe/internal-cip-use-lnL": [
+            "True"
+          ],
+          "config_file/rift-pseudo-pipe/internal-correlate-default": [
+            "True"
+          ],
+          "config_file/rift-pseudo-pipe/internal-distance-max": [
+            "10000"
+          ],
+          "config_file/rift-pseudo-pipe/internal-ile-data-tukey-window-time": [
+            "1.0"
+          ],
+          "config_file/rift-pseudo-pipe/internal-ile-freezeadapt": [
+            "False"
+          ],
+          "config_file/rift-pseudo-pipe/internal-ile-request-disk": [
+            "\"4G\""
+          ],
+          "config_file/rift-pseudo-pipe/internal-marginalize-distance": [
+            "False"
+          ],
+          "config_file/rift-pseudo-pipe/internal-n-iterations-subdag-max": [
+            "50"
+          ],
+          "config_file/rift-pseudo-pipe/internal-propose-converge-last-stage": [
+            "True"
+          ],
+          "config_file/rift-pseudo-pipe/internal-truncate-files-for-osg-file-transfer": [
+            "True"
+          ],
+          "config_file/rift-pseudo-pipe/internal-use-aligned-phase-coordinates": [
+            "True"
+          ],
+          "config_file/rift-pseudo-pipe/internal-use-oauth-files": [
+            "'scitokens'"
+          ],
+          "config_file/rift-pseudo-pipe/internal-use-rescaled-transverse-spin-coordinates": [
+            "False"
+          ],
+          "config_file/rift-pseudo-pipe/l-max": [
+            "4"
+          ],
+          "config_file/rift-pseudo-pipe/n-output-samples": [
+            "5000"
+          ],
+          "config_file/rift-pseudo-pipe/n-output-samples-last": [
+            "20000"
+          ],
+          "config_file/rift-pseudo-pipe/use_osg": [
+            "True"
+          ],
+          "config_file/rift-pseudo-pipe/use_osg_cip": [
+            "True"
+          ],
+          "config_file/rift-pseudo-pipe/use_osg_file_transfer": [
+            "True"
+          ],
+          "config_file/skyarea/maxpts": [
+            "2000"
+          ],
+          "meta_data/meta_data/approximant": [
+            "SEOBNRv5PHM"
+          ],
+          "meta_data/meta_data/cosmology": [
+            "Planck15"
+          ],
+          "meta_data/meta_data/delta_f": [
+            0.00390625
+          ],
+          "meta_data/meta_data/f_final": [
+            1024.0
+          ],
+          "meta_data/meta_data/f_low": [
+            20.0
+          ],
+          "meta_data/meta_data/f_ref": [
+            20.0
+          ],
+          "meta_data/meta_data/f_start": [
+            20.0
+          ],
+          "meta_data/meta_data/final_mass_NR_fits": [
+            "function bbh_final_mass_non_precessing_UIB2016 at 0x153cca5092d0",
+            "function bbh_final_mass_non_precessing_Healyetal at 0x153cd48bbc70"
+          ],
+          "meta_data/meta_data/final_spin_NR_fits": [
+            "function bbh_final_spin_precessing_projected_UIB2016 at 0x153cca509b40",
+            "function bbh_final_spin_precessing_projected_Healyetal at 0x153cca509990",
+            "function bbh_final_spin_precessing_HBR2016 at 0x153cca509cf0"
+          ],
+          "meta_data/meta_data/peak_luminosity_NR_fits": [
+            "function bbh_peak_luminosity_non_precessing_UIB2016 at 0x153cca509d80",
+            "function bbh_peak_luminosity_non_precessing_Healyetal at 0x153cca509e10"
+          ],
+          "meta_data/other/preferred": [
+            "True"
+          ],
+          "meta_data/sampler/nsamples": [
+            79776
+          ],
+          "version": [
+            "No version information found"
+          ]
+        },
+        "window_correction": null,
+        "generation": {
+          "fit_event.py": "bf25b3291dc6970bf467deaa8496f40ca525e218bae025cda1b37f1bf73ff8db",
+          "conditional.py": "78fb569a42cbd9dbc68ced035faa3a7af097981f061906ab6b3c7a005c67460e",
+          "conditional_tilt.py": "6512196be8b4a4b79453c7c807bdec0947d4b46a36f1f1bd3119d312e0dd75f7",
+          "native_source.py": "df6015209a1b6c838bbae4941e37be533d6631c9f27489b6df2ffa64f1bda0f2",
+          "code-sha256.json": "0fe59767c02e11a418019c6b1022629f1407289c97928df7d09cfc34bc2148e7",
+          "fit-plan.json": "4a0e5b295e8a29821f6841b3cd609b2c4aaf2ed167d8a11ca1defe51beed5f41",
+          "worker.sh": "5ffd7becd317d1dc701dd84f671b0d2616d3f098fc98860d246dc55b85b705b2",
+          "verify_pairwise.py": "2d3493cb53481d5c16e035ca058b64d7dcba9bed2ac06cecb52916f865c1e2df",
+          "matched_zenodo_source.json": "6e344a250fb78aff576a520d044d4fcba44e1d3f8eaa5c34430ab5e964247a5d",
+          "completed.json": "7d899ef9f85bf2b0ad6200c4c34a0d22ff57c5c538f1b44e74f9de33dbea005f",
+          "pairwise-fit-plan.json": "7469e1c58cac8026ffc1d0c548915825b754ce07f578881c2f3dedcd3159c279",
+          "producer_sha256": {
+            "fit_geometric_v4.py": "c3d93b9bd8c0be20a20b39e46b8ec28c9c876d10dd45527929ba346fa15102b9",
+            "launch.py": "54415b76a120c31207243925f6c3d867a9cd98e591a478c28972a1a11ac1e047",
+            "rf_density.py": "788c5adf6195858a8261f973c0ae3f38809bfa5389536b4989926d93f4059624",
+            "precessing_recovery.py": "caccfc62c616c2380234af39eba633822befb1d5938b6f554aad772ad2513814",
+            "reuse9.py": "e50f7a6999bfe027c1b24dd821e50190c9545c91bc365e97f2175ff10924f99a",
+            "geometric_density.py": "6aeb230f6ca9817de5fd0834caa62cca3ae70ea6285fbd3efed07b578cf12de6",
+            "geometric_density_v4.py": "656cf95c91b0214c9544411ab0928b1bd1dc0983ba7058f45f16cbe08d8a7430",
+            "stage_population.py": "ab6d0e0e78a5b418b9b437d26e4f038f636ddb77ae8c5c43e613aac0e83218b0",
+            "native.py": "3dbce4e8ea7e34e33f43df0a6cc3e6f2a03ece41c3887e010d3d3ecb9ffc62bf",
+            "rf_transverse_spin.py": "65f2f15f0130cdc8c16608f38e12048ccd9da78f2d21148582f3313426fa53f8"
+          },
+          "matched_zenodo_source_sha256": "6e344a250fb78aff576a520d044d4fcba44e1d3f8eaa5c34430ab5e964247a5d"
+        }
+      },
+      "known_issues": [
+        {
+          "issue_id": "reference_PE_robustness",
+          "status": "review_required",
+          "evidence": "Fit checks recover the recorded waveform posterior under its native prior."
+        }
+      ],
+      "provenance_gaps": [
+        "Historical waveform executable and container digest are unavailable in the fit receipt."
+      ]
+    }
+  ]
+}

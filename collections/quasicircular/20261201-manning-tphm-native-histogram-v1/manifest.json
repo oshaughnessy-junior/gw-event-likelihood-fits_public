@@ -1,0 +1,85 @@
+{
+  "schema": "nal-collection-v1",
+  "collection_id": "quasicircular/20261201-manning-tphm-native-histogram-v1",
+  "family": "quasicircular",
+  "coordinates": [
+    "mc_source",
+    "eta",
+    "s1x",
+    "s1y",
+    "s1z",
+    "s2x",
+    "s2y",
+    "s2z",
+    "redshift"
+  ],
+  "likelihood_backend": "native_geometric4_archive",
+  "source_revision": "06e63eb701b12e6861432c7a3176233b5dff4f04",
+  "selection_policy": "GWTC-5.0 population, native Manning TPHM with detector-chart histogram correction",
+  "requested_events": [
+    "GW190707_093326",
+    "GW200316_215756"
+  ],
+  "entries": [
+    {
+      "event": "GW190707_093326",
+      "analysis_id": "GW190707_093326__20261201-manning-tphm-native-histogram-v1",
+      "source_id": "GW190707_093326__20261201-manning-tphm-native-histogram-v1",
+      "fit": {
+        "path": "fits/GW190707_093326.json",
+        "sha256": "c8180b85a381a9fae126a7d6f159bd6765e06772602b8dec2fadde523974feaf"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW190707_093326.json",
+        "sha256": "7792399d82be872f3ef37b0f3e456e7b50b661d6a8abf62364bfcb352e07a5a4"
+      }
+    },
+    {
+      "event": "GW200316_215756",
+      "analysis_id": "GW200316_215756__20261201-manning-tphm-native-histogram-v1",
+      "source_id": "GW200316_215756__20261201-manning-tphm-native-histogram-v1",
+      "fit": {
+        "path": "fits/GW200316_215756.json",
+        "sha256": "9c818ab869f4ab15f325e093cb8dc097d5cb98cb442fc861789ec458f42fd777"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW200316_215756.json",
+        "sha256": "f09d0e61c4b09c8aeda42cc8a6376fee1f3390a7699b7e470840a004af3fdb83"
+      }
+    }
+  ],
+  "unresolved": [],
+  "source_manifest": {
+    "path": "sources.json",
+    "sha256": "6b26c896a35325c0d635c78406d57e1e8d8652c13d19b06c3711068d8d8c00f9"
+  },
+  "runtime": {
+    "modules": {
+      "geometric_density": "6aeb230f6ca9817de5fd0834caa62cca3ae70ea6285fbd3efed07b578cf12de6",
+      "geometric_density_v4": "656cf95c91b0214c9544411ab0928b1bd1dc0983ba7058f45f16cbe08d8a7430",
+      "native": "3dbce4e8ea7e34e33f43df0a6cc3e6f2a03ece41c3887e010d3d3ecb9ffc62bf",
+      "precessing_recovery": "caccfc62c616c2380234af39eba633822befb1d5938b6f554aad772ad2513814",
+      "rf_density": "788c5adf6195858a8261f973c0ae3f38809bfa5389536b4989926d93f4059624",
+      "rf_transverse_spin": "65f2f15f0130cdc8c16608f38e12048ccd9da78f2d21148582f3313426fa53f8",
+      "conditional": "78fb569a42cbd9dbc68ced035faa3a7af097981f061906ab6b3c7a005c67460e",
+      "conditional_tilt": "b662480a56665f4592fdf10b9cdec79c2b903a643d7fd3b3654bd6d1541b3aea",
+      "inspiral_chart": "999dffa4f21fd1738224f27a35b6598e62087b819a6ce65ba1f58a4e5f10c64f"
+    },
+    "dependencies": [
+      "numpy",
+      "scipy",
+      "astropy",
+      "scikit-learn"
+    ],
+    "chart": "detector",
+    "correction": "conditional_histogram"
+  }
+}

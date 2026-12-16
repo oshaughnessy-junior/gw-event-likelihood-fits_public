@@ -1,0 +1,103 @@
+{
+  "schema": "nal-collection-v1",
+  "collection_id": "quasicircular/20261201-o4a-detector-spline-v1",
+  "family": "quasicircular",
+  "coordinates": [
+    "mc_source",
+    "eta",
+    "s1x",
+    "s1y",
+    "s1z",
+    "s2x",
+    "s2y",
+    "s2z",
+    "redshift"
+  ],
+  "likelihood_backend": "native_geometric4_archive",
+  "source_revision": "aee3eb20f646f30e13d8155b21ac14d4601cdf41",
+  "selection_policy": "Population FAR below 1 per year, validated native GWTC-4.0 detector-chart spline fits",
+  "requested_events": [
+    "GW230723_101834",
+    "GW231129_081745",
+    "GW231221_135041"
+  ],
+  "entries": [
+    {
+      "event": "GW230723_101834",
+      "analysis_id": "GW230723_101834__20261201-o4a-detector-spline-v1",
+      "source_id": "GW230723_101834__20261201-o4a-detector-spline-v1",
+      "fit": {
+        "path": "fits/GW230723_101834.json",
+        "sha256": "b2d6d5a2e9f0075793fa26e69017abe088f529c800f9012526d0d0af578b663e"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW230723_101834.json",
+        "sha256": "0f6ef652c3992d4fbc2e77608b330c5b7daa57d7547c978ac7658b00d66e11a4"
+      }
+    },
+    {
+      "event": "GW231129_081745",
+      "analysis_id": "GW231129_081745__20261201-o4a-detector-spline-v1",
+      "source_id": "GW231129_081745__20261201-o4a-detector-spline-v1",
+      "fit": {
+        "path": "fits/GW231129_081745.json",
+        "sha256": "ed621ae1fb1a8d8f5ea22f2ad6465472ad610c1f0173897b77c6910182dcd714"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW231129_081745.json",
+        "sha256": "fa4fe32552b203fcf0c257512f4ad448ea017f50bfab0e0783970475db7686e1"
+      }
+    },
+    {
+      "event": "GW231221_135041",
+      "analysis_id": "GW231221_135041__20261201-o4a-detector-spline-v1",
+      "source_id": "GW231221_135041__20261201-o4a-detector-spline-v1",
+      "fit": {
+        "path": "fits/GW231221_135041.json",
+        "sha256": "24ca2d835633700596e02f07f38d776cde837f83bc35c72d0374ea3eeea37df4"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW231221_135041.json",
+        "sha256": "5d56ee8d2a4f732edce98c9d1eec8b6262645a4cd4dcab810546dfe3906aef47"
+      }
+    }
+  ],
+  "unresolved": [],
+  "source_manifest": {
+    "path": "sources.json",
+    "sha256": "2529040b0b02c1d3e91f9f1569000f1e6c39fde5feaa9d3b92ea4ae1fa84108e"
+  },
+  "runtime": {
+    "modules": {
+      "geometric_density": "6aeb230f6ca9817de5fd0834caa62cca3ae70ea6285fbd3efed07b578cf12de6",
+      "geometric_density_v4": "656cf95c91b0214c9544411ab0928b1bd1dc0983ba7058f45f16cbe08d8a7430",
+      "native": "3dbce4e8ea7e34e33f43df0a6cc3e6f2a03ece41c3887e010d3d3ecb9ffc62bf",
+      "precessing_recovery": "caccfc62c616c2380234af39eba633822befb1d5938b6f554aad772ad2513814",
+      "rf_density": "788c5adf6195858a8261f973c0ae3f38809bfa5389536b4989926d93f4059624",
+      "rf_transverse_spin": "65f2f15f0130cdc8c16608f38e12048ccd9da78f2d21148582f3313426fa53f8",
+      "conditional": "78fb569a42cbd9dbc68ced035faa3a7af097981f061906ab6b3c7a005c67460e",
+      "inspiral_chart": "999dffa4f21fd1738224f27a35b6598e62087b819a6ce65ba1f58a4e5f10c64f",
+      "spline_tilt": "ba11c0b977e4ccc5c9938f4887e4ba74bcdbd21160fb253ef014edc07b84b182"
+    },
+    "dependencies": [
+      "numpy",
+      "scipy",
+      "astropy",
+      "scikit-learn"
+    ],
+    "chart": "detector",
+    "correction": "conditional_spline"
+  }
+}
