@@ -1,0 +1,851 @@
+{
+  "schema": "nal-sources-v1",
+  "analyses": [
+    {
+      "analysis_id": "GW190917_114630__20261201-population-native-fixed-historical-o3-2-6513631-v1",
+      "event": "GW190917_114630",
+      "authority": "LVK",
+      "release": {
+        "id": "GWTC-2.1",
+        "version": "v2",
+        "review_status": "LVK open data release",
+        "evidence": "https://zenodo.org/records/6513631"
+      },
+      "analysis_label": "C01:IMRPhenomXPHM",
+      "waveform": {
+        "name": "C01:IMRPhenomXPHM",
+        "version": null
+      },
+      "files": [
+        {
+          "host": "zenodo.org",
+          "path": "https://zenodo.org/api/records/6513631/files/IGWN-GWTC2p1-v2-GW190917_114630_PEDataRelease_mixed_nocosmo.h5/content",
+          "sha256": "c2dbcc5b2c4bcaba733a6be22a04dc5313b17230fcbd564fcb1349aad2ea2e76",
+          "role": "native_joint_posterior"
+        }
+      ],
+      "priors": {
+        "description": "Native PE conditional calibration, sky, orientation, time, phase and tides; full redshift and all six reference-frequency spins retained",
+        "measure": "dMc_source dEta d3Chi_1 d3Chi_2 dz",
+        "metadata_source": "GWTC-2.1 HDF5 C01:IMRPhenomXPHM",
+        "native_bounds": {
+          "a1max": 0.99,
+          "a2max": 0.99,
+          "amax": 0.99,
+          "m1_det_min": 1.0,
+          "m2_det_min": 1.0,
+          "m1_det_max": 1000.0,
+          "m2_det_max": 1000.0,
+          "q_min": 0.05,
+          "q_max": 1,
+          "mtotal_det_min": 2.0,
+          "mtotal_det_max": 2000.0,
+          "mc_det_min": 3.251879627051816,
+          "mc_det_max": 5.2723662431062595,
+          "z_min": 0.00022645047581897542,
+          "z_max": 0.5122789698437956,
+          "mc_min": 2.150317297203243,
+          "mc_max": 5.271172583566587,
+          "spin_caps": [
+            0.99,
+            0.99
+          ],
+          "distance": {
+            "dl_min": 1.0,
+            "dl_max": 3000.0,
+            "kind": "DL_squared",
+            "proof": {
+              "source": "LALInferenceInitCBC.c Dmin=1,Dmax=2000; engine overrides honored; LALInferencePrior.c volume prior unless overridden",
+              "URLs": [
+                "https://lscsoft.docs.ligo.org/lalsuite/dev/lalinference/_l_a_l_inference_init_c_b_c_8c_source.html",
+                "https://lscsoft.docs.ligo.org/lalsuite/dev/lalinference/_l_a_l_inference_prior_8c_source.html"
+              ],
+              "default_fields": [
+                "distance-min"
+              ],
+              "execution_revision": "Historical executed binary not bound; reconstructed documented native contract, separately scoped"
+            },
+            "coordinate_cosmology": "FlatLambdaCDM67.9/.3065/Tcmb0"
+          }
+        },
+        "native_bound_proof": {
+          "defaulted_engine_fields": [
+            "distance-min",
+            "mass1-max",
+            "mass1-min",
+            "mass2-max",
+            "mass2-min",
+            "mtotal-max",
+            "mtotal-min",
+            "q-max"
+          ],
+          "projected_support_rows_inside": 20000,
+          "rows": 20000,
+          "status": "consistent_recorded_support",
+          "default_contract_source": "https://lscsoft.docs.ligo.org/lalsuite/dev/lalinference/_l_a_l_inference_init_c_b_c_8c_source.html",
+          "execution_scope": "Documented LALInference component/total-mass derived defaults with stored overrides; historical binary revision unbound"
+        }
+      },
+      "settings": {
+        "spin_frequency_hz": 20.0,
+        "spin_frame": "orbital L frame at reference frequency",
+        "coordinate_cosmology": "FlatLambdaCDM H0=67.9 km/s/Mpc, Om0=0.3065, Tcmb0=0",
+        "released_configuration": {
+          "config_file/analysis/coherence-test": [
+            "True"
+          ],
+          "config_file/analysis/engine": [
+            "lalinferencemcmc"
+          ],
+          "config_file/analysis/ifos": [
+            "['H1', 'L1', 'V1']"
+          ],
+          "config_file/analysis/nparallel": [
+            "100"
+          ],
+          "config_file/analysis/osg": [
+            "False"
+          ],
+          "config_file/analysis/roq": [
+            "False"
+          ],
+          "config_file/analysis/service-url": [
+            "https://gracedb.ligo.org/api/"
+          ],
+          "config_file/analysis/singularity": [
+            "False"
+          ],
+          "config_file/analysis/upload-to-gracedb": [
+            "False"
+          ],
+          "config_file/bayeswave/Dmax": [
+            "200"
+          ],
+          "config_file/bayeswave/Nchain": [
+            "20"
+          ],
+          "config_file/bayeswave/Niter": [
+            "1001000"
+          ],
+          "config_file/datafind/types": [
+            "{'H1': 'H1_HOFT_CLEAN_SUB60HZ_C01', 'L1': 'L1_HOFT_CLEAN_SUB60HZ_C01', 'V1': 'V1O3Repro1A'}"
+          ],
+          "config_file/datafind/url-type": [
+            "file"
+          ],
+          "config_file/engine/H1-psd": [
+            "<host-path>/H1-psd.dat"
+          ],
+          "config_file/engine/H1-spcal-envelope": [
+            "<host-path>/H1.dat"
+          ],
+          "config_file/engine/L1-psd": [
+            "<host-path>/L1-psd.dat"
+          ],
+          "config_file/engine/L1-spcal-envelope": [
+            "<host-path>/L1.dat"
+          ],
+          "config_file/engine/V1-psd": [
+            "<host-path>/glitch_median_PSD_forLI_V1_Suppressed46p0to51p0.dat"
+          ],
+          "config_file/engine/V1-spcal-envelope": [
+            "<host-path>/V1.dat"
+          ],
+          "config_file/engine/a_spin1-max": [
+            "0.99"
+          ],
+          "config_file/engine/a_spin2-max": [
+            "0.99"
+          ],
+          "config_file/engine/adapt-temps": [
+            ""
+          ],
+          "config_file/engine/amporder": [
+            "0"
+          ],
+          "config_file/engine/approx": [
+            "IMRPhenomXPHMpseudoFourPN"
+          ],
+          "config_file/engine/chirpmass-max": [
+            "5.2723662431062595"
+          ],
+          "config_file/engine/chirpmass-min": [
+            "3.251879627051816"
+          ],
+          "config_file/engine/comp-max": [
+            "1000.0"
+          ],
+          "config_file/engine/comp-min": [
+            "1.0"
+          ],
+          "config_file/engine/distance-max": [
+            "3000"
+          ],
+          "config_file/engine/enable-spline-calibration": [
+            ""
+          ],
+          "config_file/engine/fref": [
+            "20.0"
+          ],
+          "config_file/engine/neff": [
+            "1000"
+          ],
+          "config_file/engine/ntemps": [
+            "8"
+          ],
+          "config_file/engine/progress": [
+            ""
+          ],
+          "config_file/engine/q-min": [
+            "0.05"
+          ],
+          "config_file/engine/resume": [
+            ""
+          ],
+          "config_file/engine/seglen": [
+            "64.0"
+          ],
+          "config_file/engine/spcal-nodes": [
+            "10"
+          ],
+          "config_file/engine/srate": [
+            "4096.0"
+          ],
+          "config_file/input/analyse-all-time": [
+            "False"
+          ],
+          "config_file/input/events": [
+            "all"
+          ],
+          "config_file/input/gps-time-file": [
+            "<host-path>/gpstime.txt"
+          ],
+          "config_file/input/ignore-gracedb-psd": [
+            "True"
+          ],
+          "config_file/input/ignore-state-vector": [
+            "True"
+          ],
+          "config_file/input/max-psd-length": [
+            "10000"
+          ],
+          "config_file/input/minimum_realizations_number": [
+            "8"
+          ],
+          "config_file/input/padding": [
+            "16"
+          ],
+          "config_file/input/threshold-snr": [
+            "3"
+          ],
+          "config_file/input/timeslides": [
+            "False"
+          ],
+          "config_file/lalinference/fhigh": [
+            "{'H1': 1792.0, 'L1': 1792.0, 'V1': 1792.0}"
+          ],
+          "config_file/lalinference/flow": [
+            "{'H1': 20.0, 'L1': 20.0, 'V1': 20.0}"
+          ],
+          "config_file/ligo-skymap-from-samples/enable-multiresolution": [
+            ""
+          ],
+          "config_file/ligo-skymap-plot/annotate": [
+            ""
+          ],
+          "config_file/ligo-skymap-plot/contour": [
+            "50 90"
+          ],
+          "config_file/mpi/machine-count": [
+            "8"
+          ],
+          "config_file/mpi/machine-memory": [
+            "2048"
+          ],
+          "config_file/mpi/mpi_task_count": [
+            "8"
+          ],
+          "config_file/resultspage/skyres": [
+            "0.5"
+          ],
+          "config_file/skyarea/maxpts": [
+            "5000"
+          ],
+          "config_file/statevector/bits": [
+            "['Bit 0', 'Bit 1', 'Bit 2']"
+          ],
+          "meta_data/meta_data/approximant": [
+            "IMRPhenomXPHM"
+          ],
+          "meta_data/meta_data/backward_spin_evolution": [
+            "precession_averaged",
+            "lalsimulation.tilts_at_infinity.hybrid_spin_evolution.calc_tilts_at_infty_hybrid_evolve==v1"
+          ],
+          "meta_data/meta_data/cosmology": [
+            "Planck15_lal"
+          ],
+          "meta_data/meta_data/delta_f": [
+            0.00390625
+          ],
+          "meta_data/meta_data/f_final": [
+            1024.0
+          ],
+          "meta_data/meta_data/f_low": [
+            20.0
+          ],
+          "meta_data/meta_data/f_ref": [
+            20.0
+          ],
+          "meta_data/meta_data/final_mass_NR_fits": [
+            "function bbh_final_mass_non_precessing_UIB2016 at 0x7f6768fddf70",
+            "function bbh_final_mass_non_precessing_Healyetal at 0x7f6769005160"
+          ],
+          "meta_data/meta_data/final_spin_NR_fits": [
+            "function bbh_final_spin_precessing_projected_UIB2016 at 0x7f67692991f0",
+            "function bbh_final_spin_precessing_projected_Healyetal at 0x7f6769299040",
+            "function bbh_final_spin_precessing_HBR2016 at 0x7f67692993a0"
+          ],
+          "meta_data/meta_data/forward_spin_evolution": [
+            0.408248290463863
+          ],
+          "meta_data/meta_data/peak_luminosity_NR_fits": [
+            "function bbh_peak_luminosity_non_precessing_UIB2016 at 0x7f6769299430",
+            "function bbh_peak_luminosity_non_precessing_Healyetal at 0x7f67692994c0"
+          ],
+          "meta_data/meta_data/pn_order": [
+            8.0
+          ],
+          "meta_data/meta_data/sample_rate": [
+            4096.0
+          ],
+          "meta_data/meta_data/segment_length": [
+            64.0
+          ],
+          "meta_data/meta_data/segment_start": [
+            1252755946.041094
+          ],
+          "meta_data/other/FIELD_0_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_100_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_101_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_102_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_103_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_10_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_11_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_12_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_13_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_14_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_15_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_16_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_17_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_18_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_19_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_1_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_20_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_21_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_22_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_23_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_24_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_25_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_26_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_27_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_28_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_29_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_2_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_30_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_31_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_32_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_33_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_34_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_35_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_36_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_37_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_38_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_39_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_3_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_40_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_41_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_42_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_43_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_44_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_45_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_46_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_47_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_48_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_49_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_4_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_50_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_51_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_52_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_53_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_54_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_55_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_56_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_57_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_58_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_59_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_5_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_60_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_61_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_62_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_63_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_64_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_65_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_66_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_67_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_68_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_69_VARY": [
+            1
+          ],
+          "meta_data/other/FIELD_6_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_70_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_71_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_72_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_73_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_74_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_75_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_76_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_77_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_78_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_79_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_7_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_80_VARY": [
+            1
+          ],
+          "meta_data/other/FIELD_81_VARY": [
+            1
+          ],
+          "meta_data/other/FIELD_82_VARY": [
+            1
+          ],
+          "meta_data/other/FIELD_83_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_84_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_85_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_86_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_87_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_88_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_89_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_8_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_90_VARY": [
+            3
+          ],
+          "meta_data/other/FIELD_91_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_92_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_93_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_94_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_95_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_96_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_97_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_98_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_99_VARY": [
+            0
+          ],
+          "meta_data/other/FIELD_9_VARY": [
+            0
+          ],
+          "meta_data/other/H1_spcal_freq_0": [
+            19.999999999999996
+          ],
+          "meta_data/other/H1_spcal_freq_1": [
+            32.957412509367586
+          ],
+          "meta_data/other/H1_spcal_freq_2": [
+            54.30955196563093
+          ],
+          "meta_data/other/H1_spcal_freq_3": [
+            89.49511536651171
+          ],
+          "meta_data/other/H1_spcal_freq_4": [
+            147.47637173537842
+          ],
+          "meta_data/other/H1_spcal_freq_5": [
+            243.0219809333853
+          ],
+          "meta_data/other/H1_spcal_freq_6": [
+            400.4687837232622
+          ],
+          "meta_data/other/H1_spcal_freq_7": [
+            659.9207451146127
+          ],
+          "meta_data/other/H1_spcal_freq_8": [
+            1087.464011011577
+          ],
+          "meta_data/other/H1_spcal_freq_9": [
+            1791.9999999999984
+          ],
+          "meta_data/other/L1_spcal_freq_0": [
+            19.999999999999996
+          ],
+          "meta_data/other/L1_spcal_freq_1": [
+            32.957412509367586
+          ],
+          "meta_data/other/L1_spcal_freq_2": [
+            54.30955196563093
+          ],
+          "meta_data/other/L1_spcal_freq_3": [
+            89.49511536651171
+          ],
+          "meta_data/other/L1_spcal_freq_4": [
+            147.47637173537842
+          ],
+          "meta_data/other/L1_spcal_freq_5": [
+            243.0219809333853
+          ],
+          "meta_data/other/L1_spcal_freq_6": [
+            400.4687837232622
+          ],
+          "meta_data/other/L1_spcal_freq_7": [
+            659.9207451146127
+          ],
+          "meta_data/other/L1_spcal_freq_8": [
+            1087.464011011577
+          ],
+          "meta_data/other/L1_spcal_freq_9": [
+            1791.9999999999984
+          ],
+          "meta_data/other/LAL_AMPORDER": [
+            0.0
+          ],
+          "meta_data/other/SKY_FRAME": [
+            1.0
+          ],
+          "meta_data/other/V1_spcal_freq_0": [
+            19.999999999999996
+          ],
+          "meta_data/other/V1_spcal_freq_1": [
+            32.957412509367586
+          ],
+          "meta_data/other/V1_spcal_freq_2": [
+            54.30955196563093
+          ],
+          "meta_data/other/V1_spcal_freq_3": [
+            89.49511536651171
+          ],
+          "meta_data/other/V1_spcal_freq_4": [
+            147.47637173537842
+          ],
+          "meta_data/other/V1_spcal_freq_5": [
+            243.0219809333853
+          ],
+          "meta_data/other/V1_spcal_freq_6": [
+            400.4687837232622
+          ],
+          "meta_data/other/V1_spcal_freq_7": [
+            659.9207451146127
+          ],
+          "meta_data/other/V1_spcal_freq_8": [
+            1087.464011011577
+          ],
+          "meta_data/other/V1_spcal_freq_9": [
+            1791.9999999999984
+          ],
+          "meta_data/other/area50": [
+            "475.356423432238"
+          ],
+          "meta_data/other/area90": [
+            "1845.3894544529917"
+          ],
+          "meta_data/other/coinc_event_id": [
+            "nan"
+          ],
+          "meta_data/other/dist50": [
+            "271.79748597212733"
+          ],
+          "meta_data/other/dist90": [
+            "672.6723386477022"
+          ],
+          "meta_data/other/distmean": [
+            "748.0256014020729"
+          ],
+          "meta_data/other/diststd": [
+            "202.5649797062532"
+          ],
+          "meta_data/other/log_bci": [
+            "nan"
+          ],
+          "meta_data/other/log_bsn": [
+            "nan"
+          ],
+          "meta_data/other/log_max_likelihood": [
+            -339897.6001887197
+          ],
+          "meta_data/other/log_noise_evidence": [
+            -339942.01442632807
+          ],
+          "meta_data/other/nIFO": [
+            3.0
+          ],
+          "meta_data/other/nTemps": [
+            8.0
+          ],
+          "meta_data/other/preferred": [
+            "False"
+          ],
+          "meta_data/other/psdScaleFlag": [
+            0.0
+          ],
+          "meta_data/other/runtime": [
+            "nan"
+          ],
+          "meta_data/other/signalModelFlag": [
+            1.0
+          ],
+          "meta_data/other/spcal_active": [
+            1.0
+          ],
+          "meta_data/other/spcal_npts": [
+            10.0
+          ],
+          "meta_data/other/vol50": [
+            "51647876.99746309"
+          ],
+          "meta_data/other/vol90": [
+            "232410093.2738321"
+          ],
+          "meta_data/sampler/ln_bayes_factor": [
+            12.54
+          ],
+          "meta_data/sampler/ln_evidence": [
+            -339929.48
+          ],
+          "meta_data/sampler/nsamples": [
+            20000
+          ],
+          "meta_data/sampler/pe_algorithm": [
+            "lalinference"
+          ],
+          "version": [
+            "No version information found"
+          ]
+        },
+        "window_correction": null,
+        "generation": {
+          "fit_geometric_v4.py": "c3d93b9bd8c0be20a20b39e46b8ec28c9c876d10dd45527929ba346fa15102b9",
+          "code-sha256.json": "0fe59767c02e11a418019c6b1022629f1407289c97928df7d09cfc34bc2148e7",
+          "verify_pairwise.py": "2ee789d40e0b009df7217242917cdbc540c045dab312bdabe5415452bddf0c84",
+          "fit-plan.json": "8111314f98c93d6038844f8505b737ca33646f834e17da338fb1cb64e51a33e0",
+          "completed.json": "788e4caa97e7acced7e3d558fe79e98e1d32c79cab4c7368b777aebf2c8f0013",
+          "replay.json": "98fe9250cc9f36dd5372752433fd81edd5b425fd2cfbefd4180f08c4e439ff0f",
+          "matched_zenodo_source.json": "7f4928a4afd2420d2a4c496d950a71e6ffc7c4662539cf6e66ffa403f1abeb50",
+          "replay_archived.py": "8a0fa65442e7991a2a1d3ae95f1416dd0ce07d7df24aea6f49789f498a6f94fb",
+          "producer_sha256": {
+            "fit_geometric_v4.py": "c3d93b9bd8c0be20a20b39e46b8ec28c9c876d10dd45527929ba346fa15102b9",
+            "launch.py": "54415b76a120c31207243925f6c3d867a9cd98e591a478c28972a1a11ac1e047",
+            "rf_density.py": "788c5adf6195858a8261f973c0ae3f38809bfa5389536b4989926d93f4059624",
+            "precessing_recovery.py": "caccfc62c616c2380234af39eba633822befb1d5938b6f554aad772ad2513814",
+            "reuse9.py": "e50f7a6999bfe027c1b24dd821e50190c9545c91bc365e97f2175ff10924f99a",
+            "geometric_density.py": "6aeb230f6ca9817de5fd0834caa62cca3ae70ea6285fbd3efed07b578cf12de6",
+            "geometric_density_v4.py": "656cf95c91b0214c9544411ab0928b1bd1dc0983ba7058f45f16cbe08d8a7430",
+            "stage_population.py": "ab6d0e0e78a5b418b9b437d26e4f038f636ddb77ae8c5c43e613aac0e83218b0",
+            "native.py": "3dbce4e8ea7e34e33f43df0a6cc3e6f2a03ece41c3887e010d3d3ecb9ffc62bf",
+            "rf_transverse_spin.py": "65f2f15f0130cdc8c16608f38e12048ccd9da78f2d21148582f3313426fa53f8"
+          },
+          "matched_zenodo_source_sha256": "7f4928a4afd2420d2a4c496d950a71e6ffc7c4662539cf6e66ffa403f1abeb50"
+        }
+      },
+      "known_issues": [
+        {
+          "issue_id": "reference_PE_robustness",
+          "status": "review_required",
+          "evidence": "Fit checks recover the recorded waveform posterior under its native prior."
+        }
+      ],
+      "provenance_gaps": [
+        "Historical waveform executable and container digest are unavailable in the fit receipt."
+      ]
+    }
+  ]
+}

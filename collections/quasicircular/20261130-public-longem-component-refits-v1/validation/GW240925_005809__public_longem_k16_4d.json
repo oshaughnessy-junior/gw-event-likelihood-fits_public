@@ -1,0 +1,49 @@
+{
+  "schema": "native-redshift-candidate-validation-v1",
+  "status": "candidate_unvalidated",
+  "event": "GW240925_005809",
+  "analysis_id": "GW240925_005809__public_longem_k16_4d",
+  "coordinates": [
+    "mc_source",
+    "eta",
+    "chi_eff",
+    "z"
+  ],
+  "fit_sha256": "67ce039a36187ea4932d7dd6faa219c27ee35cc60707b90c118a31be3fb3d4f0",
+  "upstream_model_sha256": "b05528a1195bd271a4d1e08e746ca517c4363e8ed7feeee75da7d7403ab31589",
+  "model_canonical_sha256": "a7428cd20636669f0aa993b3eaf5a844cf5ac53e59c0519ce8547fbd7ca0c006",
+  "original_validation": {
+    "path": "validation/GW240925_005809__public_longem_k16_4d__s73.json",
+    "sha256": "0b08ae4afead99cf899a62fb90105eb37ac087d805376fef99a7ff87ddf25ec6"
+  },
+  "upstream_status": "passed_declared_recovery_checks",
+  "upstream_passes_declared_checks": true,
+  "upstream_failed_checks": [],
+  "training_split": "intrinsic-group split",
+  "replication_splits": [
+    {
+      "split_seed": 101,
+      "passes": true,
+      "failed": [],
+      "model_sha256": "28fb9edd3fc5210d1bc11bcb1c49b5a893110b5f5678cc78bc10a205b992d911",
+      "native_shape_checks_pass": true,
+      "original_validation": {
+        "path": "validation/GW240925_005809__public_longem_k16_4d__s101.json",
+        "sha256": "e1660dd7627779b9749d9c2fcc73d20f61bde070ef0b16385e858011fda30524"
+      }
+    },
+    {
+      "split_seed": 202,
+      "passes": true,
+      "failed": [],
+      "model_sha256": "55a29c83e13d0aaba02c7d88c8dd3b6696836ff89eaadb4c0a7c2751386eff87",
+      "native_shape_checks_pass": true,
+      "original_validation": {
+        "path": "validation/GW240925_005809__public_longem_k16_4d__s202.json",
+        "sha256": "fad1e00dbacc711379b98b6eb6ae460e328e178b74cc7a13a0373f0fbb7f7cbf"
+      }
+    }
+  ],
+  "native_shape_checks_pass": true,
+  "scope": "Public native-posterior refit with 16 components. Passes all declared recovery checks on three intrinsic-group splits. Recovery is conditional on the source posterior."
+}

@@ -1,0 +1,80 @@
+{
+  "schema": "nal-collection-v1",
+  "collection_id": "quasicircular/20261130-public-longem-ranked-xpnr-v1",
+  "family": "quasicircular",
+  "likelihood_backend": "native_spin_base_redshift",
+  "coordinates": [
+    "mc_source",
+    "eta",
+    "chi_eff",
+    "z"
+  ],
+  "coordinate_cosmology": {
+    "H0": 67.9,
+    "Om0": 0.3065,
+    "Tcmb0": 0
+  },
+  "source_revision": "sha256:a26b2c27e3af3950ccf2452b355903b17e77042b689a50aab030765763e468d5",
+  "base_collection": "quasicircular/20261110-public-longem-4d-v1",
+  "base_manifest_sha256": "cb25313792c891f77ee0be3b034b3dd40d6eeae63fe05ddf290ac59adb08e39c",
+  "replaces": {
+    "GW240413_022019": "40ef40d0a5072967fcd586f4b3556e848d22efaa593560e05932fe0db2c3a57e",
+    "GW240505_133552": "4eaf8f6284f9205d0feb09a7599ac0251a00f9856e39b1198673572091bf1792"
+  },
+  "source_manifest": {
+    "path": "sources.json",
+    "sha256": "f861a1b185ce6d020def636c943b7473410e4caa77de6af61c0df10e8cb2e58c"
+  },
+  "waveform_comparison": {
+    "path": "waveform_comparison.json",
+    "sha256": "396d8d1c22051f83da92a541a53cf2da1a9a4a3866eb799a88ba93a97da143bd"
+  },
+  "selection_policy": "Ranked XPNR trials with close full public PE marginals, passing all declared checks on three original-group splits, and lower primary-split worst JS.",
+  "requested_events": [
+    "GW240413_022019",
+    "GW240505_133552"
+  ],
+  "entries": [
+    {
+      "event": "GW240413_022019",
+      "analysis_id": "GW240413_022019__public_longem_waveform_4d",
+      "source_id": "GW240413_022019__public_longem_waveform_4d",
+      "fit": {
+        "path": "fits/GW240413_022019__public_longem_waveform_4d.json",
+        "sha256": "f5e186d9c6ef7c515a10934a9db0cfbea2623ba4834f3cacae28e95534abde18"
+      },
+      "validation": {
+        "path": "validation/GW240413_022019__public_longem_waveform_4d.json",
+        "sha256": "c762d2230c02a7fd8cc222fd12455f0099c5128c30c0e7d1e09b70ead145b5ed"
+      },
+      "aliases": [
+        "GW240413_022019"
+      ],
+      "acceptance": {
+        "status": "public_source_verified_candidate",
+        "scope": "Replacement source waveform from the same public release file. Passes the declared checks on all three original-group splits. Recovery is measured against the replacement waveform posterior."
+      }
+    },
+    {
+      "event": "GW240505_133552",
+      "analysis_id": "GW240505_133552__public_longem_waveform_4d",
+      "source_id": "GW240505_133552__public_longem_waveform_4d",
+      "fit": {
+        "path": "fits/GW240505_133552__public_longem_waveform_4d.json",
+        "sha256": "200e77348b2037ab516af3290018fcc4099d2ea9608c5131182ee9586c097d03"
+      },
+      "validation": {
+        "path": "validation/GW240505_133552__public_longem_waveform_4d.json",
+        "sha256": "710169aaee554bac0c36747986af75494b06156c1e1721fc6a38508487f3a7e3"
+      },
+      "aliases": [
+        "GW240505_133552"
+      ],
+      "acceptance": {
+        "status": "public_source_verified_candidate",
+        "scope": "Replacement source waveform from the same public release file. Passes the declared checks on all three original-group splits. Recovery is measured against the replacement waveform posterior."
+      }
+    }
+  ],
+  "unresolved": []
+}

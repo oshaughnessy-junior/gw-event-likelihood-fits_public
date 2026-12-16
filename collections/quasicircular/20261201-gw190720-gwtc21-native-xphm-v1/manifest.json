@@ -1,0 +1,65 @@
+{
+  "schema": "nal-collection-v1",
+  "collection_id": "quasicircular/20261201-gw190720-gwtc21-native-xphm-v1",
+  "family": "quasicircular",
+  "coordinates": [
+    "mc_source",
+    "eta",
+    "s1x",
+    "s1y",
+    "s1z",
+    "s2x",
+    "s2y",
+    "s2z",
+    "redshift"
+  ],
+  "likelihood_backend": "native_geometric4_archive",
+  "source_revision": "8f7ee270bbccb2dddd7bac01702d8a8e77ea840a",
+  "selection_policy": "GWTC-5.0 population, GW190720 source-chart fit on exact GWTC-2.1 IMRPhenomXPHM PE",
+  "requested_events": [
+    "GW190720_000836"
+  ],
+  "entries": [
+    {
+      "event": "GW190720_000836",
+      "analysis_id": "GW190720_000836__20261201-gw190720-gwtc21-native-xphm-v1",
+      "source_id": "GW190720_000836__20261201-gw190720-gwtc21-native-xphm-v1",
+      "fit": {
+        "path": "fits/GW190720_000836.json",
+        "sha256": "40141c5a6dff7bec28cd0c5cf8977439f8a5307e4c65372d3770898916c4b913"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW190720_000836.json",
+        "sha256": "7e8cc538312d01379fabb2d0b4c320489900a1f7cc477ced6315ac9960e5f345"
+      }
+    }
+  ],
+  "unresolved": [],
+  "source_manifest": {
+    "path": "sources.json",
+    "sha256": "743d96b19ec5b6a19cc234d8d081fadd190e37a3930ebc6ae8b7693a551e18bc"
+  },
+  "runtime": {
+    "modules": {
+      "geometric_density": "6aeb230f6ca9817de5fd0834caa62cca3ae70ea6285fbd3efed07b578cf12de6",
+      "geometric_density_v4": "656cf95c91b0214c9544411ab0928b1bd1dc0983ba7058f45f16cbe08d8a7430",
+      "native": "3dbce4e8ea7e34e33f43df0a6cc3e6f2a03ece41c3887e010d3d3ecb9ffc62bf",
+      "precessing_recovery": "caccfc62c616c2380234af39eba633822befb1d5938b6f554aad772ad2513814",
+      "rf_density": "788c5adf6195858a8261f973c0ae3f38809bfa5389536b4989926d93f4059624",
+      "rf_transverse_spin": "65f2f15f0130cdc8c16608f38e12048ccd9da78f2d21148582f3313426fa53f8",
+      "conditional": "78fb569a42cbd9dbc68ced035faa3a7af097981f061906ab6b3c7a005c67460e",
+      "conditional_tilt": "b662480a56665f4592fdf10b9cdec79c2b903a643d7fd3b3654bd6d1541b3aea"
+    },
+    "dependencies": [
+      "numpy",
+      "scipy",
+      "astropy",
+      "scikit-learn"
+    ],
+    "correction": "conditional_histogram"
+  }
+}

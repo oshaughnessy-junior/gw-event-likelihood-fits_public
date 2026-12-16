@@ -1,0 +1,73 @@
+{
+  "schema": "nal-collection-v1",
+  "collection_id": "quasicircular/20261201-population-native-residual-GW190930_133541-v1",
+  "family": "quasicircular",
+  "coordinates": [
+    "mc_source",
+    "eta",
+    "s1x",
+    "s1y",
+    "s1z",
+    "s2x",
+    "s2y",
+    "s2z",
+    "redshift"
+  ],
+  "likelihood_backend": "native_geometric4_archive",
+  "source_revision": "c678488d61359dda82ceb2e25c325c1fe4492da4",
+  "selection_policy": "Exact selected fit in the GWTC-5.0 population paper FAR below 1 per year roster",
+  "requested_events": [
+    "GW190930_133541"
+  ],
+  "entries": [
+    {
+      "event": "GW190930_133541",
+      "analysis_id": "GW190930_133541__20261201-population-native-residual-GW190930_133541-v1",
+      "source_id": "GW190930_133541__20261201-population-native-residual-GW190930_133541-v1",
+      "fit": {
+        "path": "fits/GW190930_133541.json",
+        "sha256": "ed4444e6a92114d66a078b9518d9c3e12d67460de7597bc555fc2e47154572a9"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW190930_133541.json",
+        "sha256": "f77fa8212ab4454338e3881f954a7c0f121548860a44259cbdf97196bd1f0cd7"
+      }
+    }
+  ],
+  "unresolved": [],
+  "source_manifest": {
+    "path": "sources.json",
+    "sha256": "313d308e25f5145b401d5e49aa02af5819b9f30ca95496d9420afce72265e2f9"
+  },
+  "runtime": {
+    "modules": {
+      "geometric_density": "6aeb230f6ca9817de5fd0834caa62cca3ae70ea6285fbd3efed07b578cf12de6",
+      "geometric_density_v4": "656cf95c91b0214c9544411ab0928b1bd1dc0983ba7058f45f16cbe08d8a7430",
+      "native": "3dbce4e8ea7e34e33f43df0a6cc3e6f2a03ece41c3887e010d3d3ecb9ffc62bf",
+      "precessing_recovery": "caccfc62c616c2380234af39eba633822befb1d5938b6f554aad772ad2513814",
+      "rf_density": "788c5adf6195858a8261f973c0ae3f38809bfa5389536b4989926d93f4059624",
+      "rf_transverse_spin": "65f2f15f0130cdc8c16608f38e12048ccd9da78f2d21148582f3313426fa53f8",
+      "conditional": "78fb569a42cbd9dbc68ced035faa3a7af097981f061906ab6b3c7a005c67460e",
+      "conditional_tilt": "6512196be8b4a4b79453c7c807bdec0947d4b46a36f1f1bd3119d312e0dd75f7",
+      "inspiral_chart": "999dffa4f21fd1738224f27a35b6598e62087b819a6ce65ba1f58a4e5f10c64f",
+      "physical_tree_features": "d6f40d96222cd1562b2f245b8e4dd2988f33e08519198ef7a6ad7597c790f5dd",
+      "pn_tools": "2fb35589191a77b2f8e49f5cb12ae76eff64aa6d581dbd83ade9df0c48ef526f"
+    },
+    "dependencies": [
+      "numpy",
+      "scipy",
+      "astropy",
+      "scikit-learn"
+    ],
+    "chart": "mu",
+    "correction": "conditional_histogram",
+    "tree_mass_features": [
+      "log_mc_source",
+      "log_mc_detector"
+    ]
+  }
+}

@@ -9,6 +9,10 @@ KEYS={'conditional_intercept','conditional_cov','natural_parameters','joint_cond
 
 def coefficient_product(v):
     if isinstance(v,dict):
+        if v.get('kind') in ('shared','inspiral','shift','shift_q','width','gate','index'):
+            width_key = 'covariance' if v['kind'] == 'index' else 'sigma'
+            if all(isinstance(v.get(key), list) for key in ('weights', 'means', width_key)):
+                return True
         if any(k in v and isinstance(v[k],list)for k in KEYS):return True
         if 'means' in v and 'covariances' in v and isinstance(v['means'],list) and isinstance(v['covariances'],list):return True
         if 'mu'in v and 'cov'in v and isinstance(v['mu'],list)and isinstance(v['cov'],list):return True

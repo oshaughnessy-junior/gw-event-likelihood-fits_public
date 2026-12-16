@@ -1,0 +1,49 @@
+{
+  "schema": "native-redshift-candidate-validation-v1",
+  "status": "candidate_unvalidated",
+  "event": "GW240920_073424",
+  "analysis_id": "GW240920_073424__public_longem_waveform_4d",
+  "coordinates": [
+    "mc_source",
+    "eta",
+    "chi_eff",
+    "z"
+  ],
+  "fit_sha256": "46108ac0781768607fa7c4398d55512a740a23aa3d9029e5b584ce0194ba1989",
+  "upstream_model_sha256": "e5147af9ce63e7b936dd77519ab6638c2ae160007132944c3274040be325807e",
+  "model_canonical_sha256": "f822bd0a002d0aaff345591431d7156545c8f8c84175db84ad761b50f0d20da8",
+  "original_validation": {
+    "path": "validation/GW240920_073424__public_longem_waveform_4d__s73.json",
+    "sha256": "68506de02e098bc7d0855262aca1755fbc302352efaff257d2bd00f6003a917b"
+  },
+  "upstream_status": "passed_declared_recovery_checks",
+  "upstream_passes_declared_checks": true,
+  "upstream_failed_checks": [],
+  "training_split": "intrinsic-group split",
+  "replication_splits": [
+    {
+      "split_seed": 101,
+      "passes": true,
+      "failed": [],
+      "model_sha256": "baa42b05c1cd6252ace2094582ca6f538fe66149d07dbee8e665a8d7fce406ac",
+      "native_shape_checks_pass": true,
+      "original_validation": {
+        "path": "validation/GW240920_073424__public_longem_waveform_4d__s101.json",
+        "sha256": "63e365e3a905347f13361e5dbedd2e79156a4d41dcee71f8eaaafad0d274a624"
+      }
+    },
+    {
+      "split_seed": 202,
+      "passes": true,
+      "failed": [],
+      "model_sha256": "e22781e901992a9368acedbeeb8b3187495aad194fa7506cda6f4c8268e17ed1",
+      "native_shape_checks_pass": true,
+      "original_validation": {
+        "path": "validation/GW240920_073424__public_longem_waveform_4d__s202.json",
+        "sha256": "6b6bf994b7e5e3e2468626f56efc7bfcc05731c458dcbd9a34b426b03b960746"
+      }
+    }
+  ],
+  "native_shape_checks_pass": true,
+  "scope": "Replacement source waveform from the same public release file. Passes the declared checks on all three original-group splits. Recovery is measured against the replacement waveform posterior."
+}

@@ -1,0 +1,468 @@
+{
+  "schema": "nal-collection-v1",
+  "collection_id": "quasicircular/20261130-public-longem-component-sweep-v1",
+  "family": "quasicircular",
+  "likelihood_backend": "native_spin_base_redshift",
+  "coordinates": [
+    "mc_source",
+    "eta",
+    "chi_eff",
+    "z"
+  ],
+  "coordinate_cosmology": {
+    "H0": 67.9,
+    "Om0": 0.3065,
+    "Tcmb0": 0
+  },
+  "source_revision": "sha256:ec66531963a0a8be2f0fa65012c308bb63a1313e7f265141ee87a4d95b5f74e0",
+  "base_collection": "quasicircular/20261110-public-longem-4d-v1",
+  "base_manifest_sha256": "cb25313792c891f77ee0be3b034b3dd40d6eeae63fe05ddf290ac59adb08e39c",
+  "component_comparison": {
+    "path": "component_comparison.json",
+    "sha256": "e0cb1e845c997ba9d8872a162b2a078309e7e7aa5649808715129380a8210fcb"
+  },
+  "replaces": {
+    "GW190513_205428": "6d5dd5dfd31a167fd5a503c3b416c2862bac352ec22107a232d28f83d5b06c5c",
+    "GW200209_085452": "a39a107311878a802f8dc53f93d50d1f63d5eee2c64a3c0730ed0fdf469cdf12",
+    "GW230605_065343": "7e6584f1accb1a7817b42bdfba5d1167734825b05c1343a655c28bc13725bf24",
+    "GW230627_015337": "b666cf0e85150b6a629e68c0975022c48019d4f83d981bd8988dd7721824c503",
+    "GW231018_233037": "f7730b7553d9d6a29de2aae21b34ce4280d3b4dba64b8c8f70f8b7a9956d27b8",
+    "GW240902_143306": "ca5b786eed92c613767f7e2f2671fac78ab23ad48f92685144a4afeea5a5c486",
+    "GW240915_001357": "9b45fd2fd9a87d09b1708f7291747b4abae69378835eb7bab89e842139f7c9aa",
+    "GW240916_184352": "907f4b1d2cf46ead82fa86de88ddd2e1c4267d5702fa009368aaf8b6871db43b",
+    "GW240925_005809": "b00a765ce50a6368f360714c85af5a4fab0b71516b771a219e11c62aa833db4a",
+    "GW241109_115924": "4ddf1bdda9743fe1da2a77a1e08cfd299981ecee644c1328a2a0b9ba9dc0da6c",
+    "GW241110_124123": "d370e0764daa7d5709ba11cd11d0be92ce86623a93e32cbc9e73feb935f3a436",
+    "GW250118_055802": "180cc662d11932421ceaa22b15d7248e8e95c3b7aa18584c4842ed4f04722092"
+  },
+  "selection_policy": "Replicated native marginal excess over the PE split comparison in JS and KS. The 16-component model improves the flagged marginal JS on every split and passes all declared recovery checks.",
+  "requested_events": [
+    "GW190513_205428",
+    "GW200209_085452",
+    "GW230605_065343",
+    "GW230627_015337",
+    "GW231018_233037",
+    "GW240902_143306",
+    "GW240915_001357",
+    "GW240916_184352",
+    "GW240925_005809",
+    "GW241109_115924",
+    "GW241110_124123",
+    "GW250118_055802"
+  ],
+  "source_manifest": {
+    "path": "sources.json",
+    "sha256": "8fe42994c372bc51ad4edb356d451e3f4c4e365769976ed45a4b1dd1473f8aa2"
+  },
+  "entries": [
+    {
+      "event": "GW190513_205428",
+      "analysis_id": "GW190513_205428__public_longem_k16_4d",
+      "source_id": "GW190513_205428__public_longem_k16_4d",
+      "fit": {
+        "path": "fits/GW190513_205428__public_longem_k16_4d.json",
+        "sha256": "6048f51ab22a05ef5a0b087490104fa6c37b19bee6e06e89d344d79fc164f25d"
+      },
+      "validation": {
+        "path": "validation/GW190513_205428__public_longem_k16_4d.json",
+        "sha256": "3efdcde3ea1f48014a040eb1494767abe4b2bd682977f9dbdc53851d01442e5b"
+      },
+      "aliases": [
+        "GW190513_205428"
+      ],
+      "acceptance": {
+        "status": "public_source_verified_candidate",
+        "scope": "Public native-posterior refit with 16 components. Passes all declared recovery checks on three intrinsic-group splits. Recovery is conditional on the source posterior.",
+        "declared_checks": {
+          "published_split_passes": true,
+          "failed_checks": [],
+          "replication": [
+            {
+              "split_seed": 101,
+              "passes": true
+            },
+            {
+              "split_seed": 202,
+              "passes": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "GW200209_085452",
+      "analysis_id": "GW200209_085452__public_longem_k16_4d",
+      "source_id": "GW200209_085452__public_longem_k16_4d",
+      "fit": {
+        "path": "fits/GW200209_085452__public_longem_k16_4d.json",
+        "sha256": "cc04e6f3d18302583dba27f7cdb4a51544e4c25f296368de730ced57e22cf865"
+      },
+      "validation": {
+        "path": "validation/GW200209_085452__public_longem_k16_4d.json",
+        "sha256": "22d77b1bd933c9fbb8e4d2404c1a0472639d462ab9227459a0574c34ab9ff75b"
+      },
+      "aliases": [
+        "GW200209_085452"
+      ],
+      "acceptance": {
+        "status": "public_source_verified_candidate",
+        "scope": "Public native-posterior refit with 16 components. Passes all declared recovery checks on three intrinsic-group splits. Recovery is conditional on the source posterior.",
+        "declared_checks": {
+          "published_split_passes": true,
+          "failed_checks": [],
+          "replication": [
+            {
+              "split_seed": 101,
+              "passes": true
+            },
+            {
+              "split_seed": 202,
+              "passes": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "GW230605_065343",
+      "analysis_id": "GW230605_065343__public_longem_k16_4d",
+      "source_id": "GW230605_065343__public_longem_k16_4d",
+      "fit": {
+        "path": "fits/GW230605_065343__public_longem_k16_4d.json",
+        "sha256": "c4c8b8647110da7dabb17c231fd64e88708e24955d60a669f67de2a681877ed5"
+      },
+      "validation": {
+        "path": "validation/GW230605_065343__public_longem_k16_4d.json",
+        "sha256": "011d0d167f4d9533e5551c526d164ec2d9a5b2e1bcd9f713bcaa3df80c9bd1b9"
+      },
+      "aliases": [
+        "GW230605_065343"
+      ],
+      "acceptance": {
+        "status": "public_source_verified_candidate",
+        "scope": "Public native-posterior refit with 16 components. Passes all declared recovery checks on three intrinsic-group splits. Recovery is conditional on the source posterior.",
+        "declared_checks": {
+          "published_split_passes": true,
+          "failed_checks": [],
+          "replication": [
+            {
+              "split_seed": 101,
+              "passes": true
+            },
+            {
+              "split_seed": 202,
+              "passes": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "GW230627_015337",
+      "analysis_id": "GW230627_015337__public_longem_k16_4d",
+      "source_id": "GW230627_015337__public_longem_k16_4d",
+      "fit": {
+        "path": "fits/GW230627_015337__public_longem_k16_4d.json",
+        "sha256": "869a5060b30868cf73282869e6a9297450f906be45a13a602f85269e00257499"
+      },
+      "validation": {
+        "path": "validation/GW230627_015337__public_longem_k16_4d.json",
+        "sha256": "c8f0f4f29c56afa4a94f8865f222f08a881ac5b0f5f2bfe65c820a38fa2f3587"
+      },
+      "aliases": [
+        "GW230627_015337"
+      ],
+      "acceptance": {
+        "status": "public_source_verified_candidate",
+        "scope": "Public native-posterior refit with 16 components. Passes all declared recovery checks on three intrinsic-group splits. Recovery is conditional on the source posterior.",
+        "declared_checks": {
+          "published_split_passes": true,
+          "failed_checks": [],
+          "replication": [
+            {
+              "split_seed": 101,
+              "passes": true
+            },
+            {
+              "split_seed": 202,
+              "passes": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "GW231018_233037",
+      "analysis_id": "GW231018_233037__public_longem_k16_4d",
+      "source_id": "GW231018_233037__public_longem_k16_4d",
+      "fit": {
+        "path": "fits/GW231018_233037__public_longem_k16_4d.json",
+        "sha256": "aadd705ff0ab4f41264f78a1688f7390d1c6039e522c19e7bd5b1f9575f66b8c"
+      },
+      "validation": {
+        "path": "validation/GW231018_233037__public_longem_k16_4d.json",
+        "sha256": "d68d3d075d350d9a367826a107fa6ce5a7da6f8fe62f4325e256580ee4a0db14"
+      },
+      "aliases": [
+        "GW231018_233037"
+      ],
+      "acceptance": {
+        "status": "public_source_verified_candidate",
+        "scope": "Public native-posterior refit with 16 components. Passes all declared recovery checks on three intrinsic-group splits. Recovery is conditional on the source posterior.",
+        "declared_checks": {
+          "published_split_passes": true,
+          "failed_checks": [],
+          "replication": [
+            {
+              "split_seed": 101,
+              "passes": true
+            },
+            {
+              "split_seed": 202,
+              "passes": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "GW240902_143306",
+      "analysis_id": "GW240902_143306__public_longem_k16_4d",
+      "source_id": "GW240902_143306__public_longem_k16_4d",
+      "fit": {
+        "path": "fits/GW240902_143306__public_longem_k16_4d.json",
+        "sha256": "f3a18cbfea13daba71b32e352f7d26502cb16dc8bf46630cec574bda2e3818b1"
+      },
+      "validation": {
+        "path": "validation/GW240902_143306__public_longem_k16_4d.json",
+        "sha256": "871ef9de38ea8eeba8b46a2cc22dd15df3cc1b2e13d82651da109a5c60efb33c"
+      },
+      "aliases": [
+        "GW240902_143306"
+      ],
+      "acceptance": {
+        "status": "public_source_verified_candidate",
+        "scope": "Public native-posterior refit with 16 components. Passes all declared recovery checks on three intrinsic-group splits. Recovery is conditional on the source posterior.",
+        "declared_checks": {
+          "published_split_passes": true,
+          "failed_checks": [],
+          "replication": [
+            {
+              "split_seed": 101,
+              "passes": true
+            },
+            {
+              "split_seed": 202,
+              "passes": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "GW240915_001357",
+      "analysis_id": "GW240915_001357__public_longem_k16_4d",
+      "source_id": "GW240915_001357__public_longem_k16_4d",
+      "fit": {
+        "path": "fits/GW240915_001357__public_longem_k16_4d.json",
+        "sha256": "5448b3d5da9b5f9a5c2309e55b592ba2c67c48eee89a4139cab41ada60d61ca5"
+      },
+      "validation": {
+        "path": "validation/GW240915_001357__public_longem_k16_4d.json",
+        "sha256": "9892c2200fac9fa8f02958df6290f5e868b0cea1a1272e5be25853bdb659c208"
+      },
+      "aliases": [
+        "GW240915_001357"
+      ],
+      "acceptance": {
+        "status": "public_source_verified_candidate",
+        "scope": "Public native-posterior refit with 16 components. Passes all declared recovery checks on three intrinsic-group splits. Recovery is conditional on the source posterior.",
+        "declared_checks": {
+          "published_split_passes": true,
+          "failed_checks": [],
+          "replication": [
+            {
+              "split_seed": 101,
+              "passes": true
+            },
+            {
+              "split_seed": 202,
+              "passes": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "GW240916_184352",
+      "analysis_id": "GW240916_184352__public_longem_k16_4d",
+      "source_id": "GW240916_184352__public_longem_k16_4d",
+      "fit": {
+        "path": "fits/GW240916_184352__public_longem_k16_4d.json",
+        "sha256": "9e026ea2d340a7c0a43260963f80b2033b3e42a874b89a6305911d324169881d"
+      },
+      "validation": {
+        "path": "validation/GW240916_184352__public_longem_k16_4d.json",
+        "sha256": "7baef9af549a58420775d7a30e4fe24978617995ae9ec145747700ca664a0c23"
+      },
+      "aliases": [
+        "GW240916_184352"
+      ],
+      "acceptance": {
+        "status": "public_source_verified_candidate",
+        "scope": "Public native-posterior refit with 16 components. Passes all declared recovery checks on three intrinsic-group splits. Recovery is conditional on the source posterior.",
+        "declared_checks": {
+          "published_split_passes": true,
+          "failed_checks": [],
+          "replication": [
+            {
+              "split_seed": 101,
+              "passes": true
+            },
+            {
+              "split_seed": 202,
+              "passes": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "GW240925_005809",
+      "analysis_id": "GW240925_005809__public_longem_k16_4d",
+      "source_id": "GW240925_005809__public_longem_k16_4d",
+      "fit": {
+        "path": "fits/GW240925_005809__public_longem_k16_4d.json",
+        "sha256": "67ce039a36187ea4932d7dd6faa219c27ee35cc60707b90c118a31be3fb3d4f0"
+      },
+      "validation": {
+        "path": "validation/GW240925_005809__public_longem_k16_4d.json",
+        "sha256": "fa6ee308a3e668607283c5a2e546168e471dbaa935576a900ad04799b7d7e612"
+      },
+      "aliases": [
+        "GW240925_005809"
+      ],
+      "acceptance": {
+        "status": "public_source_verified_candidate",
+        "scope": "Public native-posterior refit with 16 components. Passes all declared recovery checks on three intrinsic-group splits. Recovery is conditional on the source posterior.",
+        "declared_checks": {
+          "published_split_passes": true,
+          "failed_checks": [],
+          "replication": [
+            {
+              "split_seed": 101,
+              "passes": true
+            },
+            {
+              "split_seed": 202,
+              "passes": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "GW241109_115924",
+      "analysis_id": "GW241109_115924__public_longem_k16_4d",
+      "source_id": "GW241109_115924__public_longem_k16_4d",
+      "fit": {
+        "path": "fits/GW241109_115924__public_longem_k16_4d.json",
+        "sha256": "2c9a1c463734976c697cf13b84385768538f87d42f498fe292bfd55dade96109"
+      },
+      "validation": {
+        "path": "validation/GW241109_115924__public_longem_k16_4d.json",
+        "sha256": "0e8a9f9dbc3b0dea27a15a50b841ac7c0de2f611416e94c9dde73c317c8052fc"
+      },
+      "aliases": [
+        "GW241109_115924"
+      ],
+      "acceptance": {
+        "status": "public_source_verified_candidate",
+        "scope": "Public native-posterior refit with 16 components. Passes all declared recovery checks on three intrinsic-group splits. Recovery is conditional on the source posterior.",
+        "declared_checks": {
+          "published_split_passes": true,
+          "failed_checks": [],
+          "replication": [
+            {
+              "split_seed": 101,
+              "passes": true
+            },
+            {
+              "split_seed": 202,
+              "passes": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "GW241110_124123",
+      "analysis_id": "GW241110_124123__public_longem_k16_4d",
+      "source_id": "GW241110_124123__public_longem_k16_4d",
+      "fit": {
+        "path": "fits/GW241110_124123__public_longem_k16_4d.json",
+        "sha256": "6446f17150ace8f39c8daaf837d8bd073c51df64ab0104c83b7eb90231389ec3"
+      },
+      "validation": {
+        "path": "validation/GW241110_124123__public_longem_k16_4d.json",
+        "sha256": "e9b0942953fa53a84c87592dcd8e533d5a9ed0e889184a73e157b659c75caf16"
+      },
+      "aliases": [
+        "GW241110_124123"
+      ],
+      "acceptance": {
+        "status": "public_source_verified_candidate",
+        "scope": "Public native-posterior refit with 16 components. Passes all declared recovery checks on three intrinsic-group splits. Recovery is conditional on the source posterior.",
+        "declared_checks": {
+          "published_split_passes": true,
+          "failed_checks": [],
+          "replication": [
+            {
+              "split_seed": 101,
+              "passes": true
+            },
+            {
+              "split_seed": 202,
+              "passes": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "GW250118_055802",
+      "analysis_id": "GW250118_055802__public_longem_k16_4d",
+      "source_id": "GW250118_055802__public_longem_k16_4d",
+      "fit": {
+        "path": "fits/GW250118_055802__public_longem_k16_4d.json",
+        "sha256": "cb7d1f4e033fadd6f28b224494c22394969c43654a091cdf5636290e5309a38b"
+      },
+      "validation": {
+        "path": "validation/GW250118_055802__public_longem_k16_4d.json",
+        "sha256": "0d475dd0f4fe37535e60ba46f9f76346a8d4009132c9f456a3a4b52ecda6d745"
+      },
+      "aliases": [
+        "GW250118_055802"
+      ],
+      "acceptance": {
+        "status": "public_source_verified_candidate",
+        "scope": "Public native-posterior refit with 16 components. Passes all declared recovery checks on three intrinsic-group splits. Recovery is conditional on the source posterior.",
+        "declared_checks": {
+          "published_split_passes": true,
+          "failed_checks": [],
+          "replication": [
+            {
+              "split_seed": 101,
+              "passes": true
+            },
+            {
+              "split_seed": 202,
+              "passes": true
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "unresolved": []
+}

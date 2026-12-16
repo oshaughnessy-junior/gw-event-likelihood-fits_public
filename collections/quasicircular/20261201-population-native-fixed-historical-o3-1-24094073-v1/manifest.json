@@ -1,0 +1,98 @@
+{
+  "schema": "nal-collection-v1",
+  "collection_id": "quasicircular/20261201-population-native-fixed-historical-o3-1-24094073-v1",
+  "family": "quasicircular",
+  "coordinates": [
+    "mc_source",
+    "eta",
+    "s1x",
+    "s1y",
+    "s1z",
+    "s2x",
+    "s2y",
+    "s2z",
+    "redshift"
+  ],
+  "likelihood_backend": "native_geometric4_archive",
+  "source_revision": "c678488d61359dda82ceb2e25c325c1fe4492da4",
+  "selection_policy": "Published population FAR below 1 per year, exact accepted Manning SEOBNRv5PHM source-chart fits",
+  "requested_events": [
+    "GW190412",
+    "GW190708_232457",
+    "GW190828_065509"
+  ],
+  "entries": [
+    {
+      "event": "GW190412",
+      "analysis_id": "GW190412__20261201-population-native-fixed-historical-o3-1-24094073-v1",
+      "source_id": "GW190412__20261201-population-native-fixed-historical-o3-1-24094073-v1",
+      "fit": {
+        "path": "fits/GW190412.json",
+        "sha256": "a60c6bc56df626c1fde2089a7d60db3ca104903d7799a6697384bbf40fe33ace"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW190412.json",
+        "sha256": "8a0e5372984e28d802b569641081c271c097f9786e9553ab71d8b2a2463bc573"
+      }
+    },
+    {
+      "event": "GW190708_232457",
+      "analysis_id": "GW190708_232457__20261201-population-native-fixed-historical-o3-1-24094073-v1",
+      "source_id": "GW190708_232457__20261201-population-native-fixed-historical-o3-1-24094073-v1",
+      "fit": {
+        "path": "fits/GW190708_232457.json",
+        "sha256": "dca593cd0c5fd48897ef3d3cf8babd15fa630ccbccb1366c1e2cc28d44cadb2d"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW190708_232457.json",
+        "sha256": "27b645ac7d885ca36a1288276f49e8f65ee9169b89fee29a20b6757a6105a909"
+      }
+    },
+    {
+      "event": "GW190828_065509",
+      "analysis_id": "GW190828_065509__20261201-population-native-fixed-historical-o3-1-24094073-v1",
+      "source_id": "GW190828_065509__20261201-population-native-fixed-historical-o3-1-24094073-v1",
+      "fit": {
+        "path": "fits/GW190828_065509.json",
+        "sha256": "cb3af3706f2d07c4624dab426ad2aeca933507957d4b5d48114714fda096e831"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW190828_065509.json",
+        "sha256": "636e409144f3c37051a8f1f01607e8b3107c96017e32e2e2dfeade4159de08d1"
+      }
+    }
+  ],
+  "unresolved": [],
+  "source_manifest": {
+    "path": "sources.json",
+    "sha256": "0df8d636cc6bd4afabd38e53f5eb96e46a3021a18c9dd862a982d8ad6808efcd"
+  },
+  "runtime": {
+    "modules": {
+      "geometric_density": "6aeb230f6ca9817de5fd0834caa62cca3ae70ea6285fbd3efed07b578cf12de6",
+      "geometric_density_v4": "656cf95c91b0214c9544411ab0928b1bd1dc0983ba7058f45f16cbe08d8a7430",
+      "native": "3dbce4e8ea7e34e33f43df0a6cc3e6f2a03ece41c3887e010d3d3ecb9ffc62bf",
+      "precessing_recovery": "caccfc62c616c2380234af39eba633822befb1d5938b6f554aad772ad2513814",
+      "rf_density": "788c5adf6195858a8261f973c0ae3f38809bfa5389536b4989926d93f4059624",
+      "rf_transverse_spin": "65f2f15f0130cdc8c16608f38e12048ccd9da78f2d21148582f3313426fa53f8"
+    },
+    "dependencies": [
+      "numpy",
+      "scipy",
+      "astropy",
+      "scikit-learn"
+    ]
+  }
+}

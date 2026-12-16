@@ -1,0 +1,108 @@
+{
+  "schema": "nal-collection-v1",
+  "collection_id": "quasicircular/20261130-public-longem-component-refits-v1",
+  "family": "quasicircular",
+  "likelihood_backend": "native_spin_base_redshift",
+  "coordinates": [
+    "mc_source",
+    "eta",
+    "chi_eff",
+    "z"
+  ],
+  "coordinate_cosmology": {
+    "H0": 67.9,
+    "Om0": 0.3065,
+    "Tcmb0": 0
+  },
+  "source_revision": "sha256:7c918805e04e7f393b3ef1112f72fdf328b755347f44c70db8ff52f1840dcbfb",
+  "base_collection": "quasicircular/20261110-public-longem-4d-v1",
+  "base_manifest_sha256": "cb25313792c891f77ee0be3b034b3dd40d6eeae63fe05ddf290ac59adb08e39c",
+  "component_comparison": {
+    "path": "component_comparison.json",
+    "sha256": "2cb99b5997ac62f11c2a207c1cb2db51939240fed9de727a5470bb820cfbd5c4"
+  },
+  "replaces": {
+    "GW230627_015337": "b666cf0e85150b6a629e68c0975022c48019d4f83d981bd8988dd7721824c503",
+    "GW240925_005809": "b00a765ce50a6368f360714c85af5a4fab0b71516b771a219e11c62aa833db4a"
+  },
+  "selection_policy": "Replicated native marginal excess over the PE split comparison in JS and KS. The 16-component model improves the flagged marginal JS on every split and passes all declared recovery checks.",
+  "requested_events": [
+    "GW230627_015337",
+    "GW240925_005809"
+  ],
+  "source_manifest": {
+    "path": "sources.json",
+    "sha256": "7c48bd7cb9e52b0d2c948c25c695848d5197a2405b6d50422ba29cdfc60dc457"
+  },
+  "entries": [
+    {
+      "event": "GW230627_015337",
+      "analysis_id": "GW230627_015337__public_longem_k16_4d",
+      "source_id": "GW230627_015337__public_longem_k16_4d",
+      "fit": {
+        "path": "fits/GW230627_015337__public_longem_k16_4d.json",
+        "sha256": "869a5060b30868cf73282869e6a9297450f906be45a13a602f85269e00257499"
+      },
+      "validation": {
+        "path": "validation/GW230627_015337__public_longem_k16_4d.json",
+        "sha256": "c8f0f4f29c56afa4a94f8865f222f08a881ac5b0f5f2bfe65c820a38fa2f3587"
+      },
+      "aliases": [
+        "GW230627_015337"
+      ],
+      "acceptance": {
+        "status": "public_source_verified_candidate",
+        "scope": "Public native-posterior refit with 16 components. Passes all declared recovery checks on three intrinsic-group splits. Recovery is conditional on the source posterior.",
+        "declared_checks": {
+          "published_split_passes": true,
+          "failed_checks": [],
+          "replication": [
+            {
+              "split_seed": 101,
+              "passes": true
+            },
+            {
+              "split_seed": 202,
+              "passes": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event": "GW240925_005809",
+      "analysis_id": "GW240925_005809__public_longem_k16_4d",
+      "source_id": "GW240925_005809__public_longem_k16_4d",
+      "fit": {
+        "path": "fits/GW240925_005809__public_longem_k16_4d.json",
+        "sha256": "67ce039a36187ea4932d7dd6faa219c27ee35cc60707b90c118a31be3fb3d4f0"
+      },
+      "validation": {
+        "path": "validation/GW240925_005809__public_longem_k16_4d.json",
+        "sha256": "fa6ee308a3e668607283c5a2e546168e471dbaa935576a900ad04799b7d7e612"
+      },
+      "aliases": [
+        "GW240925_005809"
+      ],
+      "acceptance": {
+        "status": "public_source_verified_candidate",
+        "scope": "Public native-posterior refit with 16 components. Passes all declared recovery checks on three intrinsic-group splits. Recovery is conditional on the source posterior.",
+        "declared_checks": {
+          "published_split_passes": true,
+          "failed_checks": [],
+          "replication": [
+            {
+              "split_seed": 101,
+              "passes": true
+            },
+            {
+              "split_seed": 202,
+              "passes": true
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "unresolved": []
+}

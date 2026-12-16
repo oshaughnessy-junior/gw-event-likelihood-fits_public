@@ -6,7 +6,7 @@ import re
 from urllib.parse import urlparse,unquote
 
 REGISTRY='provenance/public_data_certificates.json'
-METHODS={'public_release_file_checksum_match','public_posterior_and_prior_equivalence','public_dcc_archive_member_match'}
+METHODS={'public_release_file_checksum_match','public_posterior_and_prior_equivalence','public_dcc_archive_member_match','public_strain_and_pe_equivalence','public_versioned_native_file_observation'}
 
 
 def _digest(value,length=64):
@@ -91,14 +91,17 @@ def require_public_fit(root,fit_sha256,event,artifact=None,source_metadata=None)
     proof=json.loads(evidence.read_text())
     if proof.get('schema')!='public-fit-source-proof-v1'or proof.get('status')!='verified':raise ValueError('Public source proof is not verified')
     if proof.get('fit_sha256')!=fit_sha256 or proof.get('event')!=event:raise ValueError('Public proof does not bind these fit bytes/event')
+    native_observation=proof.get('method')=='public_versioned_native_file_observation'
     if proof.get('method')=='public_dcc_archive_member_match':
         from public_dcc_provenance import archive_name
         if proof.get('public_file_name')!=archive_name(event)+'.tar':raise ValueError('Public file name does not name the event: '+event)
-    elif not isinstance(proof.get('public_file_name'),str)or event not in proof['public_file_name']:raise ValueError('Public file name does not name the event: '+event)
+    elif not native_observation and (not isinstance(proof.get('public_file_name'),str)or event not in proof['public_file_name']):raise ValueError('Public file name does not name the event: '+event)
     if proof.get('method')not in METHODS:raise ValueError('Unsupported public-source proof method')
+    if artifact is not None and isinstance(artifact.get('fit'),dict) and artifact['fit'].get('schema')=='gw241011-bounded-tail-suppression-v1' and proof['method']!='public_strain_and_pe_equivalence':
+        raise ValueError('Direct-strain fit requires a strain-and-PE source certificate')
     for key in ['release_id','release_version','posterior_group','producer_revision']:
         if not isinstance(proof.get(key),str)or not proof[key].strip():raise ValueError('Public proof lacks '+key)
-    if proof['method']!='public_dcc_archive_member_match' and not re.fullmatch(r'10\.\d{4,9}/\S+',proof.get('doi','')):raise ValueError('Public source DOI required')
+    if not native_observation and proof['method']!='public_dcc_archive_member_match' and not re.fullmatch(r'10\.\d{4,9}/\S+',proof.get('doi','')):raise ValueError('Public source DOI required')
     if urlparse(proof.get('public_file_url','')).scheme!='https':raise ValueError('Public file URL required')
     for key in ['source_file_sha256','reference_sha256','public_metadata_sha256','public_file_sha256']:
         if not _digest(proof.get(key)):raise ValueError('Public proof lacks exact '+key)
@@ -111,9 +114,18 @@ def require_public_fit(root,fit_sha256,event,artifact=None,source_metadata=None)
     mdigest=hashlib.sha256(mp.read_bytes()).hexdigest()
     if mdigest!=proof['public_metadata_sha256']or mdigest!=metadata_ref.get('sha256'):raise ValueError('Public metadata checksum mismatch')
     metadata=json.loads(mp.read_text())
+    if artifact is not None and artifact.get('schema') == 'cartesian-spin-candidate-coefficients-v1':
+        from cartesian_spin_archive import verify_lineage
+        verify_lineage(root, artifact, proof)
     if proof['method']=='public_dcc_archive_member_match':
         from public_dcc_provenance import require_dcc_witness
         require_dcc_witness(root,proof,metadata)
+        if artifact is not None:require_proof_binds_artifact(proof,artifact)
+        if source_metadata is not None:require_metadata_binding(proof,source_metadata)
+        return proof
+    if native_observation:
+        from public_native_observation import require_native_observation
+        require_native_observation(root,proof,metadata)
         if artifact is not None:require_proof_binds_artifact(proof,artifact)
         if source_metadata is not None:require_metadata_binding(proof,source_metadata)
         return proof
@@ -133,11 +145,14 @@ def require_public_fit(root,fit_sha256,event,artifact=None,source_metadata=None)
     if unquote(url.path)not in [unquote(urlparse(u).path)for u in allowed if isinstance(u,str)]:raise ValueError('Public file URL not bound to metadata file')
     if proof.get('observed_file_checksum')!=checksum:raise ValueError('Observed public-file checksum differs from released checksum')
     if proof['method']=='public_release_file_checksum_match'and proof['public_file_sha256']!=proof['source_file_sha256']:raise ValueError('Fit source is not the authenticated public file')
-    if proof['method']=='public_posterior_and_prior_equivalence':
+    if proof['method']in {'public_posterior_and_prior_equivalence','public_strain_and_pe_equivalence'}:
         for key in ['public_used_columns_sha256','original_used_columns_sha256','public_prior_sha256','original_prior_sha256']:
             if not _digest(proof.get(key)):raise ValueError('Equivalence proof lacks '+key)
         if proof['public_used_columns_sha256']!=proof['original_used_columns_sha256']or proof['public_prior_sha256']!=proof['original_prior_sha256']:raise ValueError('Public posterior/prior equivalence fails')
         if not isinstance(proof.get('used_columns'),list)or not proof['used_columns']:raise ValueError('Equivalence proof must name every used column and weight')
+    if proof['method']=='public_strain_and_pe_equivalence':
+        from public_strain_provenance import require_strain_witness
+        require_strain_witness(root,proof,artifact)
     if 'promoted_from'in proof:require_promotion(root,proof)
     if artifact is not None:require_proof_binds_artifact(proof,artifact)
     if source_metadata is not None:require_metadata_binding(proof,source_metadata)

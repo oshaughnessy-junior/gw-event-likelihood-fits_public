@@ -1,0 +1,67 @@
+{
+  "schema": "nal-collection-v1",
+  "collection_id": "quasicircular/20261201-manning-tphm-native-spline-v1",
+  "family": "quasicircular",
+  "coordinates": [
+    "mc_source",
+    "eta",
+    "s1x",
+    "s1y",
+    "s1z",
+    "s2x",
+    "s2y",
+    "s2z",
+    "redshift"
+  ],
+  "likelihood_backend": "native_geometric4_archive",
+  "source_revision": "06e63eb701b12e6861432c7a3176233b5dff4f04",
+  "selection_policy": "GWTC-5.0 population, native Manning TPHM with detector-chart smooth spline correction",
+  "requested_events": [
+    "GW200202_154313"
+  ],
+  "entries": [
+    {
+      "event": "GW200202_154313",
+      "analysis_id": "GW200202_154313__20261201-manning-tphm-native-spline-v1",
+      "source_id": "GW200202_154313__20261201-manning-tphm-native-spline-v1",
+      "fit": {
+        "path": "fits/GW200202_154313.json",
+        "sha256": "cfdee74e99ad67c1908af0a148b8029d8442c22360e7757e25fc2e4e442ff3dd"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW200202_154313.json",
+        "sha256": "cb662638c99611c390b5dd3c56eb229828f5500ac0ad411bc14f4e533f6583b1"
+      }
+    }
+  ],
+  "unresolved": [],
+  "source_manifest": {
+    "path": "sources.json",
+    "sha256": "505d84c8c44b9229ecf30d1bf560ced1214f1a80b6bd1b94da34142893878785"
+  },
+  "runtime": {
+    "modules": {
+      "geometric_density": "6aeb230f6ca9817de5fd0834caa62cca3ae70ea6285fbd3efed07b578cf12de6",
+      "geometric_density_v4": "656cf95c91b0214c9544411ab0928b1bd1dc0983ba7058f45f16cbe08d8a7430",
+      "native": "3dbce4e8ea7e34e33f43df0a6cc3e6f2a03ece41c3887e010d3d3ecb9ffc62bf",
+      "precessing_recovery": "caccfc62c616c2380234af39eba633822befb1d5938b6f554aad772ad2513814",
+      "rf_density": "788c5adf6195858a8261f973c0ae3f38809bfa5389536b4989926d93f4059624",
+      "rf_transverse_spin": "65f2f15f0130cdc8c16608f38e12048ccd9da78f2d21148582f3313426fa53f8",
+      "conditional": "78fb569a42cbd9dbc68ced035faa3a7af097981f061906ab6b3c7a005c67460e",
+      "inspiral_chart": "999dffa4f21fd1738224f27a35b6598e62087b819a6ce65ba1f58a4e5f10c64f",
+      "spline_tilt": "ba11c0b977e4ccc5c9938f4887e4ba74bcdbd21160fb253ef014edc07b84b182"
+    },
+    "dependencies": [
+      "numpy",
+      "scipy",
+      "astropy",
+      "scikit-learn"
+    ],
+    "chart": "detector",
+    "correction": "conditional_spline"
+  }
+}

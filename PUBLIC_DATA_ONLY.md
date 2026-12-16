@@ -1,28 +1,7 @@
 # Public input eligibility
 
-Current active distribution: **303 public-source-certified four-dimensional
-candidates covering 259 events, and 104 public-source-certified, prior-consistent nine-dimensional
-recovery candidates; zero universally/generically accepted models**. The corrected
-9D edition repairs our erroneous `DL_squared` conversion for 37 public RIFT
-`cosmo_sourceframe` inputs and preserves the other 67 models. All37 corrected
-products retain exact public-source/reference certificates and rerun scoped
-validation. Public eligibility, numerical recovery and reference-PE robustness
-remain separate. The historical104-product edition, including37 blocked prior
-conversions, is preserved; duplicate editions do not add events to coverage.
-See `collections/precessing/20261102-o4b-cosmo-prior-corrected-v2/`.
-The legacy 3D catalog remains unavailable. The five-event 4D collection is at
-`collections/quasicircular/20261031-public-nativecdf-4d-v1/`. A second 4D edition,
-`collections/quasicircular/20261109-public-base8-4d-v1/`, refits two of those events
-from the same certified references; it adds no events to coverage. A third 4D edition,
-`collections/quasicircular/20261109-public-base8-4d-jointv2-v1/`, adds the 38 base8 fits
-that paper 2 uses whose drafted Zenodo proofs bind the exact fit bytes; 10 fail the
-producer declared checks, as recorded per event. A fourth,
-`collections/quasicircular/20261109-public-base8-4d-gwtc41-v1/`, adds 7 GWTC-4 events
-exported from GWTC-4.1 release files and refit; no population analysis uses them, and
-each passes the declared checks on three splits.
-A fifth, `collections/quasicircular/20261110-public-base8-4d-paper2-v1/`, adds 48 base8 fits that
-paper 2 uses, proven by GWTC-2 DCC archive members, Zenodo record 24094073, or reissued
-public-export proofs; 9 fail the declared checks on seed 73, as recorded per event.
+This export contains 708 distinct certified fits in 77 collections.
+See the [release inventory](README.md#collections) for the editions.
 
 Only fits derived from verifiably public data may be distributed in this tree.
 Recovery accuracy, collaborator authorization and a planned public release are
@@ -41,6 +20,18 @@ An equivalence witness must identify every used column and weight and bind equal
 canonical hashes for the original/public samples and priors. Changes in file
 packaging alone need not force a refit. Nonidentical inference inputs require a
 new fit edition and independent scientific validation.
+
+Direct-strain updates use `public_strain_and_pe_equivalence`. This route binds
+the certified parent, every used posterior column, the adopted nuisance prior,
+aligned strain samples and PSD values to public sources. The recorded source
+cache, channels and PSD files must match those audited inputs. Normalization
+must use the public evidence constants. The runtime checks cached witnesses and
+hashes; it does not download strain or establish scientific acceptance.
+
+The GW241011 bounded-tail edition is experimental and requires explicit scoped
+access. Its population check covers the declared 4D approximation and event
+domain. Original parent validation failures remain recorded. This edition does
+not grant unrestricted population or pointwise-likelihood approval.
 
 Provenance records may describe withdrawn products; they do not grant access to
 missing coefficients. No opt-in candidate flag bypasses public eligibility.
@@ -69,3 +60,13 @@ Other DCC documents and versions fail closed.
 The current long-EM edition adds 203 candidates with native shape checks on three splits.
 Broader-prior verdicts remain recorded and do not filter this edition.
 The consumer selection names the current preferred public fits for each paper event.
+
+## Versioned native files for GW170817 and GW190425
+
+The native tidal collections use a pinned author Git object for GW170817 and
+LIGO DCC document P2000026-v2 for GW190425. The retrieval witness records the
+SHA256 observed over anonymous HTTPS, the exact file and posterior group, and
+the hash of the official metadata snapshot. The GW170817 retrieval also checks
+the Git blob against the pinned API object. The observed digest is a retrieval
+measurement. Each fit certificate binds it to the exact coefficient and
+original-group reference. The runtime accepts these two explicit release pins.

@@ -1,0 +1,102 @@
+{
+  "schema": "nal-collection-v1",
+  "collection_id": "quasicircular/20261130-public-longem-waveform-replacements-v1",
+  "family": "quasicircular",
+  "likelihood_backend": "native_spin_base_redshift",
+  "coordinates": [
+    "mc_source",
+    "eta",
+    "chi_eff",
+    "z"
+  ],
+  "coordinate_cosmology": {
+    "H0": 67.9,
+    "Om0": 0.3065,
+    "Tcmb0": 0
+  },
+  "source_revision": "sha256:08843a60aa9d4662ffc91fbc955aa278e34964ad87b2b8707bf85c4a055610fe",
+  "base_collection": "quasicircular/20261110-public-longem-4d-v1",
+  "base_manifest_sha256": "cb25313792c891f77ee0be3b034b3dd40d6eeae63fe05ddf290ac59adb08e39c",
+  "replaces": {
+    "GW240915_105151": "a9458c646c0db6968a7458c8e5562d400f8aea44ea98371e472cba3269680ad1",
+    "GW241111_111552": "abcf884773ef01543cddcd0558056cd1aa606e0497f747619601a3ccb0f378d3",
+    "GW240920_073424": "2eefdf031bc8b8f0064bf9fe648a59fc920c9b714cf36f0b24a8becd23f8cd63"
+  },
+  "source_manifest": {
+    "path": "sources.json",
+    "sha256": "adfc902a38d950d7434b303ebf690d66f2410131b3f6b296adcfbf661781166c"
+  },
+  "waveform_comparison": {
+    "path": "waveform_comparison.json",
+    "sha256": "1732ffe54f31e18d2f9c91778a3de3027e85107d68d02d8ccb3ee8782d4c3203"
+  },
+  "selection_policy": "Replace three information-limited SEOBNRv5PHM groups using alternate public PE with greater intrinsic resolution.",
+  "requested_events": [
+    "GW240915_105151",
+    "GW241111_111552",
+    "GW240920_073424"
+  ],
+  "entries": [
+    {
+      "event": "GW240915_105151",
+      "analysis_id": "GW240915_105151__public_longem_waveform_4d",
+      "source_id": "GW240915_105151__public_longem_waveform_4d",
+      "fit": {
+        "path": "fits/GW240915_105151__public_longem_waveform_4d.json",
+        "sha256": "9e33f8ae5470c9da452ed638c925bee0bdabfe28bc8185f4aa530f2c9edb9070"
+      },
+      "validation": {
+        "path": "validation/GW240915_105151__public_longem_waveform_4d.json",
+        "sha256": "0bb485625114c9f0624b94d2ff955a148c7d63e9662d02e69f5f7012a3e17143"
+      },
+      "aliases": [
+        "GW240915_105151"
+      ],
+      "acceptance": {
+        "status": "public_source_verified_candidate",
+        "scope": "Replacement source waveform from the same public release file. Passes the declared checks on all three original-group splits. Recovery is measured against the replacement waveform posterior."
+      }
+    },
+    {
+      "event": "GW241111_111552",
+      "analysis_id": "GW241111_111552__public_longem_waveform_4d",
+      "source_id": "GW241111_111552__public_longem_waveform_4d",
+      "fit": {
+        "path": "fits/GW241111_111552__public_longem_waveform_4d.json",
+        "sha256": "03855aa81b80fc2df9c8cadb1b62b41869167e13c454feb943ac49aa089aa459"
+      },
+      "validation": {
+        "path": "validation/GW241111_111552__public_longem_waveform_4d.json",
+        "sha256": "ad3de88e932d34304bf2948f810c8b38c2c18ee2ebf67430d03bed91cdceefbc"
+      },
+      "aliases": [
+        "GW241111_111552"
+      ],
+      "acceptance": {
+        "status": "public_source_verified_candidate",
+        "scope": "Replacement source waveform from the same public release file. Passes the declared checks on all three original-group splits. Recovery is measured against the replacement waveform posterior."
+      }
+    },
+    {
+      "event": "GW240920_073424",
+      "analysis_id": "GW240920_073424__public_longem_waveform_4d",
+      "source_id": "GW240920_073424__public_longem_waveform_4d",
+      "fit": {
+        "path": "fits/GW240920_073424__public_longem_waveform_4d.json",
+        "sha256": "46108ac0781768607fa7c4398d55512a740a23aa3d9029e5b584ce0194ba1989"
+      },
+      "validation": {
+        "path": "validation/GW240920_073424__public_longem_waveform_4d.json",
+        "sha256": "d0a957f49ba50a8e3c1ce82cf60e582809485acfd977c01005d52a23bdf27c8a"
+      },
+      "aliases": [
+        "GW240920_073424"
+      ],
+      "acceptance": {
+        "status": "public_source_verified_candidate",
+        "scope": "Replacement source waveform from the same public release file. Passes the declared checks on all three original-group splits. Recovery is measured against the replacement waveform posterior."
+      }
+    }
+  ],
+  "unresolved": []
+}

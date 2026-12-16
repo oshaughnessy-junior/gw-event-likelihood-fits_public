@@ -1,0 +1,80 @@
+{
+  "schema": "nal-collection-v1",
+  "collection_id": "quasicircular/20261130-gwtc41-native-geometric4-v1",
+  "family": "quasicircular",
+  "coordinates": [
+    "mc_source",
+    "eta",
+    "s1x",
+    "s1y",
+    "s1z",
+    "s2x",
+    "s2y",
+    "s2z",
+    "redshift"
+  ],
+  "likelihood_backend": "native_geometric4_archive",
+  "source_revision": "RIFT_roboto_paper:f2dbc55994cd7a64924906223685e74d3551874f",
+  "selection_policy": "First two checked GWTC-4.1 native source-chart fits",
+  "requested_events": [
+    "GW230911_195324",
+    "GW231226_101520"
+  ],
+  "entries": [
+    {
+      "event": "GW230911_195324",
+      "analysis_id": "GW230911_195324__gwtc41_native_geometric4",
+      "source_id": "GW230911_195324__gwtc41_native_geometric4",
+      "fit": {
+        "path": "fits/GW230911_195324.json",
+        "sha256": "95563c77cdd546fdb875e0a7557047db5778f328a51acc0f6416b8fb99f0233c"
+      },
+      "validation": {
+        "path": "validation/GW230911_195324.json",
+        "sha256": "9f25d75f50d3db041b6112cb9b3adc0070c4125c70268542e33aa056fe140a2f"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      }
+    },
+    {
+      "event": "GW231226_101520",
+      "analysis_id": "GW231226_101520__gwtc41_native_geometric4",
+      "source_id": "GW231226_101520__gwtc41_native_geometric4",
+      "fit": {
+        "path": "fits/GW231226_101520.json",
+        "sha256": "3bb5bd801877d93adc84631bedbb2cc263c69ee25d383a6306df583f423cfee0"
+      },
+      "validation": {
+        "path": "validation/GW231226_101520.json",
+        "sha256": "2b14cbe050422bec259a6060d95d54cf9c3465a0ab91c663e3a977624da606a5"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      }
+    }
+  ],
+  "unresolved": [],
+  "source_manifest": {
+    "path": "sources.json",
+    "sha256": "04fce157080e590738c6303f8f376796e3aa93c72b9d1a8e7f28369dd565e6de"
+  },
+  "runtime": {
+    "modules": {
+      "geometric_density": "6aeb230f6ca9817de5fd0834caa62cca3ae70ea6285fbd3efed07b578cf12de6",
+      "geometric_density_v4": "656cf95c91b0214c9544411ab0928b1bd1dc0983ba7058f45f16cbe08d8a7430",
+      "native": "3dbce4e8ea7e34e33f43df0a6cc3e6f2a03ece41c3887e010d3d3ecb9ffc62bf",
+      "precessing_recovery": "caccfc62c616c2380234af39eba633822befb1d5938b6f554aad772ad2513814",
+      "rf_density": "788c5adf6195858a8261f973c0ae3f38809bfa5389536b4989926d93f4059624",
+      "rf_transverse_spin": "65f2f15f0130cdc8c16608f38e12048ccd9da78f2d21148582f3313426fa53f8"
+    },
+    "dependencies": [
+      "numpy",
+      "scipy",
+      "astropy",
+      "scikit-learn"
+    ]
+  }
+}

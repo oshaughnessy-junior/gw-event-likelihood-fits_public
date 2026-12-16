@@ -1,0 +1,2674 @@
+{
+  "schema": "nal-sources-v1",
+  "analyses": [
+    {
+      "analysis_id": "GW191222_033537__20261201-population-native-fixed-historical-o3-2-8115310-v1",
+      "event": "GW191222_033537",
+      "authority": "NRSurCat-1 authors",
+      "release": {
+        "id": "NRSurCat-1",
+        "version": "record:8115310",
+        "review_status": "NRSurCat-1 public reanalysis",
+        "evidence": "https://zenodo.org/records/8115310"
+      },
+      "analysis_label": "Bilby:NRSur7dq4",
+      "waveform": {
+        "name": "NRSur7dq4",
+        "version": null
+      },
+      "files": [
+        {
+          "host": "zenodo.org",
+          "path": "https://zenodo.org/api/records/8115310/files/GW191222_033537_NRSur7dq4.h5/content",
+          "sha256": "7c3a27bed138c292b813e384b405b5c9d4ab6dc6879cd6e0a773d6bcee104ff9",
+          "role": "native_joint_posterior"
+        }
+      ],
+      "priors": {
+        "description": "Native PE conditional calibration, sky, orientation, time, phase and tides; full redshift and all six reference-frequency spins retained",
+        "measure": "dMc_source dEta d3Chi_1 d3Chi_2 dz",
+        "metadata_source": "NRSurCat-1 HDF5 Bilby:NRSur7dq4",
+        "native_bounds": {
+          "a1max": 0.99,
+          "a2max": 0.99,
+          "amax": 0.99,
+          "mc_det_min": 12.0,
+          "mc_det_max": 400.0,
+          "q_min": 0.167,
+          "q_max": 1.0,
+          "m1_det_min": 0,
+          "m1_det_max": null,
+          "m2_det_min": 0,
+          "m2_det_max": null,
+          "z_min": 0.02227011352908153,
+          "z_max": 1.3689933730127648,
+          "mc_min": 5.065442620778214,
+          "mc_max": 391.28601600130884,
+          "spin_caps": [
+            0.99,
+            0.99
+          ],
+          "distance": {
+            "dl_min": 100.0,
+            "dl_max": 10000.0,
+            "kind": "source_time",
+            "proof": "UniformSourceFrame(minimum=100.0, maximum=10000.0, cosmology=FlatLambdaCDM(H0=67.7 km / (Mpc s), Om0=0.307, Tcmb0=2.725 K, Neff=3.05, m_nu=[0.   0.   0.06] eV, Ob0=0.0486), name='luminosity_distance', latex_label='$d_L$', unit=Unit(\"Mpc\"), boundary=None)",
+            "coordinate_cosmology": "FlatLambdaCDM67.9/.3065/Tcmb0"
+          }
+        },
+        "native_bound_proof": {
+          "defaulted_engine_fields": [],
+          "projected_support_rows_inside": 180835,
+          "rows": 180835,
+          "status": "consistent_recorded_support"
+        }
+      },
+      "settings": {
+        "spin_frequency_hz": 20.0,
+        "spin_frame": "orbital L frame at reference frequency",
+        "coordinate_cosmology": "FlatLambdaCDM H0=67.9 km/s/Mpc, Om0=0.3065, Tcmb0=0",
+        "released_configuration": {
+          "config_file/config/bilby_zero_likelihood_mode": [
+            "False"
+          ],
+          "config_file/config/check_point_deltaT": [
+            "3600"
+          ],
+          "config_file/config/clean": [
+            "False"
+          ],
+          "config_file/config/data_dump": [
+            "NRSur7dq4_run/data/GW191222_033537_NRSur7dq4_data_dump.pickle"
+          ],
+          "config_file/config/dlogz": [
+            "0.1"
+          ],
+          "config_file/config/do_not_save_bounds_in_resume": [
+            "False"
+          ],
+          "config_file/config/dynesty_bound": [
+            "multi"
+          ],
+          "config_file/config/dynesty_sample": [
+            "rwalk"
+          ],
+          "config_file/config/enlarge": [
+            "1.5"
+          ],
+          "config_file/config/facc": [
+            "0.5"
+          ],
+          "config_file/config/fast_mpi": [
+            "False"
+          ],
+          "config_file/config/label": [
+            "GW191222_033537_NRSur7dq4_0"
+          ],
+          "config_file/config/max_its": [
+            "10000000000"
+          ],
+          "config_file/config/max_run_time": [
+            "10000000000.0"
+          ],
+          "config_file/config/maxmcmc": [
+            "5000"
+          ],
+          "config_file/config/min_eff": [
+            "10"
+          ],
+          "config_file/config/mpi_timing": [
+            "False"
+          ],
+          "config_file/config/mpi_timing_interval": [
+            "0"
+          ],
+          "config_file/config/n_check_point": [
+            "100"
+          ],
+          "config_file/config/n_effective": [
+            "inf"
+          ],
+          "config_file/config/nact": [
+            "50"
+          ],
+          "config_file/config/nestcheck": [
+            "False"
+          ],
+          "config_file/config/nlive": [
+            "2000"
+          ],
+          "config_file/config/no_plot": [
+            "False"
+          ],
+          "config_file/config/outdir": [
+            "/anvil/projects/x-phy990007n/tousif/NRSurCatalog/runs/GW191222_033537/NRSur7dq4_run/result"
+          ],
+          "config_file/config/rotate_checkpoints": [
+            "False"
+          ],
+          "config_file/config/sampler": [
+            "parallel_bilby"
+          ],
+          "config_file/config/sampling_seed": [
+            "662598"
+          ],
+          "config_file/config/vol_check": [
+            "8"
+          ],
+          "config_file/config/vol_dec": [
+            "0.5"
+          ],
+          "config_file/config/walks": [
+            "100"
+          ],
+          "meta_data/meta_data/IFOs": [
+            "H1 L1"
+          ],
+          "meta_data/meta_data/approximant": [
+            "NRSur7dq4"
+          ],
+          "meta_data/meta_data/calibration_marginalization": [
+            "False"
+          ],
+          "meta_data/meta_data/cosmology": [
+            "Planck15"
+          ],
+          "meta_data/meta_data/delta_f": [
+            0.00390625
+          ],
+          "meta_data/meta_data/distance_marginalization": [
+            "True"
+          ],
+          "meta_data/meta_data/duration": [
+            8.0
+          ],
+          "meta_data/meta_data/f_final": [
+            1024.0
+          ],
+          "meta_data/meta_data/f_low": [
+            20.0
+          ],
+          "meta_data/meta_data/f_ref": [
+            20.0
+          ],
+          "meta_data/meta_data/final_mass_NR_fits": [
+            "function bbh_final_mass_non_precessing_UIB2016 at 0x7f1d53ef2b00",
+            "function bbh_final_mass_non_precessing_Healyetal at 0x7f1d53ee04d0"
+          ],
+          "meta_data/meta_data/final_spin_NR_fits": [
+            "function bbh_final_spin_precessing_projected_UIB2016 at 0x7f1d53ef63b0",
+            "function bbh_final_spin_precessing_projected_Healyetal at 0x7f1d53ef6200",
+            "function bbh_final_spin_precessing_HBR2016 at 0x7f1d53ef6560"
+          ],
+          "meta_data/meta_data/frequency_domain_source_model": [
+            "bilby.gw.sourcelal_binary_black_hole"
+          ],
+          "meta_data/meta_data/lal_version": [
+            "lal_version=7.1.7.1, lal_git_version=Branch: NRSur_tm100;Tag: None;Id: 0f868a6663fe910c0e2fd4663c6a222b559ac15b;;Builder: Unknown User <>;Repository status: CLEAN: All modifications committed"
+          ],
+          "meta_data/meta_data/lalsimulation_version": [
+            "lalsimulation_version=3.1.2.1, lalsimulation_git_version=Branch: NRSur_tm100;Tag: None;Id: 0f868a6663fe910c0e2fd4663c6a222b559ac15b;;Builder: Unknown User <>;Repository status: CLEAN: All modifications committed"
+          ],
+          "meta_data/meta_data/parameter_conversion": [
+            "bilby.gw.conversionconvert_to_lal_binary_black_hole_parameters"
+          ],
+          "meta_data/meta_data/peak_luminosity_NR_fits": [
+            "function bbh_peak_luminosity_non_precessing_UIB2016 at 0x7f1d53ef65f0",
+            "function bbh_peak_luminosity_non_precessing_Healyetal at 0x7f1d53ef6680"
+          ],
+          "meta_data/meta_data/phase_marginalization": [
+            "False"
+          ],
+          "meta_data/meta_data/reference_frame": [
+            "H1L1"
+          ],
+          "meta_data/meta_data/sampling_frequency": [
+            1024.0
+          ],
+          "meta_data/meta_data/start_time": [
+            1261020949.1235962
+          ],
+          "meta_data/meta_data/time_marginalization": [
+            "False"
+          ],
+          "meta_data/meta_data/time_reference": [
+            "geocent"
+          ],
+          "meta_data/meta_data/waveform_generator_class": [
+            "bilby.gw.waveform_generatorWaveformGenerator"
+          ],
+          "meta_data/other/bilby_pipe_version": [
+            "1.0.6: (CLEAN) e9f88c2 2022-04-25 07:38:56 +0000"
+          ],
+          "meta_data/other/bilby_version": [
+            "1.1.5: release"
+          ],
+          "meta_data/other/command_line_args/bilby_zero_likelihood_mode": [
+            "False"
+          ],
+          "meta_data/other/command_line_args/check_point_deltaT": [
+            "3600"
+          ],
+          "meta_data/other/command_line_args/clean": [
+            "False"
+          ],
+          "meta_data/other/command_line_args/data_dump": [
+            "NRSur7dq4_run/data/GW191222_033537_NRSur7dq4_data_dump.pickle"
+          ],
+          "meta_data/other/command_line_args/dlogz": [
+            "0.1"
+          ],
+          "meta_data/other/command_line_args/do_not_save_bounds_in_resume": [
+            "False"
+          ],
+          "meta_data/other/command_line_args/dynesty_bound": [
+            "multi"
+          ],
+          "meta_data/other/command_line_args/dynesty_sample": [
+            "rwalk"
+          ],
+          "meta_data/other/command_line_args/enlarge": [
+            "1.5"
+          ],
+          "meta_data/other/command_line_args/facc": [
+            "0.5"
+          ],
+          "meta_data/other/command_line_args/fast_mpi": [
+            "False"
+          ],
+          "meta_data/other/command_line_args/label": [
+            "GW191222_033537_NRSur7dq4_0"
+          ],
+          "meta_data/other/command_line_args/max_its": [
+            "10000000000"
+          ],
+          "meta_data/other/command_line_args/max_run_time": [
+            "10000000000.0"
+          ],
+          "meta_data/other/command_line_args/maxmcmc": [
+            "5000"
+          ],
+          "meta_data/other/command_line_args/min_eff": [
+            "10"
+          ],
+          "meta_data/other/command_line_args/mpi_timing": [
+            "False"
+          ],
+          "meta_data/other/command_line_args/mpi_timing_interval": [
+            "0"
+          ],
+          "meta_data/other/command_line_args/n_check_point": [
+            "100"
+          ],
+          "meta_data/other/command_line_args/n_effective": [
+            "inf"
+          ],
+          "meta_data/other/command_line_args/nact": [
+            "50"
+          ],
+          "meta_data/other/command_line_args/nestcheck": [
+            "False"
+          ],
+          "meta_data/other/command_line_args/nlive": [
+            "2000"
+          ],
+          "meta_data/other/command_line_args/no_plot": [
+            "False"
+          ],
+          "meta_data/other/command_line_args/outdir": [
+            "/anvil/projects/x-phy990007n/tousif/NRSurCatalog/runs/GW191222_033537/NRSur7dq4_run/result"
+          ],
+          "meta_data/other/command_line_args/rotate_checkpoints": [
+            "False"
+          ],
+          "meta_data/other/command_line_args/sampler": [
+            "parallel_bilby"
+          ],
+          "meta_data/other/command_line_args/sampling_seed": [
+            "662598"
+          ],
+          "meta_data/other/command_line_args/vol_check": [
+            "8"
+          ],
+          "meta_data/other/command_line_args/vol_dec": [
+            "0.5"
+          ],
+          "meta_data/other/command_line_args/walks": [
+            "100"
+          ],
+          "meta_data/other/config_file/Tmax": [
+            10000
+          ],
+          "meta_data/other/config_file/adapt": [
+            false
+          ],
+          "meta_data/other/config_file/allow_tape": [
+            true
+          ],
+          "meta_data/other/config_file/analysis_executable": [
+            "None"
+          ],
+          "meta_data/other/config_file/analysis_executable_parser": [
+            "None"
+          ],
+          "meta_data/other/config_file/autocorr_c": [
+            5.0
+          ],
+          "meta_data/other/config_file/autocorr_tol": [
+            50.0
+          ],
+          "meta_data/other/config_file/bilby_zero_likelihood_mode": [
+            false
+          ],
+          "meta_data/other/config_file/burn_in_nact": [
+            50.0
+          ],
+          "meta_data/other/config_file/calibration_model": [
+            "CubicSpline"
+          ],
+          "meta_data/other/config_file/calibration_prior_boundary": [
+            "reflective"
+          ],
+          "meta_data/other/config_file/catch_waveform_errors": [
+            true
+          ],
+          "meta_data/other/config_file/check_point_deltaT": [
+            3600
+          ],
+          "meta_data/other/config_file/clean": [
+            false
+          ],
+          "meta_data/other/config_file/coherence_test": [
+            false
+          ],
+          "meta_data/other/config_file/conda_env": [
+            "None"
+          ],
+          "meta_data/other/config_file/condor_job_priority": [
+            0
+          ],
+          "meta_data/other/config_file/conversion_function": [
+            "None"
+          ],
+          "meta_data/other/config_file/create_summary": [
+            true
+          ],
+          "meta_data/other/config_file/data_dict": [
+            "{H1:/anvil/projects/x-phy990007n/vvarma/Work/Projects/Current/NRSurCatalog/runs/GWTC/Data/GW191222_033537/H1_data.gwf, L1:/anvil/projects/x-phy990007n/vvarma/Work/Projects/Current/NRSurCatalog/runs/GWTC/Data/GW191222_033537/L1_data.gwf}"
+          ],
+          "meta_data/other/config_file/data_dump_file": [
+            "None"
+          ],
+          "meta_data/other/config_file/data_format": [
+            "None"
+          ],
+          "meta_data/other/config_file/default_prior": [
+            "BBHPriorDict"
+          ],
+          "meta_data/other/config_file/deltaT": [
+            0.2
+          ],
+          "meta_data/other/config_file/desired_sites": [
+            "None"
+          ],
+          "meta_data/other/config_file/detectors": [
+            "H1",
+            "L1"
+          ],
+          "meta_data/other/config_file/distance_marginalization": [
+            true
+          ],
+          "meta_data/other/config_file/distance_marginalization_lookup_table": [
+            "None"
+          ],
+          "meta_data/other/config_file/dlogz": [
+            0.1
+          ],
+          "meta_data/other/config_file/do_not_save_bounds_in_resume": [
+            false
+          ],
+          "meta_data/other/config_file/duration": [
+            8.0
+          ],
+          "meta_data/other/config_file/dynesty_bound": [
+            "multi"
+          ],
+          "meta_data/other/config_file/dynesty_sample": [
+            "rwalk"
+          ],
+          "meta_data/other/config_file/enforce_signal_duration": [
+            false
+          ],
+          "meta_data/other/config_file/enlarge": [
+            1.5
+          ],
+          "meta_data/other/config_file/existing_dir": [
+            "None"
+          ],
+          "meta_data/other/config_file/extra_likelihood_kwargs": [
+            "None"
+          ],
+          "meta_data/other/config_file/extra_lines": [
+            "job-name=GW191222_033537 mail-user=tislam@umassd.edu mail-type=END"
+          ],
+          "meta_data/other/config_file/facc": [
+            0.5
+          ],
+          "meta_data/other/config_file/fast_mpi": [
+            false
+          ],
+          "meta_data/other/config_file/final_result": [
+            true
+          ],
+          "meta_data/other/config_file/final_result_nsamples": [
+            20000
+          ],
+          "meta_data/other/config_file/frac_threshold": [
+            0.01
+          ],
+          "meta_data/other/config_file/frequency_domain_source_model": [
+            "lal_binary_black_hole"
+          ],
+          "meta_data/other/config_file/gaussian_noise": [
+            false
+          ],
+          "meta_data/other/config_file/generation_function": [
+            "None"
+          ],
+          "meta_data/other/config_file/generation_seed": [
+            "None"
+          ],
+          "meta_data/other/config_file/gps_file": [
+            "None"
+          ],
+          "meta_data/other/config_file/gps_tuple": [
+            "None"
+          ],
+          "meta_data/other/config_file/idx": [
+            0
+          ],
+          "meta_data/other/config_file/ignore_gwpy_data_quality_check": [
+            true
+          ],
+          "meta_data/other/config_file/ini": [
+            "GW191222_033537_config.ini"
+          ],
+          "meta_data/other/config_file/injection": [
+            false
+          ],
+          "meta_data/other/config_file/injection_dict": [
+            "None"
+          ],
+          "meta_data/other/config_file/injection_file": [
+            "None"
+          ],
+          "meta_data/other/config_file/injection_numbers": [
+            "None"
+          ],
+          "meta_data/other/config_file/injection_waveform_approximant": [
+            "None"
+          ],
+          "meta_data/other/config_file/injection_waveform_arguments": [
+            "None"
+          ],
+          "meta_data/other/config_file/jitter_time": [
+            true
+          ],
+          "meta_data/other/config_file/label": [
+            "GW191222_033537_NRSur7dq4"
+          ],
+          "meta_data/other/config_file/likelihood_type": [
+            "GravitationalWaveTransient"
+          ],
+          "meta_data/other/config_file/local": [
+            false
+          ],
+          "meta_data/other/config_file/local_generation": [
+            false
+          ],
+          "meta_data/other/config_file/local_plot": [
+            false
+          ],
+          "meta_data/other/config_file/log_directory": [
+            "None"
+          ],
+          "meta_data/other/config_file/max_iterations": [
+            100000
+          ],
+          "meta_data/other/config_file/max_its": [
+            10000000000
+          ],
+          "meta_data/other/config_file/max_run_time": [
+            10000000000.0
+          ],
+          "meta_data/other/config_file/maximum_frequency": [
+            "448.000000"
+          ],
+          "meta_data/other/config_file/maxmcmc": [
+            5000
+          ],
+          "meta_data/other/config_file/mem_per_cpu": [
+            "None"
+          ],
+          "meta_data/other/config_file/min_eff": [
+            10
+          ],
+          "meta_data/other/config_file/min_tau": [
+            30
+          ],
+          "meta_data/other/config_file/minimum_frequency": [
+            "{H1:20.000000, L1:20.000000, waveform: 0}"
+          ],
+          "meta_data/other/config_file/mode_array": [
+            "None"
+          ],
+          "meta_data/other/config_file/mpi_timing": [
+            false
+          ],
+          "meta_data/other/config_file/mpi_timing_interval": [
+            0
+          ],
+          "meta_data/other/config_file/n_check_point": [
+            100
+          ],
+          "meta_data/other/config_file/n_effective": [
+            null
+          ],
+          "meta_data/other/config_file/n_parallel": [
+            4
+          ],
+          "meta_data/other/config_file/n_simulation": [
+            0
+          ],
+          "meta_data/other/config_file/nact": [
+            50
+          ],
+          "meta_data/other/config_file/ncheck": [
+            500
+          ],
+          "meta_data/other/config_file/nestcheck": [
+            false
+          ],
+          "meta_data/other/config_file/nfrac": [
+            5
+          ],
+          "meta_data/other/config_file/nlive": [
+            2000
+          ],
+          "meta_data/other/config_file/no_plot": [
+            false
+          ],
+          "meta_data/other/config_file/nodes": [
+            1
+          ],
+          "meta_data/other/config_file/notification": [
+            "Never"
+          ],
+          "meta_data/other/config_file/nsamples": [
+            10000
+          ],
+          "meta_data/other/config_file/ntasks_per_node": [
+            128
+          ],
+          "meta_data/other/config_file/ntemps": [
+            20
+          ],
+          "meta_data/other/config_file/numerical_relativity_file": [
+            "None"
+          ],
+          "meta_data/other/config_file/nwalkers": [
+            100
+          ],
+          "meta_data/other/config_file/online_pe": [
+            false
+          ],
+          "meta_data/other/config_file/osg": [
+            false
+          ],
+          "meta_data/other/config_file/outdir": [
+            "NRSur7dq4_run"
+          ],
+          "meta_data/other/config_file/overwrite_outdir": [
+            false
+          ],
+          "meta_data/other/config_file/periodic_restart_time": [
+            28800
+          ],
+          "meta_data/other/config_file/phase_marginalization": [
+            false
+          ],
+          "meta_data/other/config_file/plot_calibration": [
+            false
+          ],
+          "meta_data/other/config_file/plot_corner": [
+            false
+          ],
+          "meta_data/other/config_file/plot_data": [
+            true
+          ],
+          "meta_data/other/config_file/plot_format": [
+            "png"
+          ],
+          "meta_data/other/config_file/plot_injection": [
+            true
+          ],
+          "meta_data/other/config_file/plot_marginal": [
+            false
+          ],
+          "meta_data/other/config_file/plot_skymap": [
+            false
+          ],
+          "meta_data/other/config_file/plot_spectrogram": [
+            true
+          ],
+          "meta_data/other/config_file/plot_trace": [
+            true
+          ],
+          "meta_data/other/config_file/plot_waveform": [
+            false
+          ],
+          "meta_data/other/config_file/pn_amplitude_order": [
+            0
+          ],
+          "meta_data/other/config_file/pn_phase_order": [
+            -1
+          ],
+          "meta_data/other/config_file/pn_spin_order": [
+            -1
+          ],
+          "meta_data/other/config_file/pn_tidal_order": [
+            -1
+          ],
+          "meta_data/other/config_file/post_trigger_duration": [
+            2.0
+          ],
+          "meta_data/other/config_file/postprocessing_arguments": [
+            "None"
+          ],
+          "meta_data/other/config_file/postprocessing_executable": [
+            "None"
+          ],
+          "meta_data/other/config_file/prior_dict": [
+            "{mass-ratio: bilby.gw.prior.UniformInComponentsMassRatio(name='mass_ratio', minimum= 0.167 , maximum=1), chirp_mass = bilby.gw.prior.UniformInComponentsChirpMass(name='chirp_mass', minimum=12, maximum=400), total_mass = Constraint(name='total_mass', minimum=60, maximum=400), a_1 = Uniform(name='a_1', minimum=0, maximum=0.99), a_2 = Uniform(name='a_2', minimum=0, maximum=0.99), tilt_1 = Sine(name='tilt_1'), tilt_2 = Sine(name='tilt_2'), phi_12 = Uniform(name='phi_12', minimum=0, maximum=2 * np.pi, boundary='periodic'), phi_jl = Uniform(name='phi_jl', minimum=0, maximum=2 * np.pi, boundary='periodic'), dec =  Cosine(name='dec'), ra =  Uniform(name='ra', minimum=0, maximum=2 * np.pi, boundary='periodic'), theta_jn =  Sine(name='theta_jn'), luminosity_distance = bilby.gw.prior.UniformSourceFrame(name='luminosity_distance', minimum=100.0, maximum=10000.0), psi =  Uniform(name='psi', minimum=0, maximum=np.pi, boundary='periodic'), phase =  Uniform(name='phase', minimum=0, maximum=2 * np.pi, boundary='periodic')}"
+          ],
+          "meta_data/other/config_file/prior_file": [
+            "None"
+          ],
+          "meta_data/other/config_file/psd_dict": [
+            "{H1:/anvil/projects/x-phy990007n/vvarma/Work/Projects/Current/NRSurCatalog/runs/GWTC/Data/GW191222_033537/H1_PSD.dat, L1:/anvil/projects/x-phy990007n/vvarma/Work/Projects/Current/NRSurCatalog/runs/GWTC/Data/GW191222_033537/L1_PSD.dat}"
+          ],
+          "meta_data/other/config_file/psd_fractional_overlap": [
+            0.5
+          ],
+          "meta_data/other/config_file/psd_length": [
+            32
+          ],
+          "meta_data/other/config_file/psd_maximum_duration": [
+            1024
+          ],
+          "meta_data/other/config_file/psd_method": [
+            "median"
+          ],
+          "meta_data/other/config_file/psd_start_time": [
+            "None"
+          ],
+          "meta_data/other/config_file/reference_frame": [
+            "H1L1"
+          ],
+          "meta_data/other/config_file/reference_frequency": [
+            20.0
+          ],
+          "meta_data/other/config_file/request_cpus": [
+            1
+          ],
+          "meta_data/other/config_file/request_disk": [
+            1.0
+          ],
+          "meta_data/other/config_file/request_memory": [
+            4.0
+          ],
+          "meta_data/other/config_file/request_memory_generation": [
+            "None"
+          ],
+          "meta_data/other/config_file/resampling_method": [
+            "lal"
+          ],
+          "meta_data/other/config_file/result_format": [
+            "hdf5"
+          ],
+          "meta_data/other/config_file/roq_folder": [
+            "None"
+          ],
+          "meta_data/other/config_file/roq_scale_factor": [
+            1
+          ],
+          "meta_data/other/config_file/roq_weights": [
+            "None"
+          ],
+          "meta_data/other/config_file/rotate_checkpoints": [
+            false
+          ],
+          "meta_data/other/config_file/safety": [
+            1.0
+          ],
+          "meta_data/other/config_file/sampler": [
+            "dynesty"
+          ],
+          "meta_data/other/config_file/sampler_kwargs": [
+            "Default"
+          ],
+          "meta_data/other/config_file/sampling_frequency": [
+            1024.0
+          ],
+          "meta_data/other/config_file/sampling_seed": [
+            "None"
+          ],
+          "meta_data/other/config_file/scheduler": [
+            "condor"
+          ],
+          "meta_data/other/config_file/scheduler_analysis_time": [
+            "7-00:00:00"
+          ],
+          "meta_data/other/config_file/scheduler_args": [
+            "None"
+          ],
+          "meta_data/other/config_file/scheduler_env": [
+            "None"
+          ],
+          "meta_data/other/config_file/scheduler_module": [
+            "None"
+          ],
+          "meta_data/other/config_file/single_postprocessing_arguments": [
+            "None"
+          ],
+          "meta_data/other/config_file/single_postprocessing_executable": [
+            "None"
+          ],
+          "meta_data/other/config_file/slurm_extra_lines": [
+            "partition=wholenode account=phy990002"
+          ],
+          "meta_data/other/config_file/spline_calibration_amplitude_uncertainty_dict": [
+            "None"
+          ],
+          "meta_data/other/config_file/spline_calibration_envelope_dict": [
+            "{H1:/anvil/projects/x-phy990007n/vvarma/Work/Projects/Current/NRSurCatalog/runs/GWTC/Data/GW191222_033537/H1_CalEnv.dat, L1:/anvil/projects/x-phy990007n/vvarma/Work/Projects/Current/NRSurCatalog/runs/GWTC/Data/GW191222_033537/L1_CalEnv.dat}"
+          ],
+          "meta_data/other/config_file/spline_calibration_nodes": [
+            10
+          ],
+          "meta_data/other/config_file/spline_calibration_phase_uncertainty_dict": [
+            "None"
+          ],
+          "meta_data/other/config_file/submit": [
+            true
+          ],
+          "meta_data/other/config_file/summarypages_arguments": [
+            "{'nsamples_for_skymap': 5000, 'multi_process':8}"
+          ],
+          "meta_data/other/config_file/thin_by_nact": [
+            1.0
+          ],
+          "meta_data/other/config_file/time": [
+            "42:00:00"
+          ],
+          "meta_data/other/config_file/time_marginalization": [
+            false
+          ],
+          "meta_data/other/config_file/time_reference": [
+            "geocent"
+          ],
+          "meta_data/other/config_file/timeslide_dict": [
+            "None"
+          ],
+          "meta_data/other/config_file/timeslide_file": [
+            "None"
+          ],
+          "meta_data/other/config_file/transfer_files": [
+            true
+          ],
+          "meta_data/other/config_file/trigger_time": [
+            "1261020955.123615"
+          ],
+          "meta_data/other/config_file/tukey_roll_off": [
+            0.4
+          ],
+          "meta_data/other/config_file/verbose": [
+            false
+          ],
+          "meta_data/other/config_file/vol_check": [
+            8
+          ],
+          "meta_data/other/config_file/vol_dec": [
+            0.5
+          ],
+          "meta_data/other/config_file/walks": [
+            100
+          ],
+          "meta_data/other/config_file/waveform_approximant": [
+            "NRSur7dq4"
+          ],
+          "meta_data/other/config_file/waveform_arguments_dict": [
+            "None"
+          ],
+          "meta_data/other/config_file/waveform_generator": [
+            "bilby.gw.waveform_generator.WaveformGenerator"
+          ],
+          "meta_data/other/config_file/webdir": [
+            "summary"
+          ],
+          "meta_data/other/config_file/weight_file": [
+            "None"
+          ],
+          "meta_data/other/config_file/zero_noise": [
+            false
+          ],
+          "meta_data/other/data_dump": [
+            "NRSur7dq4_run/data/GW191222_033537_NRSur7dq4_data_dump.pickle"
+          ],
+          "meta_data/other/data_dump_file": [
+            "NRSur7dq4_run/data/GW191222_033537_NRSur7dq4_data_dump.pickle"
+          ],
+          "meta_data/other/dynesty_version": [
+            "1.1"
+          ],
+          "meta_data/other/injection_parameters": [
+            "None"
+          ],
+          "meta_data/other/lalsimulation_version": [
+            "3.1.2.1"
+          ],
+          "meta_data/other/likelihood/calibration_marginalization": [
+            false
+          ],
+          "meta_data/other/likelihood/distance_marginalization": [
+            true
+          ],
+          "meta_data/other/likelihood/duration": [
+            8.0
+          ],
+          "meta_data/other/likelihood/frequency_domain_source_model": [
+            "bilby.gw.sourcelal_binary_black_hole"
+          ],
+          "meta_data/other/likelihood/lal_version": [
+            "lal_version=7.1.7.1, lal_git_version=Branch: NRSur_tm100;Tag: None;Id: 0f868a6663fe910c0e2fd4663c6a222b559ac15b;;Builder: Unknown User <>;Repository status: CLEAN: All modifications committed"
+          ],
+          "meta_data/other/likelihood/lalsimulation_version": [
+            "lalsimulation_version=3.1.2.1, lalsimulation_git_version=Branch: NRSur_tm100;Tag: None;Id: 0f868a6663fe910c0e2fd4663c6a222b559ac15b;;Builder: Unknown User <>;Repository status: CLEAN: All modifications committed"
+          ],
+          "meta_data/other/likelihood/parameter_conversion": [
+            "bilby.gw.conversionconvert_to_lal_binary_black_hole_parameters"
+          ],
+          "meta_data/other/likelihood/phase_marginalization": [
+            false
+          ],
+          "meta_data/other/likelihood/reference_frame": [
+            "H1L1"
+          ],
+          "meta_data/other/likelihood/sampling_frequency": [
+            1024.0
+          ],
+          "meta_data/other/likelihood/start_time": [
+            1261020949.1235962
+          ],
+          "meta_data/other/likelihood/time_marginalization": [
+            false
+          ],
+          "meta_data/other/likelihood/time_reference": [
+            "geocent"
+          ],
+          "meta_data/other/likelihood/waveform_arguments/catch_waveform_errors": [
+            true
+          ],
+          "meta_data/other/likelihood/waveform_arguments/maximum_frequency": [
+            448.0
+          ],
+          "meta_data/other/likelihood/waveform_arguments/minimum_frequency": [
+            0.0
+          ],
+          "meta_data/other/likelihood/waveform_arguments/mode_array": [
+            "None"
+          ],
+          "meta_data/other/likelihood/waveform_arguments/pn_amplitude_order": [
+            0
+          ],
+          "meta_data/other/likelihood/waveform_arguments/pn_phase_order": [
+            -1
+          ],
+          "meta_data/other/likelihood/waveform_arguments/pn_spin_order": [
+            -1
+          ],
+          "meta_data/other/likelihood/waveform_arguments/pn_tidal_order": [
+            -1
+          ],
+          "meta_data/other/likelihood/waveform_arguments/reference_frequency": [
+            20.0
+          ],
+          "meta_data/other/likelihood/waveform_arguments/waveform_approximant": [
+            "NRSur7dq4"
+          ],
+          "meta_data/other/likelihood/waveform_generator_class": [
+            "bilby.gw.waveform_generatorWaveformGenerator"
+          ],
+          "meta_data/other/parallel_bilby_version": [
+            "1.0.1: (('CLEAN',)) 4a97e3b 2021-05-24 05:00:09 +0000"
+          ],
+          "meta_data/other/preferred": [
+            "True"
+          ],
+          "meta_data/other/run_sampler_kwargs/dlogz": [
+            0.1
+          ],
+          "meta_data/other/run_sampler_kwargs/n_effective": [
+            null
+          ],
+          "meta_data/other/run_sampler_kwargs/save_bounds": [
+            true
+          ],
+          "meta_data/other/sampler_kwargs/bound": [
+            "multi"
+          ],
+          "meta_data/other/sampler_kwargs/enlarge": [
+            1.5
+          ],
+          "meta_data/other/sampler_kwargs/facc": [
+            0.5
+          ],
+          "meta_data/other/sampler_kwargs/first_update/min_eff": [
+            10
+          ],
+          "meta_data/other/sampler_kwargs/first_update/min_ncall": [
+            4000
+          ],
+          "meta_data/other/sampler_kwargs/maxmcmc": [
+            5000
+          ],
+          "meta_data/other/sampler_kwargs/nact": [
+            50
+          ],
+          "meta_data/other/sampler_kwargs/nlive": [
+            2000
+          ],
+          "meta_data/other/sampler_kwargs/sample": [
+            "rwalk"
+          ],
+          "meta_data/other/sampler_kwargs/save_bounds": [
+            false
+          ],
+          "meta_data/other/sampler_kwargs/vol_check": [
+            8
+          ],
+          "meta_data/other/sampler_kwargs/vol_dec": [
+            0.5
+          ],
+          "meta_data/other/sampler_kwargs/walks": [
+            100
+          ],
+          "meta_data/other/unknown_command_line_args": [],
+          "meta_data/sampler/ln_bayes_factor": [
+            57.94
+          ],
+          "meta_data/sampler/ln_evidence": [
+            -6845.79
+          ],
+          "meta_data/sampler/ln_evidence_error": [
+            0.13
+          ],
+          "meta_data/sampler/ln_noise_evidence": [
+            -6903.72
+          ],
+          "meta_data/sampler/nsamples": [
+            180835
+          ],
+          "meta_data/sampler/pe_algorithm": [
+            "bilby"
+          ],
+          "priors/analytic/a_1": [
+            "Uniform(minimum=0, maximum=0.99, name='a_1', latex_label='$a_1$', unit=None, boundary=None)"
+          ],
+          "priors/analytic/a_2": [
+            "Uniform(minimum=0, maximum=0.99, name='a_2', latex_label='$a_2$', unit=None, boundary=None)"
+          ],
+          "priors/analytic/azimuth": [
+            "Uniform(minimum=0, maximum=6.283185307179586, name=None, latex_label='$\\\\epsilon$', unit=None, boundary='periodic')"
+          ],
+          "priors/analytic/chirp_mass": [
+            "UniformInComponentsChirpMass(minimum=12, maximum=400, name='chirp_mass', latex_label='$\\\\mathcal{M}$', unit=None, boundary=None)"
+          ],
+          "priors/analytic/geocent_time": [
+            "Uniform(minimum=1261020955.0236151, maximum=1261020955.223615, name='geocent_time', latex_label='$t_c$', unit='$s$', boundary=None)"
+          ],
+          "priors/analytic/luminosity_distance": [
+            "UniformSourceFrame(minimum=100.0, maximum=10000.0, cosmology=FlatLambdaCDM(H0=67.7 km / (Mpc s), Om0=0.307, Tcmb0=2.725 K, Neff=3.05, m_nu=[0.   0.   0.06] eV, Ob0=0.0486), name='luminosity_distance', latex_label='$d_L$', unit=Unit(\"Mpc\"), boundary=None)"
+          ],
+          "priors/analytic/mass_ratio": [
+            "UniformInComponentsMassRatio(minimum=0.167, maximum=1, name='mass_ratio', latex_label='$q$', unit=None, boundary=None)"
+          ],
+          "priors/analytic/phase": [
+            "Uniform(minimum=0, maximum=6.283185307179586, name='phase', latex_label='$\\\\phi$', unit=None, boundary='periodic')"
+          ],
+          "priors/analytic/phi_12": [
+            "Uniform(minimum=0, maximum=6.283185307179586, name='phi_12', latex_label='$\\\\Delta\\\\phi$', unit=None, boundary='periodic')"
+          ],
+          "priors/analytic/phi_jl": [
+            "Uniform(minimum=0, maximum=6.283185307179586, name='phi_jl', latex_label='$\\\\phi_{JL}$', unit=None, boundary='periodic')"
+          ],
+          "priors/analytic/psi": [
+            "Uniform(minimum=0, maximum=3.141592653589793, name='psi', latex_label='$\\\\psi$', unit=None, boundary='periodic')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_0": [
+            "Gaussian(mu=0.009809877062658012, sigma=0.02853542436858136, name='recalib_H1_amplitude_0', latex_label='$A^H1_0$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_1": [
+            "Gaussian(mu=0.00853336833270591, sigma=0.018955204226922893, name='recalib_H1_amplitude_1', latex_label='$A^H1_1$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_2": [
+            "Gaussian(mu=-0.00154708049377285, sigma=0.01939875197401774, name='recalib_H1_amplitude_2', latex_label='$A^H1_2$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_3": [
+            "Gaussian(mu=-0.01280318441193993, sigma=0.024945646151755922, name='recalib_H1_amplitude_3', latex_label='$A^H1_3$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_4": [
+            "Gaussian(mu=-0.008265524513424511, sigma=0.014353952010567885, name='recalib_H1_amplitude_4', latex_label='$A^H1_4$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_5": [
+            "Gaussian(mu=0.0019703206380055067, sigma=0.010207647246329868, name='recalib_H1_amplitude_5', latex_label='$A^H1_5$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_6": [
+            "Gaussian(mu=0.0023395758925341546, sigma=0.018171944176580364, name='recalib_H1_amplitude_6', latex_label='$A^H1_6$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_7": [
+            "Gaussian(mu=-0.0010847164277478184, sigma=0.013256570267402314, name='recalib_H1_amplitude_7', latex_label='$A^H1_7$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_8": [
+            "Gaussian(mu=-0.0020484107050667273, sigma=0.008502765323564462, name='recalib_H1_amplitude_8', latex_label='$A^H1_8$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_9": [
+            "Gaussian(mu=-0.0020960789470970687, sigma=0.007937765798546104, name='recalib_H1_amplitude_9', latex_label='$A^H1_9$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_frequency_0": [
+            "DeltaFunction(peak=19.999999999999996, name='recalib_H1_frequency_0', latex_label='$f^H1_0$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_frequency_1": [
+            "DeltaFunction(peak=28.252543564061956, name='recalib_H1_frequency_1', latex_label='$f^H1_1$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_frequency_2": [
+            "DeltaFunction(peak=39.91031089196092, name='recalib_H1_frequency_2', latex_label='$f^H1_2$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_frequency_3": [
+            "DeltaFunction(peak=56.37838985651909, name='recalib_H1_frequency_3', latex_label='$f^H1_3$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_frequency_4": [
+            "DeltaFunction(peak=79.64164577464877, name='recalib_H1_frequency_4', latex_label='$f^H1_4$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_frequency_5": [
+            "DeltaFunction(peak=112.50395333809281, name='recalib_H1_frequency_5', latex_label='$f^H1_5$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_frequency_6": [
+            "DeltaFunction(peak=158.92614214068283, name='recalib_H1_frequency_6', latex_label='$f^H1_6$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_frequency_7": [
+            "DeltaFunction(peak=224.50338771489734, name='recalib_H1_frequency_7', latex_label='$f^H1_7$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_frequency_8": [
+            "DeltaFunction(peak=317.13958708473166, name='recalib_H1_frequency_8', latex_label='$f^H1_8$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_frequency_9": [
+            "DeltaFunction(peak=447.9999999999999, name='recalib_H1_frequency_9', latex_label='$f^H1_9$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_phase_0": [
+            "Gaussian(mu=-0.015088000022793816, sigma=0.015155480237090388, name='recalib_H1_phase_0', latex_label='$\\\\phi^H1_0$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_phase_1": [
+            "Gaussian(mu=0.0032027767333546895, sigma=0.020394552623670285, name='recalib_H1_phase_1', latex_label='$\\\\phi^H1_1$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_phase_2": [
+            "Gaussian(mu=0.012934835538775709, sigma=0.022904588552943805, name='recalib_H1_phase_2', latex_label='$\\\\phi^H1_2$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_phase_3": [
+            "Gaussian(mu=0.005599360741537764, sigma=0.017237011452743624, name='recalib_H1_phase_3', latex_label='$\\\\phi^H1_3$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_phase_4": [
+            "Gaussian(mu=-0.004057252413355426, sigma=0.02051318879315798, name='recalib_H1_phase_4', latex_label='$\\\\phi^H1_4$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_phase_5": [
+            "Gaussian(mu=-0.007347323236253642, sigma=0.021525363351502076, name='recalib_H1_phase_5', latex_label='$\\\\phi^H1_5$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_phase_6": [
+            "Gaussian(mu=0.00013142021294482848, sigma=0.010247784267613778, name='recalib_H1_phase_6', latex_label='$\\\\phi^H1_6$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_phase_7": [
+            "Gaussian(mu=-3.633923218685552e-05, sigma=0.006988419553950195, name='recalib_H1_phase_7', latex_label='$\\\\phi^H1_7$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_phase_8": [
+            "Gaussian(mu=-0.0006058987639761032, sigma=0.005899009007645699, name='recalib_H1_phase_8', latex_label='$\\\\phi^H1_8$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_phase_9": [
+            "Gaussian(mu=0.002617247109279418, sigma=0.0075326161657728085, name='recalib_H1_phase_9', latex_label='$\\\\phi^H1_9$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_0": [
+            "Gaussian(mu=0.0047935388537814205, sigma=0.042180979516621246, name='recalib_L1_amplitude_0', latex_label='$A^L1_0$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_1": [
+            "Gaussian(mu=0.0054342182191489926, sigma=0.05535492506020011, name='recalib_L1_amplitude_1', latex_label='$A^L1_1$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_2": [
+            "Gaussian(mu=-0.011846974622511683, sigma=0.05947538731800682, name='recalib_L1_amplitude_2', latex_label='$A^L1_2$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_3": [
+            "Gaussian(mu=-0.004144042374538878, sigma=0.052262824845503084, name='recalib_L1_amplitude_3', latex_label='$A^L1_3$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_4": [
+            "Gaussian(mu=0.0008150698335119647, sigma=0.016371891526315366, name='recalib_L1_amplitude_4', latex_label='$A^L1_4$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_5": [
+            "Gaussian(mu=0.0017739380360229581, sigma=0.013359441824623956, name='recalib_L1_amplitude_5', latex_label='$A^L1_5$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_6": [
+            "Gaussian(mu=0.005552344177667089, sigma=0.022467842798964393, name='recalib_L1_amplitude_6', latex_label='$A^L1_6$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_7": [
+            "Gaussian(mu=0.0035299503448980385, sigma=0.024657510296579904, name='recalib_L1_amplitude_7', latex_label='$A^L1_7$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_8": [
+            "Gaussian(mu=0.0037998909315631315, sigma=0.01750816269447106, name='recalib_L1_amplitude_8', latex_label='$A^L1_8$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_9": [
+            "Gaussian(mu=0.0029320652368090006, sigma=0.011560916232168594, name='recalib_L1_amplitude_9', latex_label='$A^L1_9$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_frequency_0": [
+            "DeltaFunction(peak=19.999999999999996, name='recalib_L1_frequency_0', latex_label='$f^L1_0$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_frequency_1": [
+            "DeltaFunction(peak=28.252543564061956, name='recalib_L1_frequency_1', latex_label='$f^L1_1$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_frequency_2": [
+            "DeltaFunction(peak=39.91031089196092, name='recalib_L1_frequency_2', latex_label='$f^L1_2$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_frequency_3": [
+            "DeltaFunction(peak=56.37838985651909, name='recalib_L1_frequency_3', latex_label='$f^L1_3$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_frequency_4": [
+            "DeltaFunction(peak=79.64164577464877, name='recalib_L1_frequency_4', latex_label='$f^L1_4$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_frequency_5": [
+            "DeltaFunction(peak=112.50395333809281, name='recalib_L1_frequency_5', latex_label='$f^L1_5$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_frequency_6": [
+            "DeltaFunction(peak=158.92614214068283, name='recalib_L1_frequency_6', latex_label='$f^L1_6$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_frequency_7": [
+            "DeltaFunction(peak=224.50338771489734, name='recalib_L1_frequency_7', latex_label='$f^L1_7$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_frequency_8": [
+            "DeltaFunction(peak=317.13958708473166, name='recalib_L1_frequency_8', latex_label='$f^L1_8$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_frequency_9": [
+            "DeltaFunction(peak=447.9999999999999, name='recalib_L1_frequency_9', latex_label='$f^L1_9$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_phase_0": [
+            "Gaussian(mu=-0.0008928626690992571, sigma=0.01199131745800705, name='recalib_L1_phase_0', latex_label='$\\\\phi^L1_0$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_phase_1": [
+            "Gaussian(mu=0.002086707305336652, sigma=0.032501418041742496, name='recalib_L1_phase_1', latex_label='$\\\\phi^L1_1$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_phase_2": [
+            "Gaussian(mu=-0.005334158188281033, sigma=0.10036939650532835, name='recalib_L1_phase_2', latex_label='$\\\\phi^L1_2$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_phase_3": [
+            "Gaussian(mu=-0.004237674038080867, sigma=0.04428843286519478, name='recalib_L1_phase_3', latex_label='$\\\\phi^L1_3$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_phase_4": [
+            "Gaussian(mu=-0.008823459668761958, sigma=0.03507414959528847, name='recalib_L1_phase_4', latex_label='$\\\\phi^L1_4$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_phase_5": [
+            "Gaussian(mu=-0.0022158243206885616, sigma=0.029269793565680637, name='recalib_L1_phase_5', latex_label='$\\\\phi^L1_5$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_phase_6": [
+            "Gaussian(mu=0.00023482688846909944, sigma=0.02409100400633696, name='recalib_L1_phase_6', latex_label='$\\\\phi^L1_6$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_phase_7": [
+            "Gaussian(mu=0.0063907784559597645, sigma=0.011838623097217981, name='recalib_L1_phase_7', latex_label='$\\\\phi^L1_7$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_phase_8": [
+            "Gaussian(mu=0.00680544093841302, sigma=0.014026139522366091, name='recalib_L1_phase_8', latex_label='$\\\\phi^L1_8$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_phase_9": [
+            "Gaussian(mu=0.007011915083108091, sigma=0.012145094882588171, name='recalib_L1_phase_9', latex_label='$\\\\phi^L1_9$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/theta_jn": [
+            "Sine(minimum=0, maximum=3.141592653589793, name='theta_jn', latex_label='$\\\\theta_{JN}$', unit=None, boundary=None)"
+          ],
+          "priors/analytic/tilt_1": [
+            "Sine(minimum=0, maximum=3.141592653589793, name='tilt_1', latex_label='$\\\\theta_1$', unit=None, boundary=None)"
+          ],
+          "priors/analytic/tilt_2": [
+            "Sine(minimum=0, maximum=3.141592653589793, name='tilt_2', latex_label='$\\\\theta_2$', unit=None, boundary=None)"
+          ],
+          "priors/analytic/total_mass": [
+            "Constraint(minimum=60, maximum=400, name='total_mass', latex_label='$M$', unit=None)"
+          ],
+          "priors/analytic/zenith": [
+            "Sine(minimum=0, maximum=3.141592653589793, name=None, latex_label='$\\\\kappa$', unit=None, boundary=None)"
+          ],
+          "version": [
+            "bilby=1.1.5: release"
+          ]
+        },
+        "window_correction": null,
+        "generation": {
+          "fit_geometric_v4.py": "c3d93b9bd8c0be20a20b39e46b8ec28c9c876d10dd45527929ba346fa15102b9",
+          "code-sha256.json": "0fe59767c02e11a418019c6b1022629f1407289c97928df7d09cfc34bc2148e7",
+          "verify_pairwise.py": "2ee789d40e0b009df7217242917cdbc540c045dab312bdabe5415452bddf0c84",
+          "fit-plan.json": "8111314f98c93d6038844f8505b737ca33646f834e17da338fb1cb64e51a33e0",
+          "completed.json": "2ba2cc59e2941cd158049945e1368049e14feb931d3e018b3e9cad0a94c14e36",
+          "replay.json": "87d3015829dc3819d3000daaaeb0cdffd0ae1c9028a136eaa7e18504b0a706eb",
+          "matched_zenodo_source.json": "4d19bfa5b18ea690a022dbefdc71cd61c3570cf839d2324cd1e493ea17d82abb",
+          "replay_archived.py": "8a0fa65442e7991a2a1d3ae95f1416dd0ce07d7df24aea6f49789f498a6f94fb",
+          "producer_sha256": {
+            "fit_geometric_v4.py": "c3d93b9bd8c0be20a20b39e46b8ec28c9c876d10dd45527929ba346fa15102b9",
+            "launch.py": "54415b76a120c31207243925f6c3d867a9cd98e591a478c28972a1a11ac1e047",
+            "rf_density.py": "788c5adf6195858a8261f973c0ae3f38809bfa5389536b4989926d93f4059624",
+            "precessing_recovery.py": "caccfc62c616c2380234af39eba633822befb1d5938b6f554aad772ad2513814",
+            "reuse9.py": "e50f7a6999bfe027c1b24dd821e50190c9545c91bc365e97f2175ff10924f99a",
+            "geometric_density.py": "6aeb230f6ca9817de5fd0834caa62cca3ae70ea6285fbd3efed07b578cf12de6",
+            "geometric_density_v4.py": "656cf95c91b0214c9544411ab0928b1bd1dc0983ba7058f45f16cbe08d8a7430",
+            "stage_population.py": "ab6d0e0e78a5b418b9b437d26e4f038f636ddb77ae8c5c43e613aac0e83218b0",
+            "native.py": "3dbce4e8ea7e34e33f43df0a6cc3e6f2a03ece41c3887e010d3d3ecb9ffc62bf",
+            "rf_transverse_spin.py": "65f2f15f0130cdc8c16608f38e12048ccd9da78f2d21148582f3313426fa53f8"
+          },
+          "matched_zenodo_source_sha256": "4d19bfa5b18ea690a022dbefdc71cd61c3570cf839d2324cd1e493ea17d82abb"
+        }
+      },
+      "known_issues": [
+        {
+          "issue_id": "reference_PE_robustness",
+          "status": "review_required",
+          "evidence": "Fit checks recover the recorded waveform posterior under its native prior."
+        }
+      ],
+      "provenance_gaps": [
+        "Historical waveform executable and container digest are unavailable in the fit receipt."
+      ]
+    },
+    {
+      "analysis_id": "GW200129_065458__20261201-population-native-fixed-historical-o3-2-8115310-v1",
+      "event": "GW200129_065458",
+      "authority": "NRSurCat-1 authors",
+      "release": {
+        "id": "NRSurCat-1",
+        "version": "record:8115310",
+        "review_status": "NRSurCat-1 public reanalysis",
+        "evidence": "https://zenodo.org/records/8115310"
+      },
+      "analysis_label": "Bilby:NRSur7dq4",
+      "waveform": {
+        "name": "NRSur7dq4",
+        "version": null
+      },
+      "files": [
+        {
+          "host": "zenodo.org",
+          "path": "https://zenodo.org/api/records/8115310/files/GW200129_065458_NRSur7dq4.h5/content",
+          "sha256": "4de4c3363c4a12ba9f2fbfa0e3443ae8dbfbd8015172ac48783aa054e5e3efc5",
+          "role": "native_joint_posterior"
+        }
+      ],
+      "priors": {
+        "description": "Native PE conditional calibration, sky, orientation, time, phase and tides; full redshift and all six reference-frequency spins retained",
+        "measure": "dMc_source dEta d3Chi_1 d3Chi_2 dz",
+        "metadata_source": "NRSurCat-1 HDF5 Bilby:NRSur7dq4",
+        "native_bounds": {
+          "a1max": 0.99,
+          "a2max": 0.99,
+          "amax": 0.99,
+          "mc_det_min": 12.0,
+          "mc_det_max": 400.0,
+          "q_min": 0.167,
+          "q_max": 1.0,
+          "m1_det_min": 0,
+          "m1_det_max": null,
+          "m2_det_min": 0,
+          "m2_det_max": null,
+          "z_min": 0.02227011352908153,
+          "z_max": 1.3689933730127648,
+          "mc_min": 5.065442620778214,
+          "mc_max": 391.28601600130884,
+          "spin_caps": [
+            0.99,
+            0.99
+          ],
+          "distance": {
+            "dl_min": 100.0,
+            "dl_max": 10000.0,
+            "kind": "source_time",
+            "proof": "UniformSourceFrame(minimum=100.0, maximum=10000.0, cosmology=FlatLambdaCDM(H0=67.7 km / (Mpc s), Om0=0.307, Tcmb0=2.725 K, Neff=3.05, m_nu=[0.   0.   0.06] eV, Ob0=0.0486), name='luminosity_distance', latex_label='$d_L$', unit=Unit(\"Mpc\"), boundary=None)",
+            "coordinate_cosmology": "FlatLambdaCDM67.9/.3065/Tcmb0"
+          }
+        },
+        "native_bound_proof": {
+          "defaulted_engine_fields": [],
+          "projected_support_rows_inside": 255728,
+          "rows": 255728,
+          "status": "consistent_recorded_support"
+        }
+      },
+      "settings": {
+        "spin_frequency_hz": 20.0,
+        "spin_frame": "orbital L frame at reference frequency",
+        "coordinate_cosmology": "FlatLambdaCDM H0=67.9 km/s/Mpc, Om0=0.3065, Tcmb0=0",
+        "released_configuration": {
+          "config_file/config/bilby_zero_likelihood_mode": [
+            "False"
+          ],
+          "config_file/config/check_point_deltaT": [
+            "3600"
+          ],
+          "config_file/config/clean": [
+            "False"
+          ],
+          "config_file/config/data_dump": [
+            "NRSur7dq4_run/data/GW200129_065458_NRSur7dq4_data_dump.pickle"
+          ],
+          "config_file/config/dlogz": [
+            "0.1"
+          ],
+          "config_file/config/do_not_save_bounds_in_resume": [
+            "False"
+          ],
+          "config_file/config/dynesty_bound": [
+            "multi"
+          ],
+          "config_file/config/dynesty_sample": [
+            "rwalk"
+          ],
+          "config_file/config/enlarge": [
+            "1.5"
+          ],
+          "config_file/config/facc": [
+            "0.5"
+          ],
+          "config_file/config/fast_mpi": [
+            "False"
+          ],
+          "config_file/config/label": [
+            "GW200129_065458_NRSur7dq4_0"
+          ],
+          "config_file/config/max_its": [
+            "10000000000"
+          ],
+          "config_file/config/max_run_time": [
+            "10000000000.0"
+          ],
+          "config_file/config/maxmcmc": [
+            "5000"
+          ],
+          "config_file/config/min_eff": [
+            "10"
+          ],
+          "config_file/config/mpi_timing": [
+            "False"
+          ],
+          "config_file/config/mpi_timing_interval": [
+            "0"
+          ],
+          "config_file/config/n_check_point": [
+            "100"
+          ],
+          "config_file/config/n_effective": [
+            "inf"
+          ],
+          "config_file/config/nact": [
+            "50"
+          ],
+          "config_file/config/nestcheck": [
+            "False"
+          ],
+          "config_file/config/nlive": [
+            "2000"
+          ],
+          "config_file/config/no_plot": [
+            "False"
+          ],
+          "config_file/config/outdir": [
+            "/anvil/projects/x-phy990007n/tousif/NRSurCatalog/runs/GW200129_065458/NRSur7dq4_run/result"
+          ],
+          "config_file/config/rotate_checkpoints": [
+            "False"
+          ],
+          "config_file/config/sampler": [
+            "parallel_bilby"
+          ],
+          "config_file/config/sampling_seed": [
+            "688098"
+          ],
+          "config_file/config/vol_check": [
+            "8"
+          ],
+          "config_file/config/vol_dec": [
+            "0.5"
+          ],
+          "config_file/config/walks": [
+            "100"
+          ],
+          "meta_data/meta_data/IFOs": [
+            "H1 L1 V1"
+          ],
+          "meta_data/meta_data/approximant": [
+            "NRSur7dq4"
+          ],
+          "meta_data/meta_data/calibration_marginalization": [
+            "False"
+          ],
+          "meta_data/meta_data/cosmology": [
+            "Planck15"
+          ],
+          "meta_data/meta_data/delta_f": [
+            0.00390625
+          ],
+          "meta_data/meta_data/distance_marginalization": [
+            "True"
+          ],
+          "meta_data/meta_data/duration": [
+            8.0
+          ],
+          "meta_data/meta_data/f_final": [
+            1024.0
+          ],
+          "meta_data/meta_data/f_low": [
+            20.0
+          ],
+          "meta_data/meta_data/f_ref": [
+            20.0
+          ],
+          "meta_data/meta_data/final_mass_NR_fits": [
+            "function bbh_final_mass_non_precessing_UIB2016 at 0x7faf4dbaeb00",
+            "function bbh_final_mass_non_precessing_Healyetal at 0x7faf4db9c4d0"
+          ],
+          "meta_data/meta_data/final_spin_NR_fits": [
+            "function bbh_final_spin_precessing_projected_UIB2016 at 0x7faf4dbb03b0",
+            "function bbh_final_spin_precessing_projected_Healyetal at 0x7faf4dbb0200",
+            "function bbh_final_spin_precessing_HBR2016 at 0x7faf4dbb0560"
+          ],
+          "meta_data/meta_data/frequency_domain_source_model": [
+            "bilby.gw.sourcelal_binary_black_hole"
+          ],
+          "meta_data/meta_data/lal_version": [
+            "lal_version=7.1.7.1, lal_git_version=Branch: NRSur_tm100;Tag: None;Id: 0f868a6663fe910c0e2fd4663c6a222b559ac15b;;Builder: Unknown User <>;Repository status: CLEAN: All modifications committed"
+          ],
+          "meta_data/meta_data/lalsimulation_version": [
+            "lalsimulation_version=3.1.2.1, lalsimulation_git_version=Branch: NRSur_tm100;Tag: None;Id: 0f868a6663fe910c0e2fd4663c6a222b559ac15b;;Builder: Unknown User <>;Repository status: CLEAN: All modifications committed"
+          ],
+          "meta_data/meta_data/parameter_conversion": [
+            "bilby.gw.conversionconvert_to_lal_binary_black_hole_parameters"
+          ],
+          "meta_data/meta_data/peak_luminosity_NR_fits": [
+            "function bbh_peak_luminosity_non_precessing_UIB2016 at 0x7faf4dbb05f0",
+            "function bbh_peak_luminosity_non_precessing_Healyetal at 0x7faf4dbb0680"
+          ],
+          "meta_data/meta_data/phase_marginalization": [
+            "False"
+          ],
+          "meta_data/meta_data/reference_frame": [
+            "H1L1"
+          ],
+          "meta_data/meta_data/sampling_frequency": [
+            2048.0
+          ],
+          "meta_data/meta_data/start_time": [
+            1264316110.4331665
+          ],
+          "meta_data/meta_data/time_marginalization": [
+            "False"
+          ],
+          "meta_data/meta_data/time_reference": [
+            "geocent"
+          ],
+          "meta_data/meta_data/waveform_generator_class": [
+            "bilby.gw.waveform_generatorWaveformGenerator"
+          ],
+          "meta_data/other/bilby_pipe_version": [
+            "1.0.6: (CLEAN) e9f88c2 2022-04-25 07:38:56 +0000"
+          ],
+          "meta_data/other/bilby_version": [
+            "1.1.5: release"
+          ],
+          "meta_data/other/command_line_args/bilby_zero_likelihood_mode": [
+            "False"
+          ],
+          "meta_data/other/command_line_args/check_point_deltaT": [
+            "3600"
+          ],
+          "meta_data/other/command_line_args/clean": [
+            "False"
+          ],
+          "meta_data/other/command_line_args/data_dump": [
+            "NRSur7dq4_run/data/GW200129_065458_NRSur7dq4_data_dump.pickle"
+          ],
+          "meta_data/other/command_line_args/dlogz": [
+            "0.1"
+          ],
+          "meta_data/other/command_line_args/do_not_save_bounds_in_resume": [
+            "False"
+          ],
+          "meta_data/other/command_line_args/dynesty_bound": [
+            "multi"
+          ],
+          "meta_data/other/command_line_args/dynesty_sample": [
+            "rwalk"
+          ],
+          "meta_data/other/command_line_args/enlarge": [
+            "1.5"
+          ],
+          "meta_data/other/command_line_args/facc": [
+            "0.5"
+          ],
+          "meta_data/other/command_line_args/fast_mpi": [
+            "False"
+          ],
+          "meta_data/other/command_line_args/label": [
+            "GW200129_065458_NRSur7dq4_0"
+          ],
+          "meta_data/other/command_line_args/max_its": [
+            "10000000000"
+          ],
+          "meta_data/other/command_line_args/max_run_time": [
+            "10000000000.0"
+          ],
+          "meta_data/other/command_line_args/maxmcmc": [
+            "5000"
+          ],
+          "meta_data/other/command_line_args/min_eff": [
+            "10"
+          ],
+          "meta_data/other/command_line_args/mpi_timing": [
+            "False"
+          ],
+          "meta_data/other/command_line_args/mpi_timing_interval": [
+            "0"
+          ],
+          "meta_data/other/command_line_args/n_check_point": [
+            "100"
+          ],
+          "meta_data/other/command_line_args/n_effective": [
+            "inf"
+          ],
+          "meta_data/other/command_line_args/nact": [
+            "50"
+          ],
+          "meta_data/other/command_line_args/nestcheck": [
+            "False"
+          ],
+          "meta_data/other/command_line_args/nlive": [
+            "2000"
+          ],
+          "meta_data/other/command_line_args/no_plot": [
+            "False"
+          ],
+          "meta_data/other/command_line_args/outdir": [
+            "/anvil/projects/x-phy990007n/tousif/NRSurCatalog/runs/GW200129_065458/NRSur7dq4_run/result"
+          ],
+          "meta_data/other/command_line_args/rotate_checkpoints": [
+            "False"
+          ],
+          "meta_data/other/command_line_args/sampler": [
+            "parallel_bilby"
+          ],
+          "meta_data/other/command_line_args/sampling_seed": [
+            "688098"
+          ],
+          "meta_data/other/command_line_args/vol_check": [
+            "8"
+          ],
+          "meta_data/other/command_line_args/vol_dec": [
+            "0.5"
+          ],
+          "meta_data/other/command_line_args/walks": [
+            "100"
+          ],
+          "meta_data/other/config_file/Tmax": [
+            10000
+          ],
+          "meta_data/other/config_file/adapt": [
+            false
+          ],
+          "meta_data/other/config_file/allow_tape": [
+            true
+          ],
+          "meta_data/other/config_file/analysis_executable": [
+            "None"
+          ],
+          "meta_data/other/config_file/analysis_executable_parser": [
+            "None"
+          ],
+          "meta_data/other/config_file/autocorr_c": [
+            5.0
+          ],
+          "meta_data/other/config_file/autocorr_tol": [
+            50.0
+          ],
+          "meta_data/other/config_file/bilby_zero_likelihood_mode": [
+            false
+          ],
+          "meta_data/other/config_file/burn_in_nact": [
+            50.0
+          ],
+          "meta_data/other/config_file/calibration_model": [
+            "CubicSpline"
+          ],
+          "meta_data/other/config_file/calibration_prior_boundary": [
+            "reflective"
+          ],
+          "meta_data/other/config_file/catch_waveform_errors": [
+            true
+          ],
+          "meta_data/other/config_file/check_point_deltaT": [
+            3600
+          ],
+          "meta_data/other/config_file/clean": [
+            false
+          ],
+          "meta_data/other/config_file/coherence_test": [
+            false
+          ],
+          "meta_data/other/config_file/conda_env": [
+            "None"
+          ],
+          "meta_data/other/config_file/condor_job_priority": [
+            0
+          ],
+          "meta_data/other/config_file/conversion_function": [
+            "None"
+          ],
+          "meta_data/other/config_file/create_summary": [
+            true
+          ],
+          "meta_data/other/config_file/data_dict": [
+            "{H1:/anvil/projects/x-phy990007n/vvarma/Work/Projects/Current/NRSurCatalog/runs/GWTC/Data/GW200129_065458/H1_data.gwf, L1:/anvil/projects/x-phy990007n/vvarma/Work/Projects/Current/NRSurCatalog/runs/GWTC/Data/GW200129_065458/L1_data.gwf, V1:/anvil/projects/x-phy990007n/vvarma/Work/Projects/Current/NRSurCatalog/runs/GWTC/Data/GW200129_065458/V1_data.gwf}"
+          ],
+          "meta_data/other/config_file/data_dump_file": [
+            "None"
+          ],
+          "meta_data/other/config_file/data_format": [
+            "None"
+          ],
+          "meta_data/other/config_file/default_prior": [
+            "BBHPriorDict"
+          ],
+          "meta_data/other/config_file/deltaT": [
+            0.2
+          ],
+          "meta_data/other/config_file/desired_sites": [
+            "None"
+          ],
+          "meta_data/other/config_file/detectors": [
+            "H1",
+            "L1",
+            "V1"
+          ],
+          "meta_data/other/config_file/distance_marginalization": [
+            true
+          ],
+          "meta_data/other/config_file/distance_marginalization_lookup_table": [
+            "None"
+          ],
+          "meta_data/other/config_file/dlogz": [
+            0.1
+          ],
+          "meta_data/other/config_file/do_not_save_bounds_in_resume": [
+            false
+          ],
+          "meta_data/other/config_file/duration": [
+            8.0
+          ],
+          "meta_data/other/config_file/dynesty_bound": [
+            "multi"
+          ],
+          "meta_data/other/config_file/dynesty_sample": [
+            "rwalk"
+          ],
+          "meta_data/other/config_file/enforce_signal_duration": [
+            false
+          ],
+          "meta_data/other/config_file/enlarge": [
+            1.5
+          ],
+          "meta_data/other/config_file/existing_dir": [
+            "None"
+          ],
+          "meta_data/other/config_file/extra_likelihood_kwargs": [
+            "None"
+          ],
+          "meta_data/other/config_file/extra_lines": [
+            "job-name=GW200129_065458 mail-user=tislam@umassd.edu mail-type=END"
+          ],
+          "meta_data/other/config_file/facc": [
+            0.5
+          ],
+          "meta_data/other/config_file/fast_mpi": [
+            false
+          ],
+          "meta_data/other/config_file/final_result": [
+            true
+          ],
+          "meta_data/other/config_file/final_result_nsamples": [
+            20000
+          ],
+          "meta_data/other/config_file/frac_threshold": [
+            0.01
+          ],
+          "meta_data/other/config_file/frequency_domain_source_model": [
+            "lal_binary_black_hole"
+          ],
+          "meta_data/other/config_file/gaussian_noise": [
+            false
+          ],
+          "meta_data/other/config_file/generation_function": [
+            "None"
+          ],
+          "meta_data/other/config_file/generation_seed": [
+            "None"
+          ],
+          "meta_data/other/config_file/gps_file": [
+            "None"
+          ],
+          "meta_data/other/config_file/gps_tuple": [
+            "None"
+          ],
+          "meta_data/other/config_file/idx": [
+            0
+          ],
+          "meta_data/other/config_file/ignore_gwpy_data_quality_check": [
+            true
+          ],
+          "meta_data/other/config_file/ini": [
+            "GW200129_065458_config.ini"
+          ],
+          "meta_data/other/config_file/injection": [
+            false
+          ],
+          "meta_data/other/config_file/injection_dict": [
+            "None"
+          ],
+          "meta_data/other/config_file/injection_file": [
+            "None"
+          ],
+          "meta_data/other/config_file/injection_numbers": [
+            "None"
+          ],
+          "meta_data/other/config_file/injection_waveform_approximant": [
+            "None"
+          ],
+          "meta_data/other/config_file/injection_waveform_arguments": [
+            "None"
+          ],
+          "meta_data/other/config_file/jitter_time": [
+            true
+          ],
+          "meta_data/other/config_file/label": [
+            "GW200129_065458_NRSur7dq4"
+          ],
+          "meta_data/other/config_file/likelihood_type": [
+            "GravitationalWaveTransient"
+          ],
+          "meta_data/other/config_file/local": [
+            false
+          ],
+          "meta_data/other/config_file/local_generation": [
+            false
+          ],
+          "meta_data/other/config_file/local_plot": [
+            false
+          ],
+          "meta_data/other/config_file/log_directory": [
+            "None"
+          ],
+          "meta_data/other/config_file/max_iterations": [
+            100000
+          ],
+          "meta_data/other/config_file/max_its": [
+            10000000000
+          ],
+          "meta_data/other/config_file/max_run_time": [
+            10000000000.0
+          ],
+          "meta_data/other/config_file/maximum_frequency": [
+            "896.000000"
+          ],
+          "meta_data/other/config_file/maxmcmc": [
+            5000
+          ],
+          "meta_data/other/config_file/mem_per_cpu": [
+            "None"
+          ],
+          "meta_data/other/config_file/min_eff": [
+            10
+          ],
+          "meta_data/other/config_file/min_tau": [
+            30
+          ],
+          "meta_data/other/config_file/minimum_frequency": [
+            "{H1:20.000000, L1:20.000000, V1:20.000000, waveform: 0}"
+          ],
+          "meta_data/other/config_file/mode_array": [
+            "None"
+          ],
+          "meta_data/other/config_file/mpi_timing": [
+            false
+          ],
+          "meta_data/other/config_file/mpi_timing_interval": [
+            0
+          ],
+          "meta_data/other/config_file/n_check_point": [
+            100
+          ],
+          "meta_data/other/config_file/n_effective": [
+            null
+          ],
+          "meta_data/other/config_file/n_parallel": [
+            4
+          ],
+          "meta_data/other/config_file/n_simulation": [
+            0
+          ],
+          "meta_data/other/config_file/nact": [
+            50
+          ],
+          "meta_data/other/config_file/ncheck": [
+            500
+          ],
+          "meta_data/other/config_file/nestcheck": [
+            false
+          ],
+          "meta_data/other/config_file/nfrac": [
+            5
+          ],
+          "meta_data/other/config_file/nlive": [
+            2000
+          ],
+          "meta_data/other/config_file/no_plot": [
+            false
+          ],
+          "meta_data/other/config_file/nodes": [
+            1
+          ],
+          "meta_data/other/config_file/notification": [
+            "Never"
+          ],
+          "meta_data/other/config_file/nsamples": [
+            10000
+          ],
+          "meta_data/other/config_file/ntasks_per_node": [
+            128
+          ],
+          "meta_data/other/config_file/ntemps": [
+            20
+          ],
+          "meta_data/other/config_file/numerical_relativity_file": [
+            "None"
+          ],
+          "meta_data/other/config_file/nwalkers": [
+            100
+          ],
+          "meta_data/other/config_file/online_pe": [
+            false
+          ],
+          "meta_data/other/config_file/osg": [
+            false
+          ],
+          "meta_data/other/config_file/outdir": [
+            "NRSur7dq4_run"
+          ],
+          "meta_data/other/config_file/overwrite_outdir": [
+            false
+          ],
+          "meta_data/other/config_file/periodic_restart_time": [
+            28800
+          ],
+          "meta_data/other/config_file/phase_marginalization": [
+            false
+          ],
+          "meta_data/other/config_file/plot_calibration": [
+            false
+          ],
+          "meta_data/other/config_file/plot_corner": [
+            false
+          ],
+          "meta_data/other/config_file/plot_data": [
+            true
+          ],
+          "meta_data/other/config_file/plot_format": [
+            "png"
+          ],
+          "meta_data/other/config_file/plot_injection": [
+            true
+          ],
+          "meta_data/other/config_file/plot_marginal": [
+            false
+          ],
+          "meta_data/other/config_file/plot_skymap": [
+            false
+          ],
+          "meta_data/other/config_file/plot_spectrogram": [
+            true
+          ],
+          "meta_data/other/config_file/plot_trace": [
+            true
+          ],
+          "meta_data/other/config_file/plot_waveform": [
+            false
+          ],
+          "meta_data/other/config_file/pn_amplitude_order": [
+            0
+          ],
+          "meta_data/other/config_file/pn_phase_order": [
+            -1
+          ],
+          "meta_data/other/config_file/pn_spin_order": [
+            -1
+          ],
+          "meta_data/other/config_file/pn_tidal_order": [
+            -1
+          ],
+          "meta_data/other/config_file/post_trigger_duration": [
+            2.0
+          ],
+          "meta_data/other/config_file/postprocessing_arguments": [
+            "None"
+          ],
+          "meta_data/other/config_file/postprocessing_executable": [
+            "None"
+          ],
+          "meta_data/other/config_file/prior_dict": [
+            "{mass-ratio: bilby.gw.prior.UniformInComponentsMassRatio(name='mass_ratio', minimum= 0.167 , maximum=1), chirp_mass = bilby.gw.prior.UniformInComponentsChirpMass(name='chirp_mass', minimum=12, maximum=400), total_mass = Constraint(name='total_mass', minimum=60, maximum=400), a_1 = Uniform(name='a_1', minimum=0, maximum=0.99), a_2 = Uniform(name='a_2', minimum=0, maximum=0.99), tilt_1 = Sine(name='tilt_1'), tilt_2 = Sine(name='tilt_2'), phi_12 = Uniform(name='phi_12', minimum=0, maximum=2 * np.pi, boundary='periodic'), phi_jl = Uniform(name='phi_jl', minimum=0, maximum=2 * np.pi, boundary='periodic'), dec =  Cosine(name='dec'), ra =  Uniform(name='ra', minimum=0, maximum=2 * np.pi, boundary='periodic'), theta_jn =  Sine(name='theta_jn'), luminosity_distance = bilby.gw.prior.UniformSourceFrame(name='luminosity_distance', minimum=100.0, maximum=10000.0), psi =  Uniform(name='psi', minimum=0, maximum=np.pi, boundary='periodic'), phase =  Uniform(name='phase', minimum=0, maximum=2 * np.pi, boundary='periodic')}"
+          ],
+          "meta_data/other/config_file/prior_file": [
+            "None"
+          ],
+          "meta_data/other/config_file/psd_dict": [
+            "{H1:/anvil/projects/x-phy990007n/vvarma/Work/Projects/Current/NRSurCatalog/runs/GWTC/Data/GW200129_065458/H1_PSD.dat, L1:/anvil/projects/x-phy990007n/vvarma/Work/Projects/Current/NRSurCatalog/runs/GWTC/Data/GW200129_065458/L1_PSD.dat, V1:/anvil/projects/x-phy990007n/vvarma/Work/Projects/Current/NRSurCatalog/runs/GWTC/Data/GW200129_065458/V1_PSD.dat}"
+          ],
+          "meta_data/other/config_file/psd_fractional_overlap": [
+            0.5
+          ],
+          "meta_data/other/config_file/psd_length": [
+            32
+          ],
+          "meta_data/other/config_file/psd_maximum_duration": [
+            1024
+          ],
+          "meta_data/other/config_file/psd_method": [
+            "median"
+          ],
+          "meta_data/other/config_file/psd_start_time": [
+            "None"
+          ],
+          "meta_data/other/config_file/reference_frame": [
+            "H1L1"
+          ],
+          "meta_data/other/config_file/reference_frequency": [
+            20.0
+          ],
+          "meta_data/other/config_file/request_cpus": [
+            1
+          ],
+          "meta_data/other/config_file/request_disk": [
+            1.0
+          ],
+          "meta_data/other/config_file/request_memory": [
+            4.0
+          ],
+          "meta_data/other/config_file/request_memory_generation": [
+            "None"
+          ],
+          "meta_data/other/config_file/resampling_method": [
+            "lal"
+          ],
+          "meta_data/other/config_file/result_format": [
+            "hdf5"
+          ],
+          "meta_data/other/config_file/roq_folder": [
+            "None"
+          ],
+          "meta_data/other/config_file/roq_scale_factor": [
+            1
+          ],
+          "meta_data/other/config_file/roq_weights": [
+            "None"
+          ],
+          "meta_data/other/config_file/rotate_checkpoints": [
+            false
+          ],
+          "meta_data/other/config_file/safety": [
+            1.0
+          ],
+          "meta_data/other/config_file/sampler": [
+            "dynesty"
+          ],
+          "meta_data/other/config_file/sampler_kwargs": [
+            "Default"
+          ],
+          "meta_data/other/config_file/sampling_frequency": [
+            2048.0
+          ],
+          "meta_data/other/config_file/sampling_seed": [
+            "None"
+          ],
+          "meta_data/other/config_file/scheduler": [
+            "condor"
+          ],
+          "meta_data/other/config_file/scheduler_analysis_time": [
+            "7-00:00:00"
+          ],
+          "meta_data/other/config_file/scheduler_args": [
+            "None"
+          ],
+          "meta_data/other/config_file/scheduler_env": [
+            "None"
+          ],
+          "meta_data/other/config_file/scheduler_module": [
+            "None"
+          ],
+          "meta_data/other/config_file/single_postprocessing_arguments": [
+            "None"
+          ],
+          "meta_data/other/config_file/single_postprocessing_executable": [
+            "None"
+          ],
+          "meta_data/other/config_file/slurm_extra_lines": [
+            "partition=wholenode account=phy990002"
+          ],
+          "meta_data/other/config_file/spline_calibration_amplitude_uncertainty_dict": [
+            "None"
+          ],
+          "meta_data/other/config_file/spline_calibration_envelope_dict": [
+            "{H1:/anvil/projects/x-phy990007n/vvarma/Work/Projects/Current/NRSurCatalog/runs/GWTC/Data/GW200129_065458/H1_CalEnv.dat, L1:/anvil/projects/x-phy990007n/vvarma/Work/Projects/Current/NRSurCatalog/runs/GWTC/Data/GW200129_065458/L1_CalEnv.dat, V1:/anvil/projects/x-phy990007n/vvarma/Work/Projects/Current/NRSurCatalog/runs/GWTC/Data/GW200129_065458/V1_CalEnv.dat}"
+          ],
+          "meta_data/other/config_file/spline_calibration_nodes": [
+            10
+          ],
+          "meta_data/other/config_file/spline_calibration_phase_uncertainty_dict": [
+            "None"
+          ],
+          "meta_data/other/config_file/submit": [
+            true
+          ],
+          "meta_data/other/config_file/summarypages_arguments": [
+            "{'nsamples_for_skymap': 5000, 'multi_process':8}"
+          ],
+          "meta_data/other/config_file/thin_by_nact": [
+            1.0
+          ],
+          "meta_data/other/config_file/time": [
+            "42:00:00"
+          ],
+          "meta_data/other/config_file/time_marginalization": [
+            false
+          ],
+          "meta_data/other/config_file/time_reference": [
+            "geocent"
+          ],
+          "meta_data/other/config_file/timeslide_dict": [
+            "None"
+          ],
+          "meta_data/other/config_file/timeslide_file": [
+            "None"
+          ],
+          "meta_data/other/config_file/transfer_files": [
+            true
+          ],
+          "meta_data/other/config_file/trigger_time": [
+            "1264316116.433214"
+          ],
+          "meta_data/other/config_file/tukey_roll_off": [
+            0.4
+          ],
+          "meta_data/other/config_file/verbose": [
+            false
+          ],
+          "meta_data/other/config_file/vol_check": [
+            8
+          ],
+          "meta_data/other/config_file/vol_dec": [
+            0.5
+          ],
+          "meta_data/other/config_file/walks": [
+            100
+          ],
+          "meta_data/other/config_file/waveform_approximant": [
+            "NRSur7dq4"
+          ],
+          "meta_data/other/config_file/waveform_arguments_dict": [
+            "None"
+          ],
+          "meta_data/other/config_file/waveform_generator": [
+            "bilby.gw.waveform_generator.WaveformGenerator"
+          ],
+          "meta_data/other/config_file/webdir": [
+            "summary"
+          ],
+          "meta_data/other/config_file/weight_file": [
+            "None"
+          ],
+          "meta_data/other/config_file/zero_noise": [
+            false
+          ],
+          "meta_data/other/data_dump": [
+            "NRSur7dq4_run/data/GW200129_065458_NRSur7dq4_data_dump.pickle"
+          ],
+          "meta_data/other/data_dump_file": [
+            "NRSur7dq4_run/data/GW200129_065458_NRSur7dq4_data_dump.pickle"
+          ],
+          "meta_data/other/dynesty_version": [
+            "1.1"
+          ],
+          "meta_data/other/injection_parameters": [
+            "None"
+          ],
+          "meta_data/other/lalsimulation_version": [
+            "3.1.2.1"
+          ],
+          "meta_data/other/likelihood/calibration_marginalization": [
+            false
+          ],
+          "meta_data/other/likelihood/distance_marginalization": [
+            true
+          ],
+          "meta_data/other/likelihood/duration": [
+            8.0
+          ],
+          "meta_data/other/likelihood/frequency_domain_source_model": [
+            "bilby.gw.sourcelal_binary_black_hole"
+          ],
+          "meta_data/other/likelihood/lal_version": [
+            "lal_version=7.1.7.1, lal_git_version=Branch: NRSur_tm100;Tag: None;Id: 0f868a6663fe910c0e2fd4663c6a222b559ac15b;;Builder: Unknown User <>;Repository status: CLEAN: All modifications committed"
+          ],
+          "meta_data/other/likelihood/lalsimulation_version": [
+            "lalsimulation_version=3.1.2.1, lalsimulation_git_version=Branch: NRSur_tm100;Tag: None;Id: 0f868a6663fe910c0e2fd4663c6a222b559ac15b;;Builder: Unknown User <>;Repository status: CLEAN: All modifications committed"
+          ],
+          "meta_data/other/likelihood/parameter_conversion": [
+            "bilby.gw.conversionconvert_to_lal_binary_black_hole_parameters"
+          ],
+          "meta_data/other/likelihood/phase_marginalization": [
+            false
+          ],
+          "meta_data/other/likelihood/reference_frame": [
+            "H1L1"
+          ],
+          "meta_data/other/likelihood/sampling_frequency": [
+            2048.0
+          ],
+          "meta_data/other/likelihood/start_time": [
+            1264316110.4331665
+          ],
+          "meta_data/other/likelihood/time_marginalization": [
+            false
+          ],
+          "meta_data/other/likelihood/time_reference": [
+            "geocent"
+          ],
+          "meta_data/other/likelihood/waveform_arguments/catch_waveform_errors": [
+            true
+          ],
+          "meta_data/other/likelihood/waveform_arguments/maximum_frequency": [
+            896.0
+          ],
+          "meta_data/other/likelihood/waveform_arguments/minimum_frequency": [
+            0.0
+          ],
+          "meta_data/other/likelihood/waveform_arguments/mode_array": [
+            "None"
+          ],
+          "meta_data/other/likelihood/waveform_arguments/pn_amplitude_order": [
+            0
+          ],
+          "meta_data/other/likelihood/waveform_arguments/pn_phase_order": [
+            -1
+          ],
+          "meta_data/other/likelihood/waveform_arguments/pn_spin_order": [
+            -1
+          ],
+          "meta_data/other/likelihood/waveform_arguments/pn_tidal_order": [
+            -1
+          ],
+          "meta_data/other/likelihood/waveform_arguments/reference_frequency": [
+            20.0
+          ],
+          "meta_data/other/likelihood/waveform_arguments/waveform_approximant": [
+            "NRSur7dq4"
+          ],
+          "meta_data/other/likelihood/waveform_generator_class": [
+            "bilby.gw.waveform_generatorWaveformGenerator"
+          ],
+          "meta_data/other/parallel_bilby_version": [
+            "1.0.1: (('CLEAN',)) 4a97e3b 2021-05-24 05:00:09 +0000"
+          ],
+          "meta_data/other/preferred": [
+            "True"
+          ],
+          "meta_data/other/run_sampler_kwargs/dlogz": [
+            0.1
+          ],
+          "meta_data/other/run_sampler_kwargs/n_effective": [
+            null
+          ],
+          "meta_data/other/run_sampler_kwargs/save_bounds": [
+            true
+          ],
+          "meta_data/other/sampler_kwargs/bound": [
+            "multi"
+          ],
+          "meta_data/other/sampler_kwargs/enlarge": [
+            1.5
+          ],
+          "meta_data/other/sampler_kwargs/facc": [
+            0.5
+          ],
+          "meta_data/other/sampler_kwargs/first_update/min_eff": [
+            10
+          ],
+          "meta_data/other/sampler_kwargs/first_update/min_ncall": [
+            4000
+          ],
+          "meta_data/other/sampler_kwargs/maxmcmc": [
+            5000
+          ],
+          "meta_data/other/sampler_kwargs/nact": [
+            50
+          ],
+          "meta_data/other/sampler_kwargs/nlive": [
+            2000
+          ],
+          "meta_data/other/sampler_kwargs/sample": [
+            "rwalk"
+          ],
+          "meta_data/other/sampler_kwargs/save_bounds": [
+            false
+          ],
+          "meta_data/other/sampler_kwargs/vol_check": [
+            8
+          ],
+          "meta_data/other/sampler_kwargs/vol_dec": [
+            0.5
+          ],
+          "meta_data/other/sampler_kwargs/walks": [
+            100
+          ],
+          "meta_data/other/unknown_command_line_args": [],
+          "meta_data/sampler/ln_bayes_factor": [
+            321.59
+          ],
+          "meta_data/sampler/ln_evidence": [
+            -21013.24
+          ],
+          "meta_data/sampler/ln_evidence_error": [
+            0.18
+          ],
+          "meta_data/sampler/ln_noise_evidence": [
+            -21334.84
+          ],
+          "meta_data/sampler/nsamples": [
+            255728
+          ],
+          "meta_data/sampler/pe_algorithm": [
+            "bilby"
+          ],
+          "priors/analytic/a_1": [
+            "Uniform(minimum=0, maximum=0.99, name='a_1', latex_label='$a_1$', unit=None, boundary=None)"
+          ],
+          "priors/analytic/a_2": [
+            "Uniform(minimum=0, maximum=0.99, name='a_2', latex_label='$a_2$', unit=None, boundary=None)"
+          ],
+          "priors/analytic/azimuth": [
+            "Uniform(minimum=0, maximum=6.283185307179586, name=None, latex_label='$\\\\epsilon$', unit=None, boundary='periodic')"
+          ],
+          "priors/analytic/chirp_mass": [
+            "UniformInComponentsChirpMass(minimum=12, maximum=400, name='chirp_mass', latex_label='$\\\\mathcal{M}$', unit=None, boundary=None)"
+          ],
+          "priors/analytic/geocent_time": [
+            "Uniform(minimum=1264316116.333214, maximum=1264316116.5332139, name='geocent_time', latex_label='$t_c$', unit='$s$', boundary=None)"
+          ],
+          "priors/analytic/luminosity_distance": [
+            "UniformSourceFrame(minimum=100.0, maximum=10000.0, cosmology=FlatLambdaCDM(H0=67.7 km / (Mpc s), Om0=0.307, Tcmb0=2.725 K, Neff=3.05, m_nu=[0.   0.   0.06] eV, Ob0=0.0486), name='luminosity_distance', latex_label='$d_L$', unit=Unit(\"Mpc\"), boundary=None)"
+          ],
+          "priors/analytic/mass_ratio": [
+            "UniformInComponentsMassRatio(minimum=0.167, maximum=1, name='mass_ratio', latex_label='$q$', unit=None, boundary=None)"
+          ],
+          "priors/analytic/phase": [
+            "Uniform(minimum=0, maximum=6.283185307179586, name='phase', latex_label='$\\\\phi$', unit=None, boundary='periodic')"
+          ],
+          "priors/analytic/phi_12": [
+            "Uniform(minimum=0, maximum=6.283185307179586, name='phi_12', latex_label='$\\\\Delta\\\\phi$', unit=None, boundary='periodic')"
+          ],
+          "priors/analytic/phi_jl": [
+            "Uniform(minimum=0, maximum=6.283185307179586, name='phi_jl', latex_label='$\\\\phi_{JL}$', unit=None, boundary='periodic')"
+          ],
+          "priors/analytic/psi": [
+            "Uniform(minimum=0, maximum=3.141592653589793, name='psi', latex_label='$\\\\psi$', unit=None, boundary='periodic')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_0": [
+            "Gaussian(mu=0.009527740233430169, sigma=0.023947449634212463, name='recalib_H1_amplitude_0', latex_label='$A^H1_0$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_1": [
+            "Gaussian(mu=0.006506109553307325, sigma=0.017565984441707153, name='recalib_H1_amplitude_1', latex_label='$A^H1_1$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_2": [
+            "Gaussian(mu=-0.003409298682195157, sigma=0.0242931004056598, name='recalib_H1_amplitude_2', latex_label='$A^H1_2$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_3": [
+            "Gaussian(mu=-0.007504956627857834, sigma=0.018037175705919135, name='recalib_H1_amplitude_3', latex_label='$A^H1_3$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_4": [
+            "Gaussian(mu=0.0031702907552842168, sigma=0.010836764734153613, name='recalib_H1_amplitude_4', latex_label='$A^H1_4$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_5": [
+            "Gaussian(mu=0.0012678268849102853, sigma=0.018082505519196473, name='recalib_H1_amplitude_5', latex_label='$A^H1_5$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_6": [
+            "Gaussian(mu=-0.0030060905940325643, sigma=0.011375473035287664, name='recalib_H1_amplitude_6', latex_label='$A^H1_6$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_7": [
+            "Gaussian(mu=-0.0013961289893305957, sigma=0.00784241550987951, name='recalib_H1_amplitude_7', latex_label='$A^H1_7$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_8": [
+            "Gaussian(mu=-0.004600859709639519, sigma=0.009761736339467931, name='recalib_H1_amplitude_8', latex_label='$A^H1_8$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_amplitude_9": [
+            "Gaussian(mu=-0.008735220474697214, sigma=0.008355351551936563, name='recalib_H1_amplitude_9', latex_label='$A^H1_9$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_frequency_0": [
+            "DeltaFunction(peak=19.999999999999996, name='recalib_H1_frequency_0', latex_label='$f^H1_0$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_frequency_1": [
+            "DeltaFunction(peak=30.514434824844255, name='recalib_H1_frequency_1', latex_label='$f^H1_1$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_frequency_2": [
+            "DeltaFunction(peak=46.55653663398341, name='recalib_H1_frequency_2', latex_label='$f^H1_2$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_frequency_3": [
+            "DeltaFunction(peak=71.03232013940804, name='recalib_H1_frequency_3', latex_label='$f^H1_3$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_frequency_4": [
+            "DeltaFunction(peak=108.37555516757195, name='recalib_H1_frequency_4', latex_label='$f^H1_4$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_frequency_5": [
+            "DeltaFunction(peak=165.35094073835938, name='recalib_H1_frequency_5', latex_label='$f^H1_5$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_frequency_6": [
+            "DeltaFunction(peak=252.27952521936786, name='recalib_H1_frequency_6', latex_label='$f^H1_6$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_frequency_7": [
+            "DeltaFunction(peak=384.9083564974527, name='recalib_H1_frequency_7', latex_label='$f^H1_7$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_frequency_8": [
+            "DeltaFunction(peak=587.2630478939719, name='recalib_H1_frequency_8', latex_label='$f^H1_8$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_frequency_9": [
+            "DeltaFunction(peak=895.9999999999999, name='recalib_H1_frequency_9', latex_label='$f^H1_9$', unit=None)"
+          ],
+          "priors/analytic/recalib_H1_phase_0": [
+            "Gaussian(mu=-0.016150273847780304, sigma=0.015596646648042228, name='recalib_H1_phase_0', latex_label='$\\\\phi^H1_0$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_phase_1": [
+            "Gaussian(mu=0.007861653651447456, sigma=0.02092328741220042, name='recalib_H1_phase_1', latex_label='$\\\\phi^H1_1$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_phase_2": [
+            "Gaussian(mu=0.010226781094586874, sigma=0.018650921384398788, name='recalib_H1_phase_2', latex_label='$\\\\phi^H1_2$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_phase_3": [
+            "Gaussian(mu=0.00012530859793250985, sigma=0.020479604221972633, name='recalib_H1_phase_3', latex_label='$\\\\phi^H1_3$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_phase_4": [
+            "Gaussian(mu=-0.003560092718093517, sigma=0.02181439052235037, name='recalib_H1_phase_4', latex_label='$\\\\phi^H1_4$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_phase_5": [
+            "Gaussian(mu=0.0007939789035594611, sigma=0.008998442039204904, name='recalib_H1_phase_5', latex_label='$\\\\phi^H1_5$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_phase_6": [
+            "Gaussian(mu=-0.0012044364247985012, sigma=0.0066632537681624, name='recalib_H1_phase_6', latex_label='$\\\\phi^H1_6$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_phase_7": [
+            "Gaussian(mu=-0.00034414063565688585, sigma=0.005022980931259351, name='recalib_H1_phase_7', latex_label='$\\\\phi^H1_7$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_phase_8": [
+            "Gaussian(mu=0.0004612413463500204, sigma=0.008049959464171573, name='recalib_H1_phase_8', latex_label='$\\\\phi^H1_8$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_H1_phase_9": [
+            "Gaussian(mu=-0.005152298981465713, sigma=0.0058872426984336555, name='recalib_H1_phase_9', latex_label='$\\\\phi^H1_9$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_0": [
+            "Gaussian(mu=0.006165414550908909, sigma=0.038063032348201846, name='recalib_L1_amplitude_0', latex_label='$A^L1_0$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_1": [
+            "Gaussian(mu=0.003246546123258607, sigma=0.05207515515105987, name='recalib_L1_amplitude_1', latex_label='$A^L1_1$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_2": [
+            "Gaussian(mu=-0.022737090647469, sigma=0.07316824429441444, name='recalib_L1_amplitude_2', latex_label='$A^L1_2$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_3": [
+            "Gaussian(mu=0.0019412121757935925, sigma=0.021734368125049933, name='recalib_L1_amplitude_3', latex_label='$A^L1_3$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_4": [
+            "Gaussian(mu=-0.00031340898266342615, sigma=0.012004536281458738, name='recalib_L1_amplitude_4', latex_label='$A^L1_4$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_5": [
+            "Gaussian(mu=0.0032798323361238994, sigma=0.021644938377233688, name='recalib_L1_amplitude_5', latex_label='$A^L1_5$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_6": [
+            "Gaussian(mu=0.004681909161186039, sigma=0.018800471751751768, name='recalib_L1_amplitude_6', latex_label='$A^L1_6$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_7": [
+            "Gaussian(mu=0.0030860488599140576, sigma=0.013716383963897003, name='recalib_L1_amplitude_7', latex_label='$A^L1_7$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_8": [
+            "Gaussian(mu=0.0004263497631448131, sigma=0.01096554570589266, name='recalib_L1_amplitude_8', latex_label='$A^L1_8$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_amplitude_9": [
+            "Gaussian(mu=-0.004379974401032993, sigma=0.011889165022297088, name='recalib_L1_amplitude_9', latex_label='$A^L1_9$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_frequency_0": [
+            "DeltaFunction(peak=19.999999999999996, name='recalib_L1_frequency_0', latex_label='$f^L1_0$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_frequency_1": [
+            "DeltaFunction(peak=30.514434824844255, name='recalib_L1_frequency_1', latex_label='$f^L1_1$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_frequency_2": [
+            "DeltaFunction(peak=46.55653663398341, name='recalib_L1_frequency_2', latex_label='$f^L1_2$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_frequency_3": [
+            "DeltaFunction(peak=71.03232013940804, name='recalib_L1_frequency_3', latex_label='$f^L1_3$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_frequency_4": [
+            "DeltaFunction(peak=108.37555516757195, name='recalib_L1_frequency_4', latex_label='$f^L1_4$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_frequency_5": [
+            "DeltaFunction(peak=165.35094073835938, name='recalib_L1_frequency_5', latex_label='$f^L1_5$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_frequency_6": [
+            "DeltaFunction(peak=252.27952521936786, name='recalib_L1_frequency_6', latex_label='$f^L1_6$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_frequency_7": [
+            "DeltaFunction(peak=384.9083564974527, name='recalib_L1_frequency_7', latex_label='$f^L1_7$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_frequency_8": [
+            "DeltaFunction(peak=587.2630478939719, name='recalib_L1_frequency_8', latex_label='$f^L1_8$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_frequency_9": [
+            "DeltaFunction(peak=895.9999999999999, name='recalib_L1_frequency_9', latex_label='$f^L1_9$', unit=None)"
+          ],
+          "priors/analytic/recalib_L1_phase_0": [
+            "Gaussian(mu=-0.0010152100878607754, sigma=0.011019571962573683, name='recalib_L1_phase_0', latex_label='$\\\\phi^L1_0$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_phase_1": [
+            "Gaussian(mu=0.0022119513049578443, sigma=0.04235450065433571, name='recalib_L1_phase_1', latex_label='$\\\\phi^L1_1$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_phase_2": [
+            "Gaussian(mu=0.0031865194140471816, sigma=0.05585850706032688, name='recalib_L1_phase_2', latex_label='$\\\\phi^L1_2$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_phase_3": [
+            "Gaussian(mu=-0.01926443314868122, sigma=0.03490639733439131, name='recalib_L1_phase_3', latex_label='$\\\\phi^L1_3$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_phase_4": [
+            "Gaussian(mu=0.0012795971528856238, sigma=0.02806699806072249, name='recalib_L1_phase_4', latex_label='$\\\\phi^L1_4$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_phase_5": [
+            "Gaussian(mu=0.0014028292113611983, sigma=0.020884335633090778, name='recalib_L1_phase_5', latex_label='$\\\\phi^L1_5$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_phase_6": [
+            "Gaussian(mu=0.006366030934675369, sigma=0.009857416508644062, name='recalib_L1_phase_6', latex_label='$\\\\phi^L1_6$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_phase_7": [
+            "Gaussian(mu=0.006748569554384454, sigma=0.010715140205396143, name='recalib_L1_phase_7', latex_label='$\\\\phi^L1_7$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_phase_8": [
+            "Gaussian(mu=0.008642810475512835, sigma=0.008771719033689677, name='recalib_L1_phase_8', latex_label='$\\\\phi^L1_8$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_L1_phase_9": [
+            "Gaussian(mu=0.008178685058808356, sigma=0.010516392022391189, name='recalib_L1_phase_9', latex_label='$\\\\phi^L1_9$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_amplitude_0": [
+            "Gaussian(mu=-0.0009468704336117458, sigma=0.04938101282923329, name='recalib_V1_amplitude_0', latex_label='$A^V1_0$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_amplitude_1": [
+            "Gaussian(mu=0.002720079605844564, sigma=0.05038897863632023, name='recalib_V1_amplitude_1', latex_label='$A^V1_1$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_amplitude_2": [
+            "Gaussian(mu=0.005322979557698031, sigma=0.04975184343479536, name='recalib_V1_amplitude_2', latex_label='$A^V1_2$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_amplitude_3": [
+            "Gaussian(mu=-0.016455096835450368, sigma=0.04929229425405885, name='recalib_V1_amplitude_3', latex_label='$A^V1_3$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_amplitude_4": [
+            "Gaussian(mu=-0.004405941702350623, sigma=0.049395523378539606, name='recalib_V1_amplitude_4', latex_label='$A^V1_4$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_amplitude_5": [
+            "Gaussian(mu=0.001775412008319202, sigma=0.04950523655872104, name='recalib_V1_amplitude_5', latex_label='$A^V1_5$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_amplitude_6": [
+            "Gaussian(mu=-0.0012823873065388246, sigma=0.04949593263754661, name='recalib_V1_amplitude_6', latex_label='$A^V1_6$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_amplitude_7": [
+            "Gaussian(mu=7.98273154618154e-05, sigma=0.04993789506328869, name='recalib_V1_amplitude_7', latex_label='$A^V1_7$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_amplitude_8": [
+            "Gaussian(mu=0.0001764425365234286, sigma=0.0494572611029342, name='recalib_V1_amplitude_8', latex_label='$A^V1_8$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_amplitude_9": [
+            "Gaussian(mu=-0.0005898392990619783, sigma=0.04940137893056262, name='recalib_V1_amplitude_9', latex_label='$A^V1_9$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_frequency_0": [
+            "DeltaFunction(peak=19.999999999999996, name='recalib_V1_frequency_0', latex_label='$f^V1_0$', unit=None)"
+          ],
+          "priors/analytic/recalib_V1_frequency_1": [
+            "DeltaFunction(peak=30.514434824844255, name='recalib_V1_frequency_1', latex_label='$f^V1_1$', unit=None)"
+          ],
+          "priors/analytic/recalib_V1_frequency_2": [
+            "DeltaFunction(peak=46.55653663398341, name='recalib_V1_frequency_2', latex_label='$f^V1_2$', unit=None)"
+          ],
+          "priors/analytic/recalib_V1_frequency_3": [
+            "DeltaFunction(peak=71.03232013940804, name='recalib_V1_frequency_3', latex_label='$f^V1_3$', unit=None)"
+          ],
+          "priors/analytic/recalib_V1_frequency_4": [
+            "DeltaFunction(peak=108.37555516757195, name='recalib_V1_frequency_4', latex_label='$f^V1_4$', unit=None)"
+          ],
+          "priors/analytic/recalib_V1_frequency_5": [
+            "DeltaFunction(peak=165.35094073835938, name='recalib_V1_frequency_5', latex_label='$f^V1_5$', unit=None)"
+          ],
+          "priors/analytic/recalib_V1_frequency_6": [
+            "DeltaFunction(peak=252.27952521936786, name='recalib_V1_frequency_6', latex_label='$f^V1_6$', unit=None)"
+          ],
+          "priors/analytic/recalib_V1_frequency_7": [
+            "DeltaFunction(peak=384.9083564974527, name='recalib_V1_frequency_7', latex_label='$f^V1_7$', unit=None)"
+          ],
+          "priors/analytic/recalib_V1_frequency_8": [
+            "DeltaFunction(peak=587.2630478939719, name='recalib_V1_frequency_8', latex_label='$f^V1_8$', unit=None)"
+          ],
+          "priors/analytic/recalib_V1_frequency_9": [
+            "DeltaFunction(peak=895.9999999999999, name='recalib_V1_frequency_9', latex_label='$f^V1_9$', unit=None)"
+          ],
+          "priors/analytic/recalib_V1_phase_0": [
+            "Gaussian(mu=0.0014191094877812733, sigma=0.03489648464749983, name='recalib_V1_phase_0', latex_label='$\\\\phi^V1_0$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_phase_1": [
+            "Gaussian(mu=-0.0014227325072845801, sigma=0.03518296252134383, name='recalib_V1_phase_1', latex_label='$\\\\phi^V1_1$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_phase_2": [
+            "Gaussian(mu=-8.328422960872184e-05, sigma=0.03499479285182783, name='recalib_V1_phase_2', latex_label='$\\\\phi^V1_2$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_phase_3": [
+            "Gaussian(mu=-0.0048754747659533505, sigma=0.034626364377771085, name='recalib_V1_phase_3', latex_label='$\\\\phi^V1_3$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_phase_4": [
+            "Gaussian(mu=0.001371585786519228, sigma=0.0351404423449283, name='recalib_V1_phase_4', latex_label='$\\\\phi^V1_4$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_phase_5": [
+            "Gaussian(mu=-0.0015143759636557612, sigma=0.03617912517085075, name='recalib_V1_phase_5', latex_label='$\\\\phi^V1_5$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_phase_6": [
+            "Gaussian(mu=0.0012659673026091287, sigma=0.03813315619177986, name='recalib_V1_phase_6', latex_label='$\\\\phi^V1_6$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_phase_7": [
+            "Gaussian(mu=-0.002020281944538602, sigma=0.04211159204349155, name='recalib_V1_phase_7', latex_label='$\\\\phi^V1_7$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_phase_8": [
+            "Gaussian(mu=7.196340528476182e-05, sigma=0.050371552082765995, name='recalib_V1_phase_8', latex_label='$\\\\phi^V1_8$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/recalib_V1_phase_9": [
+            "Gaussian(mu=0.0016044792375110803, sigma=0.06585568867603264, name='recalib_V1_phase_9', latex_label='$\\\\phi^V1_9$', unit=None, boundary='reflective')"
+          ],
+          "priors/analytic/theta_jn": [
+            "Sine(minimum=0, maximum=3.141592653589793, name='theta_jn', latex_label='$\\\\theta_{JN}$', unit=None, boundary=None)"
+          ],
+          "priors/analytic/tilt_1": [
+            "Sine(minimum=0, maximum=3.141592653589793, name='tilt_1', latex_label='$\\\\theta_1$', unit=None, boundary=None)"
+          ],
+          "priors/analytic/tilt_2": [
+            "Sine(minimum=0, maximum=3.141592653589793, name='tilt_2', latex_label='$\\\\theta_2$', unit=None, boundary=None)"
+          ],
+          "priors/analytic/total_mass": [
+            "Constraint(minimum=60, maximum=400, name='total_mass', latex_label='$M$', unit=None)"
+          ],
+          "priors/analytic/zenith": [
+            "Sine(minimum=0, maximum=3.141592653589793, name=None, latex_label='$\\\\kappa$', unit=None, boundary=None)"
+          ],
+          "version": [
+            "bilby=1.1.5: release"
+          ]
+        },
+        "window_correction": null,
+        "generation": {
+          "fit_geometric_v4.py": "c3d93b9bd8c0be20a20b39e46b8ec28c9c876d10dd45527929ba346fa15102b9",
+          "code-sha256.json": "0fe59767c02e11a418019c6b1022629f1407289c97928df7d09cfc34bc2148e7",
+          "verify_pairwise.py": "2ee789d40e0b009df7217242917cdbc540c045dab312bdabe5415452bddf0c84",
+          "fit-plan.json": "8111314f98c93d6038844f8505b737ca33646f834e17da338fb1cb64e51a33e0",
+          "completed.json": "084c10b3f4342772f975ef2533e138f712ab85b3d36e91153a86c952ae7cc889",
+          "replay.json": "4a005ebbc36d5c6e27c751d4e1508bce39c2bedd8f040747d24fea7d3082232c",
+          "matched_zenodo_source.json": "99b961a6db6a0931934e8cd6e6381622310437c3e76db85c15c2fe2bf187da80",
+          "replay_archived.py": "8a0fa65442e7991a2a1d3ae95f1416dd0ce07d7df24aea6f49789f498a6f94fb",
+          "producer_sha256": {
+            "fit_geometric_v4.py": "c3d93b9bd8c0be20a20b39e46b8ec28c9c876d10dd45527929ba346fa15102b9",
+            "launch.py": "54415b76a120c31207243925f6c3d867a9cd98e591a478c28972a1a11ac1e047",
+            "rf_density.py": "788c5adf6195858a8261f973c0ae3f38809bfa5389536b4989926d93f4059624",
+            "precessing_recovery.py": "caccfc62c616c2380234af39eba633822befb1d5938b6f554aad772ad2513814",
+            "reuse9.py": "e50f7a6999bfe027c1b24dd821e50190c9545c91bc365e97f2175ff10924f99a",
+            "geometric_density.py": "6aeb230f6ca9817de5fd0834caa62cca3ae70ea6285fbd3efed07b578cf12de6",
+            "geometric_density_v4.py": "656cf95c91b0214c9544411ab0928b1bd1dc0983ba7058f45f16cbe08d8a7430",
+            "stage_population.py": "ab6d0e0e78a5b418b9b437d26e4f038f636ddb77ae8c5c43e613aac0e83218b0",
+            "native.py": "3dbce4e8ea7e34e33f43df0a6cc3e6f2a03ece41c3887e010d3d3ecb9ffc62bf",
+            "rf_transverse_spin.py": "65f2f15f0130cdc8c16608f38e12048ccd9da78f2d21148582f3313426fa53f8"
+          },
+          "matched_zenodo_source_sha256": "99b961a6db6a0931934e8cd6e6381622310437c3e76db85c15c2fe2bf187da80"
+        }
+      },
+      "known_issues": [
+        {
+          "issue_id": "reference_PE_robustness",
+          "status": "review_required",
+          "evidence": "Fit checks recover the recorded waveform posterior under its native prior."
+        }
+      ],
+      "provenance_gaps": [
+        "Historical waveform executable and container digest are unavailable in the fit receipt."
+      ]
+    }
+  ]
+}

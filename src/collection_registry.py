@@ -15,8 +15,11 @@ from pathlib import Path
 
 GENERIC = "accepted_for_declared_target"
 SCOPED = "accepted_for_declared_forward_priors_only"
+BOUNDED = "accepted_for_bounded_comparisons_only"
 # Native-posterior 4D leaves (mc_source, eta, chi_eff, z): spin-CDF chart, and spin prior as base measure.
-NATIVE_REDSHIFT_BACKENDS = ("native_posterior_redshift", "native_spin_base_redshift")
+GEOMETRIC4_BACKEND = "native_geometric4_archive"
+CARTESIAN_BACKEND = "native_cartesian_spin_candidate"
+NATIVE_REDSHIFT_BACKENDS = ("native_posterior_redshift", "native_spin_base_redshift", "bounded_tail_suppression")
 
 
 def _read(path):
@@ -63,6 +66,16 @@ class Collection:
             if self.manifest["family"] != "quasicircular":
                 raise ValueError("Native aligned/redshift backend requires quasicircular family")
             supported += ("z",)
+        elif self.backend == GEOMETRIC4_BACKEND:
+            if self.manifest["family"] != "quasicircular":
+                raise ValueError("Geometric4 backend requires the quasicircular family")
+            from o4b_recovery import COORDINATES
+            supported = tuple(COORDINATES)
+        elif self.backend == CARTESIAN_BACKEND:
+            if self.manifest["family"] != "quasicircular" or self.manifest.get("edition_status") != "experimental":
+                raise ValueError("Cartesian spin candidates require an experimental quasicircular collection")
+            from cartesian_spin_archive import COORDINATES
+            supported = COORDINATES
         elif self.backend != "default":
             raise ValueError("Unsupported likelihood backend")
         elif self.manifest["family"] == "eccentric":
@@ -98,10 +111,19 @@ class Collection:
                     "provenance_gaps"}
         if required - source.keys():
             raise ValueError("Missing source provenance: " + str(sorted(required - source.keys())))
-        if source["authority"] not in {"LVK", "NoahManning", "NatalieMalagon"}:
+        authority = source["authority"]
+        if authority not in {"LVK", "NoahManning", "NatalieMalagon", "NRSurCat-1 authors", "Wouters et al."}:
             raise ValueError("Source authority is outside this collection policy")
         if not {"id", "version", "review_status", "evidence"} <= source["release"].keys():
             raise ValueError("Release/review provenance is incomplete")
+        if authority == "NRSurCat-1 authors" and (source["release"]["id"], source["release"]["evidence"]) != (
+                "NRSurCat-1", "https://zenodo.org/records/8115310"):
+            raise ValueError("NRSurCat-1 authority requires the exact pinned public release")
+        if authority == "Wouters et al.":
+            from public_native_observation import WOUTERS_API, WOUTERS_REVISION
+            if (source["event"], source["release"]["version"], source["release"]["evidence"]) != (
+                    "GW170817", WOUTERS_REVISION, WOUTERS_API):
+                raise ValueError("Wouters authority requires the pinned public GW170817 release")
         if not {"name", "version"} <= source["waveform"].keys():
             raise ValueError("Waveform identity/version must be explicit (null if unknown)")
         if not {"description", "measure", "metadata_source"} <= source["priors"].keys():
@@ -148,7 +170,24 @@ class Collection:
             if not meta.is_relative_to(self.directory) or not meta.is_file() or hashlib.sha256(meta.read_bytes()).hexdigest() != fit_source["metadata_sha256"]:
                 raise ValueError("Source metadata does not match the fit's metadata_sha256: " + row["event"])
             metadata = json.loads(meta.read_text())
-        require_public_fit(self.root, row["fit"]["sha256"], row["event"], artifact=result, source_metadata=metadata)
+        certificate = require_public_fit(
+            self.root, row["fit"]["sha256"], row["event"], artifact=result, source_metadata=metadata)
+        if self.backend == GEOMETRIC4_BACKEND:
+            source = self.sources[row["source_id"]]
+            group = certificate["posterior_group"]
+            if group != result["source"]["source_group"] or group != source["analysis_label"]:
+                raise ValueError("Geometric4 public posterior group differs from the source or fit")
+            if tuple(result["fit"]["coordinates"]) != self.coordinates:
+                raise ValueError("Geometric4 physical coordinate mismatch")
+        if self.backend == CARTESIAN_BACKEND:
+            from cartesian_spin_archive import DIRECT_ROUTE, SCHEMA, STATUS
+            source = self.sources[row["source_id"]]
+            direct = certificate["cartesian_refit_lineage"]["route"] == DIRECT_ROUTE
+            if (row["acceptance"]["status"] != (SCOPED if direct else STATUS) or result.get("schema") != SCHEMA
+                    or result["source"]["source_group"] != source["analysis_label"]
+                    or certificate["posterior_group"] != source["analysis_label"]
+                    or certificate["source_file_sha256"] not in {item["sha256"] for item in source["files"]}):
+                raise ValueError("Cartesian candidate lacks its bound experimental scope or public source")
         if result.get("event") != row["event"]:
             raise ValueError("Artifact event mismatch")
         if result.get("analysis_id") != row["analysis_id"]:
@@ -160,6 +199,11 @@ class Collection:
     def evidence(self, event=None, *, analysis_id=None):
         row = self.record(event, analysis_id=analysis_id)
         proof = _verified(self.directory, row["validation"])
+        if self.backend == "bounded_tail_suppression":
+            artifact = self.artifact(analysis_id=row["analysis_id"])
+            from bounded_tail_validation import require_bounded_validation
+            require_bounded_validation(self.directory, row, artifact, proof, self.coordinates)
+            return proof
         if self.backend in NATIVE_REDSHIFT_BACKENDS and proof.get("schema") == "native-redshift-candidate-validation-v1":
             if proof.get("status") != "candidate_unvalidated":
                 raise ValueError("Native redshift candidate evidence cannot grant acceptance")
@@ -197,15 +241,38 @@ class Collection:
                 raise ValueError("Incomplete standard 2D marginal evidence")
             if not case.get("prior") or not case.get("split"):
                 raise ValueError("Validation prior/split must be explicit")
+        if self.backend == CARTESIAN_BACKEND:
+            artifact = self.artifact(analysis_id=row["analysis_id"])
+            scoped = row["acceptance"]["status"] == SCOPED
+            if (proof["status"] != ("pass" if scoped else "candidate") or proof["scope"] != row["acceptance"]["scope"]
+                    or proof["reference_sha256"] != artifact["fit"]["reference_sha256"]
+                    or proof["archive_result_sha256"] != artifact["upstream_fit_sha256"]):
+                raise ValueError("Cartesian validation must bind the archived candidate and its scope")
+            if scoped:
+                from cartesian_repair_evidence import verify_repair_evidence
+                verify_repair_evidence(self.directory, self.coordinates, artifact, proof)
+        if self.backend == GEOMETRIC4_BACKEND:
+            from geometric4_archive import verify_repeat_validation, verify_validation
+            artifact = self.artifact(analysis_id=row["analysis_id"])
+            verify_validation(row, artifact, proof)
+            verify_repeat_validation(row, artifact, proof, self.sources[row["source_id"]])
         return proof
 
     def fit(self, event=None, *, analysis_id=None, allow_scoped=False,
-            allow_candidate=False, acknowledge_source_issues=False):
+            allow_candidate=False, acknowledge_source_issues=False, grid_directory=None):
         row = self.record(event, analysis_id=analysis_id)
         status = row["acceptance"]["status"]
-        if status == SCOPED and not allow_scoped:
-            raise ValueError("Prior-scoped fit: explicitly acknowledge the declared scope")
-        if status not in {GENERIC, SCOPED} and not allow_candidate:
+        if self.backend == CARTESIAN_BACKEND:
+            from cartesian_spin_archive import STATUS
+            if status != SCOPED and (status != STATUS or not allow_candidate):
+                raise ValueError("Cartesian spin refits require explicit experimental candidate access")
+        if self.backend == GEOMETRIC4_BACKEND:
+            from geometric4_archive import require_native_scope
+            require_native_scope(row)
+        if status in {SCOPED, BOUNDED} and not allow_scoped:
+            label = "Bounded-comparison" if status == BOUNDED else "Prior-scoped"
+            raise ValueError(label + " fit: explicitly acknowledge the declared scope")
+        if status not in {GENERIC, SCOPED, BOUNDED} and not allow_candidate:
             raise ValueError("Fit is not accepted for recovery: " + status)
         source = self.sources[row["source_id"]]
         flagged = [i for i in source["known_issues"] if isinstance(i, dict)
@@ -213,10 +280,21 @@ class Collection:
         if flagged and not acknowledge_source_issues:
             raise ValueError("Source PE has unresolved issue provenance; acknowledge_source_issues=True is required")
         artifact = self.artifact(analysis_id=row["analysis_id"])
-        if status in {GENERIC, SCOPED}:
+        if status in {GENERIC, SCOPED, BOUNDED}:
             proof = self.evidence(analysis_id=row["analysis_id"])
             if proof.get("status") != "pass":
                 raise ValueError("Accepted fit lacks passing recovery evidence")
+        if self.backend == GEOMETRIC4_BACKEND:
+            if grid_directory is None:
+                raise ValueError("The validated Geometric4 model requires its archived distance grid")
+            from o4b_recovery import restore_external_distance_grid
+            return restore_external_distance_grid(artifact, grid_directory)
+        if self.backend == CARTESIAN_BACKEND:
+            from cartesian_spin_archive import enforce_verified_mass_support, restore, verify_evaluation_prior
+            verify_evaluation_prior(self.root, artifact)
+            model = restore(artifact, grid_directory)
+            enforce_verified_mass_support(self.root, artifact, model)
+            return model
         return artifact.get("fit", artifact)
 
     def log_likelihood(self, event, points, **policy):
@@ -229,12 +307,21 @@ class Collection:
         x = np.asarray(points, dtype=float)
         if x.ndim == 0 or x.shape[-1] != len(self.coordinates):
             raise ValueError("Expected coordinates " + repr(self.coordinates))
+        if self.backend == GEOMETRIC4_BACKEND:
+            from geometric4_archive import log_likelihood
+            return log_likelihood(self, event, x, **policy)
         fit = self.fit(event, **policy)
+        if self.backend == CARTESIAN_BACKEND:
+            from cartesian_spin_archive import evaluate
+            return evaluate(x, fit)
         if self.backend == "native_posterior_redshift":
             from native_posterior_redshift import log_likelihood_x
             return log_likelihood_x(x, fit)
         if self.backend == "native_spin_base_redshift":
             from native_spin_base_redshift import log_likelihood_x
+            return log_likelihood_x(x, fit)
+        if self.backend == "bounded_tail_suppression":
+            from bounded_tail_runtime import log_likelihood_x
             return log_likelihood_x(x, fit)
         if self.manifest["family"] == "quasicircular":
             from bounded_fit import log_shape

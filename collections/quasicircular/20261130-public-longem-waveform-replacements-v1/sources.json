@@ -1,0 +1,1070 @@
+{
+  "schema": "nal-sources-v1",
+  "analyses": [
+    {
+      "analysis_id": "GW240915_105151__public_longem_waveform_4d",
+      "event": "GW240915_105151",
+      "authority": "LVK",
+      "analysis_label": "C00:IMRPhenomXPHM-SpinTaylor",
+      "release": {
+        "id": "20348005",
+        "version": "record:20348005",
+        "review_status": "public_release_checksum_verified",
+        "evidence": [
+          "10.5281/zenodo.20348005",
+          "https://zenodo.org/api/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240915_105151-combined_PEDataRelease.hdf5/content"
+        ]
+      },
+      "waveform": {
+        "name": "C00:IMRPhenomXPHM-SpinTaylor",
+        "version": null
+      },
+      "files": [
+        {
+          "host": "public-release",
+          "path": "https://zenodo.org/api/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240915_105151-combined_PEDataRelease.hdf5/content",
+          "sha256": "8a555b4b0b92bf15f44d5f3f3385264012020547491997423c75f529c6995c25",
+          "role": "native_joint_posterior"
+        }
+      ],
+      "priors": {
+        "description": "Original public native retained and conditional nuisance priors; spin prior cancels through the base measure",
+        "measure": "Native detector masses, distance and isotropic spin prior; see source metadata",
+        "metadata_source": "source_metadata/GW240915_105151__public_longem_waveform_4d.json"
+      },
+      "settings": {
+        "coordinate_cosmology": {
+          "H0": 67.9,
+          "Om0": 0.3065,
+          "Tcmb0": 0.0
+        },
+        "native_prior_contract": {
+          "schema": "aligned-redshift-native-prior-v1",
+          "event": "GW240915_105151",
+          "coordinate_order": [
+            "mc_source",
+            "eta",
+            "chi_eff",
+            "z"
+          ],
+          "analysis_support": {
+            "a1max": 0.99,
+            "a2max": 0.99,
+            "amax": 0.99,
+            "q_min": 0.06,
+            "q_max": 1.0,
+            "mc_det_min": 8.927820765165977,
+            "mc_det_max": 9.5,
+            "z_min": 0.0022609665570097895,
+            "z_max": 0.7802066652100136,
+            "mc_min": 5.015047376037518,
+            "mc_max": 9.478569271868007,
+            "m1_det_min": 1.0,
+            "m1_det_max": 1000.0,
+            "m2_det_min": 1.0,
+            "m2_det_max": 1000.0
+          },
+          "spin_caps": [
+            0.99,
+            0.99
+          ],
+          "spin_quadrature_order": 128,
+          "distance_prior": {
+            "kind": "UniformSourceFrame",
+            "analytic": "bilby.gw.prior.UniformSourceFrame(minimum=10.0, maximum=5000.0, cosmology='Planck15_LAL', name='luminosity_distance', latex_label='$d_L$', unit='Mpc', boundary=None)",
+            "status": "explicit_serialized_analytic_prior"
+          },
+          "common_cosmology": {
+            "H0": 67.9,
+            "Om0": 0.3065,
+            "Tcmb0": 0.0
+          },
+          "native_settings": {
+            "priors/analytic/H1_time": [
+              "Uniform(minimum=1410432728.9587162, maximum=1410432729.158716, name='H1_time', latex_label='$t_H$', unit='$s$', boundary=None)"
+            ],
+            "priors/analytic/a_1": [
+              "Uniform(minimum=0, maximum=0.99, name='a_1', latex_label='$a_1$', unit=None, boundary=None)"
+            ],
+            "priors/analytic/a_2": [
+              "Uniform(minimum=0, maximum=0.99, name='a_2', latex_label='$a_2$', unit=None, boundary=None)"
+            ],
+            "priors/analytic/azimuth": [
+              "Uniform(minimum=0, maximum=6.283185307179586, name=None, latex_label='$\\\\epsilon$', unit=None, boundary='periodic')"
+            ],
+            "priors/analytic/chirp_mass": [
+              "bilby.gw.prior.UniformInComponentsChirpMass(minimum=8.927820765165977, maximum=9.5, name='chirp_mass', latex_label='$\\\\mathcal{M}$', unit='$M_\\\\{\\\\{\\\\odot\\\\}\\\\}$', boundary=None)"
+            ],
+            "priors/analytic/luminosity_distance": [
+              "bilby.gw.prior.UniformSourceFrame(minimum=10.0, maximum=5000.0, cosmology='Planck15_LAL', name='luminosity_distance', latex_label='$d_L$', unit='Mpc', boundary=None)"
+            ],
+            "priors/analytic/mass_1": [
+              "Constraint(minimum=1, maximum=1000, name='mass_1', latex_label='$m_1$', unit=None)"
+            ],
+            "priors/analytic/mass_2": [
+              "Constraint(minimum=1, maximum=1000, name='mass_2', latex_label='$m_2$', unit=None)"
+            ],
+            "priors/analytic/mass_ratio": [
+              "bilby.gw.prior.UniformInComponentsMassRatio(minimum=0.06, maximum=1.0, name='mass_ratio', latex_label='$q$', unit=None, boundary=None, equal_mass=False)"
+            ],
+            "priors/analytic/phase": [
+              "Uniform(minimum=0, maximum=6.283185307179586, name='phase', latex_label='$\\\\phi$', unit=None, boundary='periodic')"
+            ],
+            "priors/analytic/phi_12": [
+              "Uniform(minimum=0, maximum=6.283185307179586, name='phi_12', latex_label='$\\\\Delta\\\\phi$', unit=None, boundary='periodic')"
+            ],
+            "priors/analytic/phi_jl": [
+              "Uniform(minimum=0, maximum=6.283185307179586, name='phi_jl', latex_label='$\\\\phi_{JL}$', unit=None, boundary='periodic')"
+            ],
+            "priors/analytic/psi": [
+              "Uniform(minimum=0, maximum=3.141592653589793, name='psi', latex_label='$\\\\psi$', unit=None, boundary='periodic')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_0": [
+              "Gaussian(mu=-0.0015983799324130303, sigma=0.019115884036914405, name='recalib_H1_amplitude_0', latex_label='$A^H1_0$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_1": [
+              "Gaussian(mu=-0.014953305207898655, sigma=0.032421360476704575, name='recalib_H1_amplitude_1', latex_label='$A^H1_1$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_2": [
+              "Gaussian(mu=-0.00932144041257542, sigma=0.02191331851956083, name='recalib_H1_amplitude_2', latex_label='$A^H1_2$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_3": [
+              "Gaussian(mu=-0.0072049457804183314, sigma=0.018742715102745416, name='recalib_H1_amplitude_3', latex_label='$A^H1_3$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_4": [
+              "Gaussian(mu=0.0016201268308689218, sigma=0.018965981111198092, name='recalib_H1_amplitude_4', latex_label='$A^H1_4$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_5": [
+              "Gaussian(mu=0.005443102737263651, sigma=0.007765153447972883, name='recalib_H1_amplitude_5', latex_label='$A^H1_5$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_6": [
+              "Gaussian(mu=-0.0009170387598968683, sigma=0.004472314461670562, name='recalib_H1_amplitude_6', latex_label='$A^H1_6$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_7": [
+              "Gaussian(mu=0.0013049194485337976, sigma=0.006671423527548592, name='recalib_H1_amplitude_7', latex_label='$A^H1_7$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_8": [
+              "Gaussian(mu=-0.001272963399014142, sigma=0.0099578080888488, name='recalib_H1_amplitude_8', latex_label='$A^H1_8$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_9": [
+              "Gaussian(mu=0.0004338184467019429, sigma=0.014564108150974718, name='recalib_H1_amplitude_9', latex_label='$A^H1_9$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_frequency_0": [
+              "DeltaFunction(peak=19.999999999999996, name='recalib_H1_frequency_0', latex_label='$f^H1_0$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_1": [
+              "DeltaFunction(peak=32.957412509367586, name='recalib_H1_frequency_1', latex_label='$f^H1_1$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_2": [
+              "DeltaFunction(peak=54.30955196563093, name='recalib_H1_frequency_2', latex_label='$f^H1_2$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_3": [
+              "DeltaFunction(peak=89.4951153665117, name='recalib_H1_frequency_3', latex_label='$f^H1_3$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_4": [
+              "DeltaFunction(peak=147.47637173537842, name='recalib_H1_frequency_4', latex_label='$f^H1_4$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_5": [
+              "DeltaFunction(peak=243.0219809333853, name='recalib_H1_frequency_5', latex_label='$f^H1_5$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_6": [
+              "DeltaFunction(peak=400.4687837232622, name='recalib_H1_frequency_6', latex_label='$f^H1_6$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_7": [
+              "DeltaFunction(peak=659.9207451146127, name='recalib_H1_frequency_7', latex_label='$f^H1_7$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_8": [
+              "DeltaFunction(peak=1087.4640110115768, name='recalib_H1_frequency_8', latex_label='$f^H1_8$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_9": [
+              "DeltaFunction(peak=1792.0, name='recalib_H1_frequency_9', latex_label='$f^H1_9$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_phase_0": [
+              "Gaussian(mu=-0.025788715564142046, sigma=0.028749733578537072, name='recalib_H1_phase_0', latex_label='$\\\\phi^H1_0$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_1": [
+              "Gaussian(mu=0.012452517787355354, sigma=0.017654716855482, name='recalib_H1_phase_1', latex_label='$\\\\phi^H1_1$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_2": [
+              "Gaussian(mu=0.006549893842809113, sigma=0.02109774378848745, name='recalib_H1_phase_2', latex_label='$\\\\phi^H1_2$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_3": [
+              "Gaussian(mu=0.006744602101556996, sigma=0.026495033842048574, name='recalib_H1_phase_3', latex_label='$\\\\phi^H1_3$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_4": [
+              "Gaussian(mu=0.02078006323149688, sigma=0.011527383297893441, name='recalib_H1_phase_4', latex_label='$\\\\phi^H1_4$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_5": [
+              "Gaussian(mu=0.001844839276860225, sigma=0.004215833461104833, name='recalib_H1_phase_5', latex_label='$\\\\phi^H1_5$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_6": [
+              "Gaussian(mu=0.0009394066817074824, sigma=0.00497819213405277, name='recalib_H1_phase_6', latex_label='$\\\\phi^H1_6$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_7": [
+              "Gaussian(mu=0.007600528438733837, sigma=0.006990493703836225, name='recalib_H1_phase_7', latex_label='$\\\\phi^H1_7$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_8": [
+              "Gaussian(mu=0.009329707934570346, sigma=0.007584951394906059, name='recalib_H1_phase_8', latex_label='$\\\\phi^H1_8$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_9": [
+              "Gaussian(mu=0.016212751470252883, sigma=0.01452760833715647, name='recalib_H1_phase_9', latex_label='$\\\\phi^H1_9$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_0": [
+              "Gaussian(mu=-0.0017049999999999566, sigma=0.022954000000000026, name='recalib_V1_amplitude_0', latex_label='$A^V1_0$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_1": [
+              "Gaussian(mu=-0.0002639896980288152, sigma=0.023188327452941238, name='recalib_V1_amplitude_1', latex_label='$A^V1_1$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_2": [
+              "Gaussian(mu=0.0012804340541179658, sigma=0.023092397122510273, name='recalib_V1_amplitude_2', latex_label='$A^V1_2$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_3": [
+              "Gaussian(mu=0.0006311732937463577, sigma=0.022720066587503276, name='recalib_V1_amplitude_3', latex_label='$A^V1_3$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_4": [
+              "Gaussian(mu=-0.0036178459845303394, sigma=0.021543011576357116, name='recalib_V1_amplitude_4', latex_label='$A^V1_4$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_5": [
+              "Gaussian(mu=0.0013509343257762732, sigma=0.022691665348693688, name='recalib_V1_amplitude_5', latex_label='$A^V1_5$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_6": [
+              "Gaussian(mu=0.0010932762607488249, sigma=0.020333717889471314, name='recalib_V1_amplitude_6', latex_label='$A^V1_6$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_7": [
+              "Gaussian(mu=0.0018011624518160735, sigma=0.02049234324769664, name='recalib_V1_amplitude_7', latex_label='$A^V1_7$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_8": [
+              "Gaussian(mu=0.0029809119895796467, sigma=0.021170775650695618, name='recalib_V1_amplitude_8', latex_label='$A^V1_8$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_9": [
+              "Gaussian(mu=0.002164000000000055, sigma=0.023441999999999963, name='recalib_V1_amplitude_9', latex_label='$A^V1_9$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_frequency_0": [
+              "DeltaFunction(peak=19.999999999999996, name='recalib_V1_frequency_0', latex_label='$f^V1_0$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_frequency_1": [
+              "DeltaFunction(peak=32.957412509367586, name='recalib_V1_frequency_1', latex_label='$f^V1_1$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_frequency_2": [
+              "DeltaFunction(peak=54.30955196563093, name='recalib_V1_frequency_2', latex_label='$f^V1_2$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_frequency_3": [
+              "DeltaFunction(peak=89.4951153665117, name='recalib_V1_frequency_3', latex_label='$f^V1_3$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_frequency_4": [
+              "DeltaFunction(peak=147.47637173537842, name='recalib_V1_frequency_4', latex_label='$f^V1_4$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_frequency_5": [
+              "DeltaFunction(peak=243.0219809333853, name='recalib_V1_frequency_5', latex_label='$f^V1_5$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_frequency_6": [
+              "DeltaFunction(peak=400.4687837232622, name='recalib_V1_frequency_6', latex_label='$f^V1_6$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_frequency_7": [
+              "DeltaFunction(peak=659.9207451146127, name='recalib_V1_frequency_7', latex_label='$f^V1_7$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_frequency_8": [
+              "DeltaFunction(peak=1087.4640110115768, name='recalib_V1_frequency_8', latex_label='$f^V1_8$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_frequency_9": [
+              "DeltaFunction(peak=1792.0, name='recalib_V1_frequency_9', latex_label='$f^V1_9$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_phase_0": [
+              "Gaussian(mu=-0.0008619999999999999, sigma=0.024909999999999998, name='recalib_V1_phase_0', latex_label='$\\\\phi^V1_0$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_phase_1": [
+              "Gaussian(mu=0.0018593105221787758, sigma=0.03338196002546249, name='recalib_V1_phase_1', latex_label='$\\\\phi^V1_1$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_phase_2": [
+              "Gaussian(mu=0.00024416888562551814, sigma=0.033177072381110576, name='recalib_V1_phase_2', latex_label='$\\\\phi^V1_2$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_phase_3": [
+              "Gaussian(mu=0.0003275977678200172, sigma=0.02653091806785309, name='recalib_V1_phase_3', latex_label='$\\\\phi^V1_3$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_phase_4": [
+              "Gaussian(mu=0.0004667795825660448, sigma=0.02973752188144876, name='recalib_V1_phase_4', latex_label='$\\\\phi^V1_4$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_phase_5": [
+              "Gaussian(mu=0.004035627542581247, sigma=0.035356248605862055, name='recalib_V1_phase_5', latex_label='$\\\\phi^V1_5$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_phase_6": [
+              "Gaussian(mu=0.000929534881322909, sigma=0.03945304670737455, name='recalib_V1_phase_6', latex_label='$\\\\phi^V1_6$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_phase_7": [
+              "Gaussian(mu=0.00021726588950982722, sigma=0.06120213118332694, name='recalib_V1_phase_7', latex_label='$\\\\phi^V1_7$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_phase_8": [
+              "Gaussian(mu=0.002413863736453785, sigma=0.09214613626427844, name='recalib_V1_phase_8', latex_label='$\\\\phi^V1_8$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_phase_9": [
+              "Gaussian(mu=-0.0014470000000000002, sigma=0.109218, name='recalib_V1_phase_9', latex_label='$\\\\phi^V1_9$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/theta_jn": [
+              "Sine(minimum=0, maximum=3.141592653589793, name='theta_jn', latex_label='$\\\\theta_{JN}$', unit=None, boundary=None)"
+            ],
+            "priors/analytic/tilt_1": [
+              "Sine(minimum=0, maximum=3.141592653589793, name='tilt_1', latex_label='$\\\\theta_1$', unit=None, boundary=None)"
+            ],
+            "priors/analytic/tilt_2": [
+              "Sine(minimum=0, maximum=3.141592653589793, name='tilt_2', latex_label='$\\\\theta_2$', unit=None, boundary=None)"
+            ],
+            "priors/analytic/zenith": [
+              "Sine(minimum=0, maximum=3.141592653589793, name=None, latex_label='$\\\\kappa$', unit=None, boundary=None)"
+            ]
+          },
+          "conditional_nuisance": "Original released PE conditional nuisance prior."
+        }
+      },
+      "known_issues": [
+        {
+          "issue_id": "source_analysis_provenance",
+          "status": "review_required",
+          "evidence": "Public eligibility does not certify source waveform systematics"
+        }
+      ],
+      "provenance_gaps": [
+        "Scoped validation outcomes are recorded for every split."
+      ]
+    },
+    {
+      "analysis_id": "GW241111_111552__public_longem_waveform_4d",
+      "event": "GW241111_111552",
+      "authority": "LVK",
+      "analysis_label": "C00:IMRPhenomXPNR",
+      "release": {
+        "id": "20348005",
+        "version": "record:20348005",
+        "review_status": "public_release_checksum_verified",
+        "evidence": [
+          "10.5281/zenodo.20348005",
+          "https://zenodo.org/api/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241111_111552-combined_PEDataRelease.hdf5/content"
+        ]
+      },
+      "waveform": {
+        "name": "C00:IMRPhenomXPNR",
+        "version": null
+      },
+      "files": [
+        {
+          "host": "public-release",
+          "path": "https://zenodo.org/api/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241111_111552-combined_PEDataRelease.hdf5/content",
+          "sha256": "62caa9a301d7a3874b211655ab2f8bd2e73162095096efc61c5779d863dddfd1",
+          "role": "native_joint_posterior"
+        }
+      ],
+      "priors": {
+        "description": "Original public native retained and conditional nuisance priors; spin prior cancels through the base measure",
+        "measure": "Native detector masses, distance and isotropic spin prior; see source metadata",
+        "metadata_source": "source_metadata/GW241111_111552__public_longem_waveform_4d.json"
+      },
+      "settings": {
+        "coordinate_cosmology": {
+          "H0": 67.9,
+          "Om0": 0.3065,
+          "Tcmb0": 0.0
+        },
+        "native_prior_contract": {
+          "schema": "aligned-redshift-native-prior-v1",
+          "event": "GW241111_111552",
+          "coordinate_order": [
+            "mc_source",
+            "eta",
+            "chi_eff",
+            "z"
+          ],
+          "analysis_support": {
+            "a1max": 0.99,
+            "a2max": 0.99,
+            "amax": 0.99,
+            "q_min": 0.05,
+            "q_max": 1.0,
+            "mc_det_min": 21.480994775687417,
+            "mc_det_max": 28.083926319337888,
+            "z_min": 0.0022609665570097895,
+            "z_max": 0.5042200988403193,
+            "mc_min": 14.280486474185675,
+            "mc_max": 28.020572741461187,
+            "m1_det_min": 1.0,
+            "m1_det_max": 1000.0,
+            "m2_det_min": 1.0,
+            "m2_det_max": 1000.0
+          },
+          "spin_caps": [
+            0.99,
+            0.99
+          ],
+          "spin_quadrature_order": 128,
+          "distance_prior": {
+            "kind": "UniformSourceFrame",
+            "analytic": "bilby.gw.prior.UniformSourceFrame(minimum=10.0, maximum=2943.4971, cosmology='Planck15_LAL', name='luminosity_distance', latex_label='$d_L$', unit='Mpc', boundary=None)",
+            "status": "explicit_serialized_analytic_prior"
+          },
+          "common_cosmology": {
+            "H0": 67.9,
+            "Om0": 0.3065,
+            "Tcmb0": 0.0
+          },
+          "native_settings": {
+            "priors/analytic/H1_time": [
+              "Uniform(minimum=1415358970.469824, maximum=1415358970.669824, name='H1_time', latex_label='$t_H$', unit='$s$', boundary=None)"
+            ],
+            "priors/analytic/a_1": [
+              "Uniform(minimum=0, maximum=0.99, name='a_1', latex_label='$a_1$', unit=None, boundary=None)"
+            ],
+            "priors/analytic/a_2": [
+              "Uniform(minimum=0, maximum=0.99, name='a_2', latex_label='$a_2$', unit=None, boundary=None)"
+            ],
+            "priors/analytic/azimuth": [
+              "Uniform(minimum=0, maximum=6.283185307179586, name=None, latex_label='$\\\\epsilon$', unit=None, boundary='periodic')"
+            ],
+            "priors/analytic/chirp_mass": [
+              "bilby.gw.prior.UniformInComponentsChirpMass(minimum=21.480994775687417, maximum=28.083926319337888, name='chirp_mass', latex_label='$\\\\mathcal{M}$', unit='$M_\\\\{\\\\{\\\\odot\\\\}\\\\}$', boundary=None)"
+            ],
+            "priors/analytic/luminosity_distance": [
+              "bilby.gw.prior.UniformSourceFrame(minimum=10.0, maximum=2943.4971, cosmology='Planck15_LAL', name='luminosity_distance', latex_label='$d_L$', unit='Mpc', boundary=None)"
+            ],
+            "priors/analytic/mass_1": [
+              "Constraint(minimum=1, maximum=1000, name='mass_1', latex_label='$m_1$', unit=None)"
+            ],
+            "priors/analytic/mass_2": [
+              "Constraint(minimum=1, maximum=1000, name='mass_2', latex_label='$m_2$', unit=None)"
+            ],
+            "priors/analytic/mass_ratio": [
+              "bilby.gw.prior.UniformInComponentsMassRatio(minimum=0.05, maximum=1.0, name='mass_ratio', latex_label='$q$', unit=None, boundary=None, equal_mass=False)"
+            ],
+            "priors/analytic/phase": [
+              "Uniform(minimum=0, maximum=6.283185307179586, name='phase', latex_label='$\\\\phi$', unit=None, boundary='periodic')"
+            ],
+            "priors/analytic/phi_12": [
+              "Uniform(minimum=0, maximum=6.283185307179586, name='phi_12', latex_label='$\\\\Delta\\\\phi$', unit=None, boundary='periodic')"
+            ],
+            "priors/analytic/phi_jl": [
+              "Uniform(minimum=0, maximum=6.283185307179586, name='phi_jl', latex_label='$\\\\phi_{JL}$', unit=None, boundary='periodic')"
+            ],
+            "priors/analytic/psi": [
+              "Uniform(minimum=0, maximum=3.141592653589793, name='psi', latex_label='$\\\\psi$', unit=None, boundary='periodic')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_0": [
+              "Gaussian(mu=-0.004515341198202099, sigma=0.013771862294834087, name='recalib_H1_amplitude_0', latex_label='$A^H1_0$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_1": [
+              "Gaussian(mu=-0.019597043156353664, sigma=0.019476319921770516, name='recalib_H1_amplitude_1', latex_label='$A^H1_1$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_2": [
+              "Gaussian(mu=0.00042213624796678717, sigma=0.01756587680318444, name='recalib_H1_amplitude_2', latex_label='$A^H1_2$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_3": [
+              "Gaussian(mu=-0.0011585789377012623, sigma=0.011964742669512444, name='recalib_H1_amplitude_3', latex_label='$A^H1_3$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_4": [
+              "Gaussian(mu=-0.01570110541974188, sigma=0.013128267514295869, name='recalib_H1_amplitude_4', latex_label='$A^H1_4$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_5": [
+              "Gaussian(mu=-0.003491929794698197, sigma=0.013269716121410919, name='recalib_H1_amplitude_5', latex_label='$A^H1_5$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_6": [
+              "Gaussian(mu=0.005506118505510546, sigma=0.0065614341988904385, name='recalib_H1_amplitude_6', latex_label='$A^H1_6$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_7": [
+              "Gaussian(mu=-0.0009507182522731074, sigma=0.0038073360280703765, name='recalib_H1_amplitude_7', latex_label='$A^H1_7$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_8": [
+              "Gaussian(mu=-0.001140638787888779, sigma=0.004814027938298795, name='recalib_H1_amplitude_8', latex_label='$A^H1_8$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_9": [
+              "Gaussian(mu=0.0004909650423802545, sigma=0.007450889403271718, name='recalib_H1_amplitude_9', latex_label='$A^H1_9$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_frequency_0": [
+              "DeltaFunction(peak=19.999999999999996, name='recalib_H1_frequency_0', latex_label='$f^H1_0$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_1": [
+              "DeltaFunction(peak=30.514434824844255, name='recalib_H1_frequency_1', latex_label='$f^H1_1$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_2": [
+              "DeltaFunction(peak=46.55653663398342, name='recalib_H1_frequency_2', latex_label='$f^H1_2$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_3": [
+              "DeltaFunction(peak=71.03232013940806, name='recalib_H1_frequency_3', latex_label='$f^H1_3$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_4": [
+              "DeltaFunction(peak=108.37555516757195, name='recalib_H1_frequency_4', latex_label='$f^H1_4$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_5": [
+              "DeltaFunction(peak=165.35094073835938, name='recalib_H1_frequency_5', latex_label='$f^H1_5$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_6": [
+              "DeltaFunction(peak=252.27952521936786, name='recalib_H1_frequency_6', latex_label='$f^H1_6$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_7": [
+              "DeltaFunction(peak=384.9083564974527, name='recalib_H1_frequency_7', latex_label='$f^H1_7$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_8": [
+              "DeltaFunction(peak=587.2630478939718, name='recalib_H1_frequency_8', latex_label='$f^H1_8$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_9": [
+              "DeltaFunction(peak=895.9999999999999, name='recalib_H1_frequency_9', latex_label='$f^H1_9$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_phase_0": [
+              "Gaussian(mu=-0.018960485182166385, sigma=0.023124575200427887, name='recalib_H1_phase_0', latex_label='$\\\\phi^H1_0$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_1": [
+              "Gaussian(mu=0.008220763991117309, sigma=0.026063551819717822, name='recalib_H1_phase_1', latex_label='$\\\\phi^H1_1$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_2": [
+              "Gaussian(mu=0.007264728632580875, sigma=0.01399054364898328, name='recalib_H1_phase_2', latex_label='$\\\\phi^H1_2$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_3": [
+              "Gaussian(mu=-0.008894911763623047, sigma=0.012954322466468991, name='recalib_H1_phase_3', latex_label='$\\\\phi^H1_3$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_4": [
+              "Gaussian(mu=0.009866000793503119, sigma=0.01597301517580219, name='recalib_H1_phase_4', latex_label='$\\\\phi^H1_4$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_5": [
+              "Gaussian(mu=0.01740851036728939, sigma=0.008281969319422123, name='recalib_H1_phase_5', latex_label='$\\\\phi^H1_5$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_6": [
+              "Gaussian(mu=0.001335195112166923, sigma=0.00395761521725196, name='recalib_H1_phase_6', latex_label='$\\\\phi^H1_6$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_7": [
+              "Gaussian(mu=0.0009291857927008161, sigma=0.004450322985105379, name='recalib_H1_phase_7', latex_label='$\\\\phi^H1_7$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_8": [
+              "Gaussian(mu=0.007302298630739613, sigma=0.005528931715038757, name='recalib_H1_phase_8', latex_label='$\\\\phi^H1_8$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_9": [
+              "Gaussian(mu=0.007806616969704267, sigma=0.0058296599604393436, name='recalib_H1_phase_9', latex_label='$\\\\phi^H1_9$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_0": [
+              "Gaussian(mu=0.0007130521281371475, sigma=0.006828590916417446, name='recalib_L1_amplitude_0', latex_label='$A^L1_0$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_1": [
+              "Gaussian(mu=-0.0005961189416249136, sigma=0.011010805873889447, name='recalib_L1_amplitude_1', latex_label='$A^L1_1$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_2": [
+              "Gaussian(mu=0.0017255439060511269, sigma=0.011308292258726586, name='recalib_L1_amplitude_2', latex_label='$A^L1_2$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_3": [
+              "Gaussian(mu=0.004080398043522748, sigma=0.010606672501617587, name='recalib_L1_amplitude_3', latex_label='$A^L1_3$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_4": [
+              "Gaussian(mu=0.003380490444466204, sigma=0.014047122734867502, name='recalib_L1_amplitude_4', latex_label='$A^L1_4$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_5": [
+              "Gaussian(mu=0.0007780313111294779, sigma=0.017193501439396477, name='recalib_L1_amplitude_5', latex_label='$A^L1_5$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_6": [
+              "Gaussian(mu=-0.0008245960206296568, sigma=0.011609624470180432, name='recalib_L1_amplitude_6', latex_label='$A^L1_6$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_7": [
+              "Gaussian(mu=-0.0006054284831606858, sigma=0.006330711341344736, name='recalib_L1_amplitude_7', latex_label='$A^L1_7$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_8": [
+              "Gaussian(mu=-0.00014458077275306973, sigma=0.0056447374599339515, name='recalib_L1_amplitude_8', latex_label='$A^L1_8$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_9": [
+              "Gaussian(mu=-0.0003237341107117977, sigma=0.008350227546494116, name='recalib_L1_amplitude_9', latex_label='$A^L1_9$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_frequency_0": [
+              "DeltaFunction(peak=30.000000000000004, name='recalib_L1_frequency_0', latex_label='$f^L1_0$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_frequency_1": [
+              "DeltaFunction(peak=43.755323002459484, name='recalib_L1_frequency_1', latex_label='$f^L1_1$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_frequency_2": [
+              "DeltaFunction(peak=63.817609701651975, name='recalib_L1_frequency_2', latex_label='$f^L1_2$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_frequency_3": [
+              "DeltaFunction(peak=93.07867085802246, name='recalib_L1_frequency_3', latex_label='$f^L1_3$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_frequency_4": [
+              "DeltaFunction(peak=135.7562436010795, name='recalib_L1_frequency_4', latex_label='$f^L1_4$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_frequency_5": [
+              "DeltaFunction(peak=198.00194294552685, name='recalib_L1_frequency_5', latex_label='$f^L1_5$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_frequency_6": [
+              "DeltaFunction(peak=288.7879656232027, name='recalib_L1_frequency_6', latex_label='$f^L1_6$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_frequency_7": [
+              "DeltaFunction(peak=421.20035716888, name='recalib_L1_frequency_7', latex_label='$f^L1_7$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_frequency_8": [
+              "DeltaFunction(peak=614.325255889188, name='recalib_L1_frequency_8', latex_label='$f^L1_8$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_frequency_9": [
+              "DeltaFunction(peak=895.9999999999999, name='recalib_L1_frequency_9', latex_label='$f^L1_9$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_phase_0": [
+              "Gaussian(mu=-0.0029361843657001374, sigma=0.007402537188850031, name='recalib_L1_phase_0', latex_label='$\\\\phi^L1_0$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_phase_1": [
+              "Gaussian(mu=-0.0014700296791103989, sigma=0.006576290445435462, name='recalib_L1_phase_1', latex_label='$\\\\phi^L1_1$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_phase_2": [
+              "Gaussian(mu=-0.0008111164913543177, sigma=0.00890051370696728, name='recalib_L1_phase_2', latex_label='$\\\\phi^L1_2$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_phase_3": [
+              "Gaussian(mu=-0.003022596207166306, sigma=0.01842571667206287, name='recalib_L1_phase_3', latex_label='$\\\\phi^L1_3$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_phase_4": [
+              "Gaussian(mu=-0.004425507195926849, sigma=0.02496973262186149, name='recalib_L1_phase_4', latex_label='$\\\\phi^L1_4$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_phase_5": [
+              "Gaussian(mu=-0.0024326661587546227, sigma=0.014427256531846235, name='recalib_L1_phase_5', latex_label='$\\\\phi^L1_5$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_phase_6": [
+              "Gaussian(mu=-4.505615057282443e-05, sigma=0.006868359103898952, name='recalib_L1_phase_6', latex_label='$\\\\phi^L1_6$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_phase_7": [
+              "Gaussian(mu=-0.0010232904522583272, sigma=0.005287443282293062, name='recalib_L1_phase_7', latex_label='$\\\\phi^L1_7$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_phase_8": [
+              "Gaussian(mu=-0.004153176696560683, sigma=0.006040385097969692, name='recalib_L1_phase_8', latex_label='$\\\\phi^L1_8$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_phase_9": [
+              "Gaussian(mu=-0.005811802922772962, sigma=0.008019937315351814, name='recalib_L1_phase_9', latex_label='$\\\\phi^L1_9$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/theta_jn": [
+              "Sine(minimum=0, maximum=3.141592653589793, name='theta_jn', latex_label='$\\\\theta_{JN}$', unit=None, boundary=None)"
+            ],
+            "priors/analytic/tilt_1": [
+              "Sine(minimum=0, maximum=3.141592653589793, name='tilt_1', latex_label='$\\\\theta_1$', unit=None, boundary=None)"
+            ],
+            "priors/analytic/tilt_2": [
+              "Sine(minimum=0, maximum=3.141592653589793, name='tilt_2', latex_label='$\\\\theta_2$', unit=None, boundary=None)"
+            ],
+            "priors/analytic/zenith": [
+              "Sine(minimum=0, maximum=3.141592653589793, name=None, latex_label='$\\\\kappa$', unit=None, boundary=None)"
+            ]
+          },
+          "conditional_nuisance": "Original released PE conditional nuisance prior."
+        }
+      },
+      "known_issues": [
+        {
+          "issue_id": "source_analysis_provenance",
+          "status": "review_required",
+          "evidence": "Public eligibility does not certify source waveform systematics"
+        }
+      ],
+      "provenance_gaps": [
+        "Scoped validation outcomes are recorded for every split."
+      ]
+    },
+    {
+      "analysis_id": "GW240920_073424__public_longem_waveform_4d",
+      "event": "GW240920_073424",
+      "authority": "LVK",
+      "analysis_label": "C00:IMRPhenomXPNR",
+      "release": {
+        "id": "20348005",
+        "version": "record:20348005",
+        "review_status": "public_release_checksum_verified",
+        "evidence": [
+          "10.5281/zenodo.20348005",
+          "https://zenodo.org/api/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240920_073424-combined_PEDataRelease.hdf5/content"
+        ]
+      },
+      "waveform": {
+        "name": "C00:IMRPhenomXPNR",
+        "version": null
+      },
+      "files": [
+        {
+          "host": "public-release",
+          "path": "https://zenodo.org/api/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240920_073424-combined_PEDataRelease.hdf5/content",
+          "sha256": "6a0675d7b85ad70558f7ce5594bfb47b1c51c00a8b2bc4ee9aceb4e75f4864a0",
+          "role": "native_joint_posterior"
+        }
+      ],
+      "priors": {
+        "description": "Original public native retained and conditional nuisance priors; spin prior cancels through the base measure",
+        "measure": "Native detector masses, distance and isotropic spin prior; see source metadata",
+        "metadata_source": "source_metadata/GW240920_073424__public_longem_waveform_4d.json"
+      },
+      "settings": {
+        "coordinate_cosmology": {
+          "H0": 67.9,
+          "Om0": 0.3065,
+          "Tcmb0": 0.0
+        },
+        "native_prior_contract": {
+          "schema": "aligned-redshift-native-prior-v1",
+          "event": "GW240920_073424",
+          "coordinate_order": [
+            "mc_source",
+            "eta",
+            "chi_eff",
+            "z"
+          ],
+          "analysis_support": {
+            "a1max": 0.99,
+            "a2max": 0.99,
+            "amax": 0.99,
+            "q_min": 0.05,
+            "q_max": 1.0,
+            "mc_det_min": 14.3678,
+            "mc_det_max": 22.298419462268512,
+            "z_min": 0.002260966557008963,
+            "z_max": 1.368993373012807,
+            "mc_min": 6.064938873901327,
+            "mc_max": 22.24811721329284,
+            "m1_det_min": 1.0,
+            "m1_det_max": 1000.0,
+            "m2_det_min": 1.0,
+            "m2_det_max": 1000.0
+          },
+          "spin_caps": [
+            0.99,
+            0.99
+          ],
+          "spin_quadrature_order": 128,
+          "distance_prior": {
+            "kind": "UniformSourceFrame",
+            "analytic": "bilby.gw.prior.UniformSourceFrame(minimum=10.0, maximum=10000.0, cosmology='Planck15_LAL', name='luminosity_distance', latex_label='$d_L$', unit='Mpc', boundary=None)",
+            "status": "explicit_serialized_analytic_prior"
+          },
+          "common_cosmology": {
+            "H0": 67.9,
+            "Om0": 0.3065,
+            "Tcmb0": 0.0
+          },
+          "native_settings": {
+            "priors/analytic/H1_time": [
+              "Uniform(minimum=1410852882.3819342, maximum=1410852882.581934, name='H1_time', latex_label='$t_H$', unit='$s$', boundary=None)"
+            ],
+            "priors/analytic/a_1": [
+              "Uniform(minimum=0, maximum=0.99, name='a_1', latex_label='$a_1$', unit=None, boundary=None)"
+            ],
+            "priors/analytic/a_2": [
+              "Uniform(minimum=0, maximum=0.99, name='a_2', latex_label='$a_2$', unit=None, boundary=None)"
+            ],
+            "priors/analytic/azimuth": [
+              "Uniform(minimum=0, maximum=6.283185307179586, name=None, latex_label='$\\\\epsilon$', unit=None, boundary='periodic')"
+            ],
+            "priors/analytic/chirp_mass": [
+              "bilby.gw.prior.UniformInComponentsChirpMass(minimum=14.3678, maximum=22.298419462268512, name='chirp_mass', latex_label='$\\\\mathcal{M}$', unit='$M_\\\\{\\\\{\\\\odot\\\\}\\\\}$', boundary=None)"
+            ],
+            "priors/analytic/luminosity_distance": [
+              "bilby.gw.prior.UniformSourceFrame(minimum=10.0, maximum=10000.0, cosmology='Planck15_LAL', name='luminosity_distance', latex_label='$d_L$', unit='Mpc', boundary=None)"
+            ],
+            "priors/analytic/mass_1": [
+              "Constraint(minimum=1, maximum=1000, name='mass_1', latex_label='$m_1$', unit=None)"
+            ],
+            "priors/analytic/mass_2": [
+              "Constraint(minimum=1, maximum=1000, name='mass_2', latex_label='$m_2$', unit=None)"
+            ],
+            "priors/analytic/mass_ratio": [
+              "bilby.gw.prior.UniformInComponentsMassRatio(minimum=0.05, maximum=1.0, name='mass_ratio', latex_label='$q$', unit=None, boundary=None, equal_mass=False)"
+            ],
+            "priors/analytic/phase": [
+              "Uniform(minimum=0, maximum=6.283185307179586, name='phase', latex_label='$\\\\phi$', unit=None, boundary='periodic')"
+            ],
+            "priors/analytic/phi_12": [
+              "Uniform(minimum=0, maximum=6.283185307179586, name='phi_12', latex_label='$\\\\Delta\\\\phi$', unit=None, boundary='periodic')"
+            ],
+            "priors/analytic/phi_jl": [
+              "Uniform(minimum=0, maximum=6.283185307179586, name='phi_jl', latex_label='$\\\\phi_{JL}$', unit=None, boundary='periodic')"
+            ],
+            "priors/analytic/psi": [
+              "Uniform(minimum=0, maximum=3.141592653589793, name='psi', latex_label='$\\\\psi$', unit=None, boundary='periodic')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_0": [
+              "Gaussian(mu=-0.0046326084474275645, sigma=0.013773045446812232, name='recalib_H1_amplitude_0', latex_label='$A^H1_0$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_1": [
+              "Gaussian(mu=-0.022773653196198073, sigma=0.0208169762848179, name='recalib_H1_amplitude_1', latex_label='$A^H1_1$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_2": [
+              "Gaussian(mu=-0.008308486519662485, sigma=0.02114118211922632, name='recalib_H1_amplitude_2', latex_label='$A^H1_2$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_3": [
+              "Gaussian(mu=-0.005341660273870232, sigma=0.01700893890687149, name='recalib_H1_amplitude_3', latex_label='$A^H1_3$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_4": [
+              "Gaussian(mu=-0.011740000546416964, sigma=0.01734424570562909, name='recalib_H1_amplitude_4', latex_label='$A^H1_4$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_5": [
+              "Gaussian(mu=0.002106026299563651, sigma=0.014415732576858771, name='recalib_H1_amplitude_5', latex_label='$A^H1_5$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_6": [
+              "Gaussian(mu=0.0064744854058455805, sigma=0.0071816799533731155, name='recalib_H1_amplitude_6', latex_label='$A^H1_6$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_7": [
+              "Gaussian(mu=-0.0012743633840689023, sigma=0.004510167395994827, name='recalib_H1_amplitude_7', latex_label='$A^H1_7$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_8": [
+              "Gaussian(mu=0.0011654113808811312, sigma=0.005425228788134961, name='recalib_H1_amplitude_8', latex_label='$A^H1_8$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_amplitude_9": [
+              "Gaussian(mu=0.0005775005205557762, sigma=0.007817509025563137, name='recalib_H1_amplitude_9', latex_label='$A^H1_9$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_frequency_0": [
+              "DeltaFunction(peak=19.999999999999996, name='recalib_H1_frequency_0', latex_label='$f^H1_0$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_1": [
+              "DeltaFunction(peak=30.514434824844255, name='recalib_H1_frequency_1', latex_label='$f^H1_1$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_2": [
+              "DeltaFunction(peak=46.55653663398341, name='recalib_H1_frequency_2', latex_label='$f^H1_2$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_3": [
+              "DeltaFunction(peak=71.03232013940804, name='recalib_H1_frequency_3', latex_label='$f^H1_3$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_4": [
+              "DeltaFunction(peak=108.37555516757195, name='recalib_H1_frequency_4', latex_label='$f^H1_4$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_5": [
+              "DeltaFunction(peak=165.35094073835938, name='recalib_H1_frequency_5', latex_label='$f^H1_5$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_6": [
+              "DeltaFunction(peak=252.27952521936786, name='recalib_H1_frequency_6', latex_label='$f^H1_6$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_7": [
+              "DeltaFunction(peak=384.9083564974527, name='recalib_H1_frequency_7', latex_label='$f^H1_7$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_8": [
+              "DeltaFunction(peak=587.2630478939719, name='recalib_H1_frequency_8', latex_label='$f^H1_8$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_frequency_9": [
+              "DeltaFunction(peak=895.9999999999999, name='recalib_H1_frequency_9', latex_label='$f^H1_9$', unit=None)"
+            ],
+            "priors/analytic/recalib_H1_phase_0": [
+              "Gaussian(mu=-0.02767926145073496, sigma=0.022628508189788305, name='recalib_H1_phase_0', latex_label='$\\\\phi^H1_0$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_1": [
+              "Gaussian(mu=0.008758220276808388, sigma=0.016790198047021535, name='recalib_H1_phase_1', latex_label='$\\\\phi^H1_1$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_2": [
+              "Gaussian(mu=0.012901058978297797, sigma=0.01381731064351407, name='recalib_H1_phase_2', latex_label='$\\\\phi^H1_2$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_3": [
+              "Gaussian(mu=-0.005708356672332586, sigma=0.020445049406460847, name='recalib_H1_phase_3', latex_label='$\\\\phi^H1_3$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_4": [
+              "Gaussian(mu=0.012843052691192191, sigma=0.02016035833017414, name='recalib_H1_phase_4', latex_label='$\\\\phi^H1_4$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_5": [
+              "Gaussian(mu=0.018715859873629167, sigma=0.00806937001176021, name='recalib_H1_phase_5', latex_label='$\\\\phi^H1_5$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_6": [
+              "Gaussian(mu=0.0008779655973182188, sigma=0.0040039399093004325, name='recalib_H1_phase_6', latex_label='$\\\\phi^H1_6$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_7": [
+              "Gaussian(mu=0.0015980706419660164, sigma=0.0044822870053618236, name='recalib_H1_phase_7', latex_label='$\\\\phi^H1_7$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_8": [
+              "Gaussian(mu=0.007824617625688004, sigma=0.005446013709149094, name='recalib_H1_phase_8', latex_label='$\\\\phi^H1_8$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_H1_phase_9": [
+              "Gaussian(mu=0.009164870339801259, sigma=0.0062881176198402895, name='recalib_H1_phase_9', latex_label='$\\\\phi^H1_9$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_0": [
+              "Gaussian(mu=0.003589117561417498, sigma=0.0046499150798393375, name='recalib_L1_amplitude_0', latex_label='$A^L1_0$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_1": [
+              "Gaussian(mu=-0.0016657971078470337, sigma=0.007101555656645194, name='recalib_L1_amplitude_1', latex_label='$A^L1_1$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_2": [
+              "Gaussian(mu=-0.004746287947907494, sigma=0.01224183290529335, name='recalib_L1_amplitude_2', latex_label='$A^L1_2$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_3": [
+              "Gaussian(mu=-0.0013670316235347812, sigma=0.01250244229531126, name='recalib_L1_amplitude_3', latex_label='$A^L1_3$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_4": [
+              "Gaussian(mu=0.003618776455818041, sigma=0.013691892441788645, name='recalib_L1_amplitude_4', latex_label='$A^L1_4$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_5": [
+              "Gaussian(mu=0.004005804714158979, sigma=0.01909179624106788, name='recalib_L1_amplitude_5', latex_label='$A^L1_5$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_6": [
+              "Gaussian(mu=0.0008207670197089681, sigma=0.01626894883282835, name='recalib_L1_amplitude_6', latex_label='$A^L1_6$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_7": [
+              "Gaussian(mu=-0.0010539565847908503, sigma=0.008819283675911296, name='recalib_L1_amplitude_7', latex_label='$A^L1_7$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_8": [
+              "Gaussian(mu=-0.0007843005655154711, sigma=0.007227393075826332, name='recalib_L1_amplitude_8', latex_label='$A^L1_8$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_amplitude_9": [
+              "Gaussian(mu=-0.00028115422126885847, sigma=0.010159000621010302, name='recalib_L1_amplitude_9', latex_label='$A^L1_9$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_frequency_0": [
+              "DeltaFunction(peak=19.999999999999996, name='recalib_L1_frequency_0', latex_label='$f^L1_0$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_frequency_1": [
+              "DeltaFunction(peak=30.514434824844255, name='recalib_L1_frequency_1', latex_label='$f^L1_1$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_frequency_2": [
+              "DeltaFunction(peak=46.55653663398341, name='recalib_L1_frequency_2', latex_label='$f^L1_2$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_frequency_3": [
+              "DeltaFunction(peak=71.03232013940804, name='recalib_L1_frequency_3', latex_label='$f^L1_3$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_frequency_4": [
+              "DeltaFunction(peak=108.37555516757195, name='recalib_L1_frequency_4', latex_label='$f^L1_4$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_frequency_5": [
+              "DeltaFunction(peak=165.35094073835938, name='recalib_L1_frequency_5', latex_label='$f^L1_5$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_frequency_6": [
+              "DeltaFunction(peak=252.27952521936786, name='recalib_L1_frequency_6', latex_label='$f^L1_6$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_frequency_7": [
+              "DeltaFunction(peak=384.9083564974527, name='recalib_L1_frequency_7', latex_label='$f^L1_7$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_frequency_8": [
+              "DeltaFunction(peak=587.2630478939719, name='recalib_L1_frequency_8', latex_label='$f^L1_8$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_frequency_9": [
+              "DeltaFunction(peak=895.9999999999999, name='recalib_L1_frequency_9', latex_label='$f^L1_9$', unit=None)"
+            ],
+            "priors/analytic/recalib_L1_phase_0": [
+              "Gaussian(mu=-0.001876234577943351, sigma=0.008771920674987894, name='recalib_L1_phase_0', latex_label='$\\\\phi^L1_0$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_phase_1": [
+              "Gaussian(mu=-0.003032288779214753, sigma=0.007797071735830882, name='recalib_L1_phase_1', latex_label='$\\\\phi^L1_1$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_phase_2": [
+              "Gaussian(mu=-0.00032128003469323343, sigma=0.006761680058542775, name='recalib_L1_phase_2', latex_label='$\\\\phi^L1_2$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_phase_3": [
+              "Gaussian(mu=0.002148890177637359, sigma=0.011545363210125913, name='recalib_L1_phase_3', latex_label='$\\\\phi^L1_3$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_phase_4": [
+              "Gaussian(mu=0.001956873204395833, sigma=0.029324854582086866, name='recalib_L1_phase_4', latex_label='$\\\\phi^L1_4$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_phase_5": [
+              "Gaussian(mu=0.0004426424517314111, sigma=0.027050379132393974, name='recalib_L1_phase_5', latex_label='$\\\\phi^L1_5$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_phase_6": [
+              "Gaussian(mu=-0.0006437639986654177, sigma=0.009319253907687312, name='recalib_L1_phase_6', latex_label='$\\\\phi^L1_6$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_phase_7": [
+              "Gaussian(mu=-0.0015415403198804575, sigma=0.00598778803909594, name='recalib_L1_phase_7', latex_label='$\\\\phi^L1_7$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_phase_8": [
+              "Gaussian(mu=-0.002782836896966422, sigma=0.007722151131845137, name='recalib_L1_phase_8', latex_label='$\\\\phi^L1_8$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_L1_phase_9": [
+              "Gaussian(mu=-0.00401810872113853, sigma=0.00879556297059053, name='recalib_L1_phase_9', latex_label='$\\\\phi^L1_9$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_0": [
+              "Gaussian(mu=-0.0017049999999999566, sigma=0.022954000000000026, name='recalib_V1_amplitude_0', latex_label='$A^V1_0$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_1": [
+              "Gaussian(mu=-0.0009399987238365349, sigma=0.023144221273197204, name='recalib_V1_amplitude_1', latex_label='$A^V1_1$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_2": [
+              "Gaussian(mu=0.0010637986127025037, sigma=0.023174420180394374, name='recalib_V1_amplitude_2', latex_label='$A^V1_2$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_3": [
+              "Gaussian(mu=-8.489760037512496e-05, sigma=0.0229158232866135, name='recalib_V1_amplitude_3', latex_label='$A^V1_3$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_4": [
+              "Gaussian(mu=0.0008608822321595642, sigma=0.022500982034393283, name='recalib_V1_amplitude_4', latex_label='$A^V1_4$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_5": [
+              "Gaussian(mu=-0.003576594371026071, sigma=0.021531998368047815, name='recalib_V1_amplitude_5', latex_label='$A^V1_5$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_6": [
+              "Gaussian(mu=0.002168572909774731, sigma=0.023000894881076872, name='recalib_V1_amplitude_6', latex_label='$A^V1_6$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_7": [
+              "Gaussian(mu=0.0013043830530357003, sigma=0.02062522980889143, name='recalib_V1_amplitude_7', latex_label='$A^V1_7$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_8": [
+              "Gaussian(mu=0.00253189561684822, sigma=0.02040900245916803, name='recalib_V1_amplitude_8', latex_label='$A^V1_8$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_amplitude_9": [
+              "Gaussian(mu=0.0030289999999999484, sigma=0.020764000000000005, name='recalib_V1_amplitude_9', latex_label='$A^V1_9$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_frequency_0": [
+              "DeltaFunction(peak=19.999999999999996, name='recalib_V1_frequency_0', latex_label='$f^V1_0$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_frequency_1": [
+              "DeltaFunction(peak=30.514434824844255, name='recalib_V1_frequency_1', latex_label='$f^V1_1$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_frequency_2": [
+              "DeltaFunction(peak=46.55653663398341, name='recalib_V1_frequency_2', latex_label='$f^V1_2$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_frequency_3": [
+              "DeltaFunction(peak=71.03232013940804, name='recalib_V1_frequency_3', latex_label='$f^V1_3$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_frequency_4": [
+              "DeltaFunction(peak=108.37555516757195, name='recalib_V1_frequency_4', latex_label='$f^V1_4$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_frequency_5": [
+              "DeltaFunction(peak=165.35094073835938, name='recalib_V1_frequency_5', latex_label='$f^V1_5$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_frequency_6": [
+              "DeltaFunction(peak=252.27952521936786, name='recalib_V1_frequency_6', latex_label='$f^V1_6$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_frequency_7": [
+              "DeltaFunction(peak=384.9083564974527, name='recalib_V1_frequency_7', latex_label='$f^V1_7$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_frequency_8": [
+              "DeltaFunction(peak=587.2630478939719, name='recalib_V1_frequency_8', latex_label='$f^V1_8$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_frequency_9": [
+              "DeltaFunction(peak=895.9999999999999, name='recalib_V1_frequency_9', latex_label='$f^V1_9$', unit=None)"
+            ],
+            "priors/analytic/recalib_V1_phase_0": [
+              "Gaussian(mu=-0.0008619999999999998, sigma=0.024909999999999998, name='recalib_V1_phase_0', latex_label='$\\\\phi^V1_0$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_phase_1": [
+              "Gaussian(mu=0.0019266953097655556, sigma=0.03178441163720143, name='recalib_V1_phase_1', latex_label='$\\\\phi^V1_1$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_phase_2": [
+              "Gaussian(mu=0.0006198419201975279, sigma=0.034641589920150734, name='recalib_V1_phase_2', latex_label='$\\\\phi^V1_2$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_phase_3": [
+              "Gaussian(mu=-0.0005829812448371715, sigma=0.03001804172275647, name='recalib_V1_phase_3', latex_label='$\\\\phi^V1_3$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_phase_4": [
+              "Gaussian(mu=0.006854543666606335, sigma=0.023306110298526975, name='recalib_V1_phase_4', latex_label='$\\\\phi^V1_4$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_phase_5": [
+              "Gaussian(mu=0.0021483223108744063, sigma=0.030769497145741547, name='recalib_V1_phase_5', latex_label='$\\\\phi^V1_5$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_phase_6": [
+              "Gaussian(mu=0.003510345623710461, sigma=0.035916837883601935, name='recalib_V1_phase_6', latex_label='$\\\\phi^V1_6$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_phase_7": [
+              "Gaussian(mu=0.0007882398423758819, sigma=0.03891898276018531, name='recalib_V1_phase_7', latex_label='$\\\\phi^V1_7$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_phase_8": [
+              "Gaussian(mu=0.0003279771782291492, sigma=0.05501118259676393, name='recalib_V1_phase_8', latex_label='$\\\\phi^V1_8$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/recalib_V1_phase_9": [
+              "Gaussian(mu=0.000915, sigma=0.08131799999999997, name='recalib_V1_phase_9', latex_label='$\\\\phi^V1_9$', unit=None, boundary='reflective')"
+            ],
+            "priors/analytic/theta_jn": [
+              "Sine(minimum=0, maximum=3.141592653589793, name='theta_jn', latex_label='$\\\\theta_{JN}$', unit=None, boundary=None)"
+            ],
+            "priors/analytic/tilt_1": [
+              "Sine(minimum=0, maximum=3.141592653589793, name='tilt_1', latex_label='$\\\\theta_1$', unit=None, boundary=None)"
+            ],
+            "priors/analytic/tilt_2": [
+              "Sine(minimum=0, maximum=3.141592653589793, name='tilt_2', latex_label='$\\\\theta_2$', unit=None, boundary=None)"
+            ],
+            "priors/analytic/zenith": [
+              "Sine(minimum=0, maximum=3.141592653589793, name=None, latex_label='$\\\\kappa$', unit=None, boundary=None)"
+            ]
+          },
+          "conditional_nuisance": "Original released PE conditional nuisance prior."
+        }
+      },
+      "known_issues": [
+        {
+          "issue_id": "source_analysis_provenance",
+          "status": "review_required",
+          "evidence": "Public eligibility does not certify source waveform systematics"
+        }
+      ],
+      "provenance_gaps": [
+        "Scoped validation outcomes are recorded for every split."
+      ]
+    }
+  ]
+}

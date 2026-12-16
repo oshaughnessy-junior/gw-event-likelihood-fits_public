@@ -1,0 +1,116 @@
+{
+  "schema": "nal-collection-v1",
+  "collection_id": "quasicircular/20261201-population-native-fixed-historical-o4a-6-16053484-v1",
+  "family": "quasicircular",
+  "coordinates": [
+    "mc_source",
+    "eta",
+    "s1x",
+    "s1y",
+    "s1z",
+    "s2x",
+    "s2y",
+    "s2z",
+    "redshift"
+  ],
+  "likelihood_backend": "native_geometric4_archive",
+  "source_revision": "c678488d61359dda82ceb2e25c325c1fe4492da4",
+  "selection_policy": "Published population FAR below 1 per year, exact accepted GWTC-4.0 source-chart fits",
+  "requested_events": [
+    "GW231223_032836",
+    "GW231230_170116",
+    "GW240104_164932",
+    "GW240107_013215"
+  ],
+  "entries": [
+    {
+      "event": "GW231223_032836",
+      "analysis_id": "GW231223_032836__20261201-population-native-fixed-historical-o4a-6-16053484-v1",
+      "source_id": "GW231223_032836__20261201-population-native-fixed-historical-o4a-6-16053484-v1",
+      "fit": {
+        "path": "fits/GW231223_032836.json",
+        "sha256": "268aceac56fa5bc6d1fc474ace7a17f0492d3d5cbb5b9e470ea5bce15ed864aa"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW231223_032836.json",
+        "sha256": "fd570312e75cfddbe6f23dda528b855a61c542794e465daec72a2c0602655d23"
+      }
+    },
+    {
+      "event": "GW231230_170116",
+      "analysis_id": "GW231230_170116__20261201-population-native-fixed-historical-o4a-6-16053484-v1",
+      "source_id": "GW231230_170116__20261201-population-native-fixed-historical-o4a-6-16053484-v1",
+      "fit": {
+        "path": "fits/GW231230_170116.json",
+        "sha256": "77deff095ca793bdf50cf283aca1713527324c38400a7c868cf559ed68fa3901"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW231230_170116.json",
+        "sha256": "591ba511ee49512dc6518d02b7a58bb58daf155d9a96092b1118e562ec525d63"
+      }
+    },
+    {
+      "event": "GW240104_164932",
+      "analysis_id": "GW240104_164932__20261201-population-native-fixed-historical-o4a-6-16053484-v1",
+      "source_id": "GW240104_164932__20261201-population-native-fixed-historical-o4a-6-16053484-v1",
+      "fit": {
+        "path": "fits/GW240104_164932.json",
+        "sha256": "6d2552ff7a2aa659d8104a45ea854d548843bcd9af85d3c036b6ac1a47fe0af7"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW240104_164932.json",
+        "sha256": "59faf909fcf92e45aef5e78b03ca65a8e77a73c8c99300217afdcbb3cac1f0e6"
+      }
+    },
+    {
+      "event": "GW240107_013215",
+      "analysis_id": "GW240107_013215__20261201-population-native-fixed-historical-o4a-6-16053484-v1",
+      "source_id": "GW240107_013215__20261201-population-native-fixed-historical-o4a-6-16053484-v1",
+      "fit": {
+        "path": "fits/GW240107_013215.json",
+        "sha256": "1402273007dffabdc00939025621e25ef928932f1d377ebfcb4ac7247b9bc9c0"
+      },
+      "acceptance": {
+        "status": "accepted_for_declared_forward_priors_only",
+        "scope": "Native unmodified PE prior, original-group holdout, sampled physical domain"
+      },
+      "validation": {
+        "path": "validation/GW240107_013215.json",
+        "sha256": "c34eb1674eb3eff4f927c220a22cd238dcdf334946163cb9df9005b096530230"
+      }
+    }
+  ],
+  "unresolved": [],
+  "source_manifest": {
+    "path": "sources.json",
+    "sha256": "f59eedd6d42778a767c846dee02c75c2d1ed88b3f609342d84876222842b4deb"
+  },
+  "runtime": {
+    "modules": {
+      "geometric_density": "6aeb230f6ca9817de5fd0834caa62cca3ae70ea6285fbd3efed07b578cf12de6",
+      "geometric_density_v4": "656cf95c91b0214c9544411ab0928b1bd1dc0983ba7058f45f16cbe08d8a7430",
+      "native": "3dbce4e8ea7e34e33f43df0a6cc3e6f2a03ece41c3887e010d3d3ecb9ffc62bf",
+      "precessing_recovery": "caccfc62c616c2380234af39eba633822befb1d5938b6f554aad772ad2513814",
+      "rf_density": "788c5adf6195858a8261f973c0ae3f38809bfa5389536b4989926d93f4059624",
+      "rf_transverse_spin": "65f2f15f0130cdc8c16608f38e12048ccd9da78f2d21148582f3313426fa53f8"
+    },
+    "dependencies": [
+      "numpy",
+      "scipy",
+      "astropy",
+      "scikit-learn"
+    ]
+  }
+}
